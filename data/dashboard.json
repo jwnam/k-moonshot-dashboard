@@ -2262,6 +2262,12 @@
         "country": "미국/영국",
         "item": "오픈 구조예측·결합예측 FM",
         "note": "Chai-1, AlphaFold3급 공개 모델 확산 — 결합·복합체 구조예측 접근성 확대"
+      },
+      {
+        "org": "Tencent AI for Life Sciences",
+        "country": "중국",
+        "item": "ORIDTP (이중표적 치료 펩타이드 설계)",
+        "note": "GLP-1R/GCGR 비만·당뇨 및 PD-1/CTLA-4 항암 de novo 이중표적 치료 펩타이드 설계. 마우스 종양 94.2% 억제, 제로샷 타깃 쌍 일반화. Tencent 첫 Nature('26.11.25) 주저자 논문."
       }
     ],
     "co_scientist": [
@@ -2312,6 +2318,12 @@
         "org": "CMU / Berkeley(LBNL)",
         "year": "2023~2024",
         "note": "LLM+로봇 자율실험(합성·최적화) — 재료·화학 자율실험실 실증, 신약 자율실험실 원형"
+      },
+      {
+        "name": "RhoAgent",
+        "org": "CUHK 등",
+        "year": "2026",
+        "note": "RNA 설계 특화 AI 에이전트(가상 과학자) — 자연어 명령→RNA 구조·서열 제약 변환→RDiff 확산 기반 3D RNA 생성→실험 피드백 반복 최적화. RNA 설계에 에이전트형 AI 적용 첫 고프로필 사례. Nature Biotechnology '26.11."
       }
     ],
     "national": [
@@ -2707,9 +2719,81 @@
         "url": "https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cmdc.70564",
         "note": "생성형 분자 디자인에서 에이전트형 AI로의 패러다임 전환을 역사적 흐름에서 추적 — 구조 기반 신약 설계에서 자율 AI로 가는 로드맵 정리.",
         "category": "AI 신약개발 총론·산업 동향"
+      },
+      {
+        "title": "A long-context generative foundation model for versatile RNA design (EVA)",
+        "venue": "Nature Machine Intelligence",
+        "year": "2026",
+        "topic": "RNA 설계·구조 최적화",
+        "url": "https://www.nature.com/articles/s42256-026-01321-w",
+        "note": "1억 1,400만 RNA 서열로 학습한 8,192-토큰 장문맥 생성 파운데이션 모델(EVA). tRNA·앱타머·CRISPR gRNA·mRNA·circRNA 등 7/9 벤치마크 SOTA 달성, 가중치·코드 공개. K-문샷 RNA 모달리티 설계 사업과 직결되는 핵심 기반 모델.",
+        "category": "RNA 설계·구조 최적화"
+      },
+      {
+        "title": "Programmable functional RNA design with a virtual scientist (RhoAgent)",
+        "venue": "Nature Biotechnology",
+        "year": "2026",
+        "topic": "RNA 설계 × AI Co-Scientist",
+        "url": "https://www.nature.com/articles/s41587-026-03362-3",
+        "note": "LLM 에이전트(RhoAgent)가 자연어 명령을 RNA 구조·서열 제약으로 변환하고, 확산 기반 설계 도구(RDiff)로 3D RNA를 생성한 뒤 실험 피드백을 받아 반복 최적화. RNA 설계에 에이전트형 AI(가상 과학자)를 적용한 첫 고프로필 사례.",
+        "category": "RNA 설계·구조 최적화"
+      },
+      {
+        "title": "De novo design of high-potency dual-target therapeutic peptides with ORIDTP (Tencent)",
+        "venue": "Nature",
+        "year": "2026",
+        "topic": "AI 신약설계·표적발굴",
+        "url": "https://www.nature.com/articles/s41586-026-11338-1",
+        "note": "Tencent AI — 단일 플랫폼(ORIDTP)으로 GLP-1R/GCGR 이중표적 비만·당뇨 펩타이드 및 PD-1/CTLA-4 이중표적 항암 펩타이드를 de novo 설계. 마우스 모델에서 종양 94.2% 억제·체중 감소 확인. 제로샷 타깃 쌍 일반화. Tencent 첫 Nature 주저자 논문으로 중국 AI 신약설계 최전선 사례.",
+        "category": "단백질 구조 설계·최적화"
+      },
+      {
+        "title": "LUMI-lab: A foundation model-driven autonomous platform enabling discovery of ionizable lipid designs for mRNA delivery",
+        "venue": "Cell",
+        "year": "2026",
+        "topic": "AI 자율실험실 (Self-Driving Lab)",
+        "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)00099-1",
+        "note": "파운데이션 모델+능동학습+로봇 자율플랫폼(LUMI-lab)으로 1,700개 이상 LNP를 자율 합성·스크리닝. 브롬화 지질이 인간 폐세포 mRNA 전달 효율을 기존 승인 벤치마크 대비 대폭 향상. K-문샷 Lab-in-the-Loop + RNA 모달리티 연계 대표 Cell 논문.",
+        "category": "AI 자율실험실 (Self-Driving Lab)"
+      },
+      {
+        "title": "TranscriptFormer: A generative cell atlas across 1.5 billion years of evolution",
+        "venue": "Science",
+        "year": "2026",
+        "topic": "AI Virtual Cell·Model Organism",
+        "url": "https://www.science.org/doi/10.1126/science.aec8514",
+        "note": "12개 종 1억 1,200만 세포를 학습한 단일세포 전사체 생성 파운데이션 모델 — 종 간 제로샷 세포 유형 주석 이전, 질환 감지, 계통발생 임베딩 창발. CZI 공개 플랫폼. K-문샷 디지털세포AI 사업 직결. Science 게재 고프로필 논문.",
+        "category": "AI Virtual Cell·Model Organism"
+      },
+      {
+        "title": "The past, present and future of de novo protein design",
+        "venue": "Nature",
+        "year": "2026",
+        "topic": "단백질 구조 설계·최적화",
+        "url": "https://www.nature.com/articles/s41586-026-10328-7",
+        "note": "Baker Lab 등이 집필한 단백질 de novo 설계 종합 리뷰(Nature, vol.652, pp.1139–1152). 소분자 타깃 바인더·효소·다중상태 시스템 현황을 정리하고 향후 10년 단백질 나노머신·의약 소재 설계 로드맵을 제시. 분야 현황 파악 필수 레퍼런스.",
+        "category": "단백질 구조 설계·최적화"
+      },
+      {
+        "title": "Programming biological behavior with AI-guided de novo protein design",
+        "venue": "Molecular Cell",
+        "year": "2026",
+        "topic": "단백질 구조 설계·최적화",
+        "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00615-5",
+        "note": "AI 기반 de novo 단백질 설계가 2분자 상호작용에서 복잡한 반응 네트워크 구축(창발적 생물학적 거동 프로그래밍)으로 진화하는 방향을 제시한 Molecular Cell 리뷰(vol.86 no.20, pp.4167–4182). 합성생물학·의약 응용 가이드라인.",
+        "category": "단백질 구조 설계·최적화"
+      },
+      {
+        "title": "A multimodal arrayed Perturb-seq platform for dissecting microglial state dynamics and target identification",
+        "venue": "bioRxiv",
+        "year": "2026",
+        "topic": "대규모 Perturbation·멀티오믹스 자동화",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.11.16.767105v1",
+        "note": "CRISPR KO + scRNA-seq + 사이토카인 프로파일링 + 라이브 이미징을 통합한 멀티모달 Perturb-seq 플랫폼 — 미세아교세포 IL1B/IL4 경로 및 알츠하이머병 연관 유전자 표적발굴에 적용. 멀티모달 표현형 맵 기반 신경염증 표적발굴 자동화 사례. ※프리프린트.",
+        "category": "대규모 Perturbation·멀티오믹스 자동화"
       }
     ],
-    "latest_research_updated": "2026-11-16",
+    "latest_research_updated": "2026-12-01",
     "research_categories": [
       "AI Co-Scientist·자율연구 에이전트",
       "AI 자율실험실 (Self-Driving Lab)",
