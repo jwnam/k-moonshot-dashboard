@@ -1,918 +1,812 @@
 {
-  "updated_at": "2026-11-29 21:19",
+  "updated_at": "2026-12-06 21:15",
   "news": {
     "domestic": [
       {
-        "title": "올해 바이오텍 쇼핑에 600조 쓴 빅파마…내년 인수 경쟁 더 뜨거워진다 - Chosunbiz",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOWZadlNnN3hHem43UGp2ZlgySzROY2sySVBIenlDclJBMDJOdGVYdkZ3ZnY4NkxJRnVYLTNTS1JjdTBNeUFuaUV1ODV2LTJyVGVnWUFRTm10a0RQTDZHeHlGelljdl9BLTJrWU9kY0VydURzWFU2N3R6MmZHaWtaenVGRzY4RHVQUC1yaU9UcVBCczBDSDlTYmNPVdIBmwFBVV95cUxNOWZadlNnN3hHem43UGp2ZlgySzROY2sySVBIenlDclJBMDJOdGVYdkZ3ZnY4NkxJRnVYLTNTS1JjdTBNeUFuaUV1ODV2LTJyVGVnWUFRTm10a0RQTDZHeHlGelljdl9BLTJrWU9kY0VydURzWFU2N3R6MmZHaWtaenVGRzY4RHVQUC1yaU9UcVBCczBDSDlTYmNPVQ?oc=5",
-        "pub_date": "2026-11-29 06:03",
-        "source": "Chosunbiz",
-        "summary": "올해 바이오텍 쇼핑에 600조 쓴 빅파마…내년 인수 경쟁 더 뜨거워진다&nbsp;&nbsp;Chosunbiz",
-        "categories": [
-          "일반"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "中 텐센트, AI 신약개발 논문 네이처 게재… 비만·당뇨·암 치료 돌파구 - 글로벌이코노믹",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd3J4TkphNkYyUTR4Ry1sZlVqTlFPOVhXSWNtcnRNcU9sb1ROVWRLTzBHMDFrcVJQR2xpaWtsV2hvRnhtQ29adVNLQ3lhTlBQdjlqRU1MQXFjeW5aOHVnZldFTzM3dTVRbDN2Y3RxU180aEhBVmZyX1hFLUJtRWxmakZReHFZdThu?oc=5",
-        "pub_date": "2026-11-29 05:55",
-        "source": "글로벌이코노믹",
-        "summary": "中 텐센트, AI 신약개발 논문 네이처 게재… 비만·당뇨·암 치료 돌파구&nbsp;&nbsp;글로벌이코노믹",
-        "categories": [
-          "일반"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "[IPO] 이노보테라퓨틱스, 내달 상장…\"AI 신약개발 경쟁력 입증\" - 한스경제",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12RTVEdkFCaWpJOHo4OWVMOGVMNzE4ZlU5ZDhfRldaRWE1TWdSYVpBYTR3SVNvZWc3MnVMY090My1kZElQbnpnTUFBa0dvdWVBZEIwUEVMQkxEbEVyM2ZrMkJDRWZmQ3RaS0Vv?oc=5",
-        "pub_date": "2026-11-28 20:57",
-        "source": "한스경제",
-        "summary": "[IPO] 이노보테라퓨틱스, 내달 상장…\"AI 신약개발 경쟁력 입증\"&nbsp;&nbsp;한스경제",
-        "categories": [
-          "투자"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "\"AI 신약개발, 기초부터 후보 탐색까지 한 권에 담아냈다\" - 데일리팜",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45b3lubnhzM2JVcUoxSDJtMWZiMnFIY3NnNDZ2RkFmd01zMEYxd1Z5SjYxX0R6XzRvaldtaUwwR2xpQnpGczQ4VmgwQWl2LThCM2VqVVRB?oc=5",
-        "pub_date": "2026-11-28 12:15",
-        "source": "데일리팜",
-        "summary": "\"AI 신약개발, 기초부터 후보 탐색까지 한 권에 담아냈다\"&nbsp;&nbsp;데일리팜",
-        "categories": [
-          "일반"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "중국, 인공지능을 활용해 신약 개발에 획기적인 성과 달성. - Vietnam.vn",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRVEyR2kxek5MSkNQVExFUHBiaGRjNmdkTy1YQXBBYXlsemZFejFxUVRxdVd2RkNrLXlBbERXeTdQVm5mbU5TWFd6VU5paGZhMVNUOTYxbHRGNTVCLVM3ZWRfMW0wMzZZa3FYVjFBQVRiTURMc0RMYWd6YkR6cWVtYUNIUUFzdVk1WE1HWjhWQmpYZw?oc=5",
-        "pub_date": "2026-11-28 10:53",
-        "source": "Vietnam.vn",
-        "summary": "중국, 인공지능을 활용해 신약 개발에 획기적인 성과 달성.&nbsp;&nbsp;Vietnam.vn",
-        "categories": [
-          "일반"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "신약은 팔고 플랫폼은 남긴다…이노보테라퓨틱스의 IPO 전략 - 청년의사",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxdk5zc0FiMXdxdG1rY056OEphUXk2cEUzVDEzbUNYWk5Fd1dES0JONmoxMl9lX2FQZ3NfVnhGOHZOMWR4bXJhWDVoa1JpRWpHbTFycTJQd1R5RTRGdV9QTjRENlJXMFhOZUZPbU1ob9IBc0FVX3lxTE45TU1KaUVrallqZkVSektVZHNHVXE2dkI3TERpQWhBUUhUU2RjNlF1YU82UWtFWGdYZ1JzTEg0VlhoM29ERVhJcUJ5X0xxdHkwQ0ZJelI4OTFRVjEtRFlHdHJFYW5NR0ZfakZ1WDE4Nkdmc1k?oc=5",
-        "pub_date": "2026-11-27 18:34",
-        "source": "청년의사",
-        "summary": "신약은 팔고 플랫폼은 남긴다…이노보테라퓨틱스의 IPO 전략&nbsp;&nbsp;청년의사",
-        "categories": [
-          "AI플랫폼",
-          "투자"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "고령화·AI신약 수혜 기대…상장 후 누적 수익률 44% [ETF 줌인] - 서울경제",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NNVE4MzJndDVoaEFPYUJXUnk5bHAwUU04czFkb2NDTkVZclB4RnhyM1BZQ0RWRkJwSzNaQ2lTQXhuNS0yalV2V3I5TE9oTnhWY1HSAVNBVV95cUxOWmI0MkUxNnl3alhvLUg1aVhQcDhPNXROVks1MkxDSTZnZjFCOE5oWUZmSlJKLThIMjBLVjN3SHQ1N1Q3ZTQwNkFvWHlycUZjSW1HQQ?oc=5",
-        "pub_date": "2026-11-27 17:59",
-        "source": "서울경제",
-        "summary": "고령화·AI신약 수혜 기대…상장 후 누적 수익률 44% [ETF 줌인]&nbsp;&nbsp;서울경제",
-        "categories": [
-          "일반"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "이노보테라퓨틱스, 임상 성과·기술이전 경쟁력 앞세워 글로벌 혁신신약 시장 공략 - ACROFAN",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqdU5BN1NyUm5QRWxDTkJQUnQ3QmJCcGFqNUVvSlRtVGJRUXl5T0pzQUhZYlVNTm1SLUJtYmpGenZsMzJWbkhzdzViX0E5M3dXa3NvR2szQ0tJR3c?oc=5",
-        "pub_date": "2026-11-27 16:45",
-        "source": "ACROFAN",
-        "summary": "이노보테라퓨틱스, 임상 성과·기술이전 경쟁력 앞세워 글로벌 혁신신약 시장 공략&nbsp;&nbsp;ACROFAN",
-        "categories": [
-          "기술이전",
-          "임상"
-        ],
-        "source_count": 2,
-        "related": [
-          {
-            "source": "메디컬투데이",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlM3V6QldiQnJxWFhqU21TVVM4aktrcnFuVF9nci1wTmY2LVNmS25oNXFxY1M5LVphTW85UGh5d3hjRElTbERvSWpLdnpyZ21TYWZJTWMxRkEwRzR6ZU1SNW93bkpHVlp5Z3Y5dQ?oc=5",
-            "title": "이노보테라퓨틱스, AI 신약개발 경쟁력 앞세워 글로벌 시장 진출 가속 - 메디컬투데이"
-          }
-        ]
-      },
-      {
-        "title": "AI 신약개발 이노보테라퓨틱스, 12월 코스닥 상장 추진 : 기업·산업 - 재경일보",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE51bGJhYzYxWThRUzFCM1BFNHEtWGk0cGdCZXZyeWRNLWpOY2lkeG1pUk1qMlp5N2FNRF9zTHdiTmxhaVUtRzVUUDE5aw?oc=5",
-        "pub_date": "2026-11-27 16:18",
-        "source": "재경일보",
-        "summary": "AI 신약개발 이노보테라퓨틱스, 12월 코스닥 상장 추진 : 기업·산업&nbsp;&nbsp;재경일보",
-        "categories": [
-          "일반"
-        ],
-        "source_count": 2,
-        "related": [
-          {
-            "source": "이투데이",
-            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1IVDRDMjhhU1lmQVpnaXhhdkM2dmJhUHZ5dmhwVjlrM1pJU1hQeHhuRFRRQU43S0RPQzJRaDhiTE54Qm5WQm4tRFFEZnBOOGxXVDEzWg?oc=5",
-            "title": "'이노보테라퓨틱스' 코스닥 상장 추진⋯\"AI로 신약 개발할 것\" - 이투데이"
-          }
-        ]
-      },
-      {
-        "title": "이노보테라퓨틱스, 최대 528억원 공모... 자금 80% 신약개발 투입 [IPO워치] - 시장경제신문",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wd2R1UjVQNXRaUVRoMW92Qy1Kc091WkZ1ZEVoSDNTcEwtRV92cGVVVjdVQ0h2enp4QXNyX2JYTThaNEsyN2lpWGxWOUhHdy1sSDUzWWNNQ0xIRGtuYkpWMWJnLTFCc2ZxMXNVeWw2Nlk?oc=5",
-        "pub_date": "2026-11-27 16:14",
-        "source": "시장경제신문",
-        "summary": "이노보테라퓨틱스, 최대 528억원 공모... 자금 80% 신약개발 투입 [IPO워치]&nbsp;&nbsp;시장경제신문",
-        "categories": [
-          "투자"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "이노보테라퓨틱스 \"AI 신약개발, 임상·기술이전 성과 앞세워 코스닥 도전\" - 파이낸셜뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1X3pwQk40S2dISVRUX2FVeUEtbEdhOFZqQ3VmVnBjTklYajlYMjNObl9uWmIydkxPTGQtSmhRalpKZlVINGxjUzBVNFp5ODFDWE9renNQTTQtQQ?oc=5",
-        "pub_date": "2026-11-27 16:01",
+        "title": "\"AI로 세포 반응 예측 고도화해 신약개발 착오 줄일 것\"[C리즈] - 파이낸셜뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UUG1qNlNfQzF3RlNtR0JaNDVHUm9UQlhPM1Y4VXdJbW9xbjRDZU1GZlQtaXpaQ2RuSkRGYzdtcXRWT0VHWVZSSTFUbTd3eG1tVEZDVnVZeHNVQQ?oc=5",
+        "pub_date": "2026-12-06 18:13",
         "source": "파이낸셜뉴스",
-        "summary": "이노보테라퓨틱스 \"AI 신약개발, 임상·기술이전 성과 앞세워 코스닥 도전\"&nbsp;&nbsp;파이낸셜뉴스",
+        "summary": "\"AI로 세포 반응 예측 고도화해 신약개발 착오 줄일 것\"[C리즈]&nbsp;&nbsp;파이낸셜뉴스",
         "categories": [
-          "기술이전",
-          "투자",
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "병원에 잠든 의료데이터 깨운다..AI·신약 개발 길 넓어져 - 파이낸셜뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DY3NwampMU0xLeERGLW94OFhkOW9ZV3RPYlg0UFRTLUVIS2t2NF9iMFhhMVVwX3B2d28wYzVTSHE5M0tVbVpOMldDVkRidFpSUS1YSmZmVEU3QQ?oc=5",
+        "pub_date": "2026-12-06 16:08",
+        "source": "파이낸셜뉴스",
+        "summary": "병원에 잠든 의료데이터 깨운다..AI·신약 개발 길 넓어져&nbsp;&nbsp;파이낸셜뉴스",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "AI 신약개발·제조 혁신 속도 낸다…정부, 전주기 지원 검토 - 히트뉴스",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SckFPb0RfRmg0UXJjUWJWNUFpei1wZEpkeGtEa3ZRWGhEVnpLNGNEM0VkeHlrc0pmbkVKeWlBNWd5aE0zUXpheko3YmZicVdOM05yeWNJdk9zemUtMzRSLW5HNDJ6WTZiTWVR?oc=5",
+        "pub_date": "2026-12-01 17:00",
+        "source": "히트뉴스",
+        "summary": "AI 신약개발·제조 혁신 속도 낸다…정부, 전주기 지원 검토&nbsp;&nbsp;히트뉴스",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 5,
+        "related": [
+          {
+            "source": "서울경제TV",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13V3hFcjR3cUFFa1NHSnl0ZTh0QlZzZkNDODNQNG1qcFhQSDIzR3pxSGtKU25UNzFfTjhYWFhGZHF1c2pFQlhoZlBkbm1xOFZqX1ptYlA1WjVyRHhETm1Hd3N3Ukc?oc=5",
+            "title": "정부·제약업계, AI 신약개발 전주기 지원 나선다 - 서울경제TV"
+          },
+          {
+            "source": "CWN",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1EeDhyWWJ1QVNzUm13ekhiaFZ3c2hVVkNfYTEzRzdxd0VEZVRyWFJJTGVpY1ZPeXVEQmdySU9QbkNza0pRSDR2ZEJxUWRjZ2kyQlczNkQ3NTBqWXIxbzhrOXNR?oc=5",
+            "title": "AI가 신약 개발 앞당길까…정부·제약업계 지원 확대 논의 - CWN"
+          },
+          {
+            "source": "뉴스더보이스헬스케어",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SSG9zSTdNbFhYeTJwU1BDb0tPcV9LSFhoLXZaUWlxXzJuQmJvSWFpMnF5ZERmdGh4UmdLVVpZNnNITHk4NTdlR3lBOFdpM0tPZUx1djRQVWlJazBOTVp3Q1JxOXk5ZnQ2aEo0NkQwOA?oc=5",
+            "title": "정부-제약사, AI 신약개발 역량 확보 집중 \"신약개발 전주기 지원 확대\" - 뉴스더보이스헬스케어"
+          },
+          {
+            "source": "서울경제",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE84QXhvVG5XX1R4eEMzeDlqb3A2S21DVkgwLVVaMDJtbjdRTUVOVUdpRWN2VDhZM2p2WjFDTDZEYWg3ekJMU2NzaTNXVklkZmRNUkHSAVNBVV95cUxPQVVaaU9RZDgxSFlUNjB1aVdaR25FMldiRHZfQ08wRXlnZHpBMUpGc0pnWVNHaFh4aUNYR25BMThPZ2pmT0l6YTU0djRhVDA3X2VScw?oc=5",
+            "title": "정부, AI 신약개발 전주기 지원 확대 모색…제조 혁신도 추진 - 서울경제"
+          }
+        ]
+      },
+      {
+        "title": "[영상] 최신식 엘렉스랩 대표 \"전통 비임상과 AI 신약개발의 '미씽링크' 잇는다\" - 약업닷컴",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMVNDREZkTmpVdUE2VzZQeUZwQ1ZqNWU4R3ZxdGZIUjBqNWdIcWtDbmpFREZRUm8wZVQ3blhnNDAyM09GUkF4djNMVl9wV0RTY09aeWJhdXFaRERqeVBEcW1MbXhrLUtPSlQyTVJacG9KUUtCN1ZxWlhERzJ3Z1YyX2dDcE1NdDhqNmlmWTdvU3NkRXpjdFhvSVY1Q3FuTVIwZ1NrSm9XS3EtalFzV1RkeU5MTkRSQ0ZXbjBkMkVCaVpuaHN0MjU3Y1p2QmdVRGQ2eERGeGJwZWM?oc=5",
+        "pub_date": "2026-12-06 05:13",
+        "source": "약업닷컴",
+        "summary": "[영상] 최신식 엘렉스랩 대표 \"전통 비임상과 AI 신약개발의 '미씽링크' 잇는다\"&nbsp;&nbsp;약업닷컴",
+        "categories": [
           "임상"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "프레스티지바이오파마-신테카바이오, AI 항체 신약 개발 업무협약 - 약업닷컴",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaEl2ODVwNTRTM09lT0tUTG9kT2xEaDlYSi1yd21OTklHVktLSkhlYUE3S3JTeGxuYnQyWUE5bnNSeENvNk1fQTV1UnhXTHhSUUxrajVmWkNmZEJ1MFZlYUVQRGkteGd0YlRUSXQ1Y0VMLTV0dDVTdzQxU0k3U2QxbkdNX0c4eEd4a2JmN2ZXLXhSSFVwaDNJRi1nZw?oc=5",
+        "pub_date": "2026-12-05 21:56",
+        "source": "약업닷컴",
+        "summary": "프레스티지바이오파마-신테카바이오, AI 항체 신약 개발 업무협약&nbsp;&nbsp;약업닷컴",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "[신약개발 AI 바이오 점검] 상장 7년 신테카바이오, 성과 저조·자금난 악화 '이중고' : 네이버 블로그 - Naver Blog",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdVRPajByZU9UVDViY2psU1lybEo1TDVFWTF2NXlKLUowS0RHTG1QWkZLUFpmVkhKZUVLVHlQQ2NmV0NyYlgtbVE2TURnVXZEMldsRTYtYkxoX2dtYUhwM3hwa3ViVFZyUzBxSjVkV3pMcGx5cERBRzdUTE9MV29qejVjeWpZY0VGaWhadWU2OA?oc=5",
+        "pub_date": "2026-12-05 12:06",
+        "source": "Naver Blog",
+        "summary": "[신약개발 AI 바이오 점검] 상장 7년 신테카바이오, 성과 저조·자금난 악화 '이중고' : 네이버 블로그&nbsp;&nbsp;Naver Blog",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "복지부·제약업계, AI 신약 예측 검증과 제조 혁신 지원 논의 - 메디포뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90SDgxMjVJRWlvX3NUV3RXektiZTJWN3YyeGs2TXV3YUMtaUJDeFJnaW9yM3JfV3Bmb25Ieko3ZUhUQkFVVjFMb0N6Vmw2Vk5NRldjZ24wc1U0bUJxMzV2RFEwYUg?oc=5",
+        "pub_date": "2026-12-04 22:57",
+        "source": "메디포뉴스",
+        "summary": "복지부·제약업계, AI 신약 예측 검증과 제조 혁신 지원 논의&nbsp;&nbsp;메디포뉴스",
+        "categories": [
+          "일반"
         ],
         "source_count": 4,
         "related": [
           {
-            "source": "핀포인트뉴스",
-            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zNmxxLUJMV1ZfR0t1bE1vM2pHUjVMQ2dyMUtseHBtTW9Fb0YwM09oX2FYSEtTdE1oajMxUDkwOFBDV291ZDdtdVVSeWRueXVtZ2JfdkRvdHdseUdfSThqVEJHdFhtbzRVYW43YWEteTIxaknSAXdBVV95cUxPX2RSb3d4V2M2MWp6UFprd1Z5LXd0dW5MZGlXS1pYS0xXX0ZCMmZMd0FaUXRfZkNsdG8yQ19NYkpXbmtHWHZKLWFzdkVtZWswNk5LSFRQRkNwaGg5ZXozbUJmanNPa3ZUS0RhLVR6NUprU2l2YS13cw?oc=5",
-            "title": "[IPO 포커스] 박희동 이노보테라퓨틱스 대표, 6625억 기술이전 성과 앞세워 코스닥 도전... AI 신약개발 승부수 - 핀포인트뉴스"
+            "source": "바이오북미디어",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyVDJEQVplSFJxdkJ4TzY5VzhKYkV4ZHBVMXRWTGxfanduRzJTcFFQTkVCUnRjZ3VWa1VRUTJhcnF6R3VfWEdYQ0VCVE9BM3NQc2xob2h3?oc=5",
+            "title": "복지부, AI 신약개발·제조 혁신 전주기 지원 확대 - 바이오북미디어"
           },
           {
-            "source": "e-의료정보",
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yLWpmSEhpRTlyOGpWbkdwbS12OHYxcFE1R2V5NlN4Rl96OEFnMlZBWk13YlJlUWloMlh3YzNNb0VHeWQ1YTRaLUk5ZXlybmstdXBFWXozQWljQkJMV2RIXzNNLTMwYWpuTEFr0gFvQVVfeXFMT3ZINnVzZHFkLS1ob1lEZ0pjNTdiVTNEWk5adWhlSlNFUHdtU2dsV3lUdU50QzlVN21qVFRjbmFwSk9SUS1BQm4wbXg2ZkNkWlRhRXdSd2Fua1dyS1VkN2VIbjRmYTB3VTh1S2FfbzVV?oc=5",
-            "title": "이노보테라퓨틱스, AI 넘어 임상·기술이전 성과로 승부수 - e-의료정보"
+            "source": "뉴데일리 경제",
+            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE11MGc0V3JtRVp1c1hRSVdzUTRNVkotbHRkZGhMZ01ZMUdaeFh2Zmo2YzBMT0JHTVBvbDhTMFZNay02YXJlRUFZZzlSaGxrSGVUSjdDZ0dQM0ttTmREcVVYTUpwa0VIRjVPaEd0WlZlSmM5Mnh1c1JKR3Jxa9IBgAFBVV95cUxPMmVzTkF4VzJUX0JVeV9GbkUyLU5MNmRUTTNqeXN2YklFTUpKT1FfOGhPOHVpYTVYR1pNb0tUSy1EYmJkbC1uOTkzNm4wSUVfTFd3UnlINExZYlJZdWxGRWxmdGliOUNiNDg0NFFCZGQxWmhBNFVCanlqVktfYWpZVQ?oc=5",
+            "title": "복지부, AI 신약개발·제조 혁신방안 논의 … 민관협의체 개최 - 뉴데일리 경제"
           },
           {
-            "source": "스트레이트뉴스",
-            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WNmxMalpjLUhvQmFUSWN6d2s2YUI0djlkTzhKZWVodkZhTzlxcmVVS2hFZnRRaF9JY3B4MlVWUTEzNWM4S0NGVE5HMno3NUtBa3VqajVreUNHMmZWWlNpdUlLcllxWnhDOWdYd0JmRk5zdmPSAXdBVV95cUxNanpWbUx4YWhiMDRFR194NHVlY2RQOVFDN01rbTVFVlZhWTFqUEc4T1VTNzhwaklqbS1RWEJsMzBld05tdEE1a2RmSzVpNDBpdnBtRHlROTh1dHlEcDNXRDd6WGVrTlhsSi10UEp6eEJ4NGdlZ21pQQ?oc=5",
-            "title": "[현장] 이노보테라퓨틱스, AI 신약개발 6625억 기술이전…글로벌 사업화 도전 - 스트레이트뉴스"
+            "source": "이투데이",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1oNVl6RXNHMDZCN2FBV0NNZFQtRXp2aXNWekxXcnQyTkVEWmdSRG1vWVYxUlBlQVNtWEJXVjB4UDhNOEdVUURLYjFRcEdfZUoxUEEtdA?oc=5",
+            "title": "복지부, AI 신약개발ㆍ스마트공장 지원 확대 - 이투데이"
           }
         ]
       },
       {
-        "title": "AI로 신약 찾는 이노보테라퓨틱스…2028년 글로벌 기술이전 본격화 [IPO톡톡] - 한국경제TV",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5haDk3WXVZbE9sZnhRcU5NemFRVExoZENCa0Q3eVRkU3pnREJfMEllYWtNVnVwWE9JU0pKQ04xUDhVRXpaS3hEcnZJc29ldkM3b0sxVmhDT1hHdEJaNjdvdXQ1VlFSSUowN0cxSkJ6SFp1eFVyTENF?oc=5",
-        "pub_date": "2026-11-27 15:32",
-        "source": "한국경제TV",
-        "summary": "AI로 신약 찾는 이노보테라퓨틱스…2028년 글로벌 기술이전 본격화 [IPO톡톡]&nbsp;&nbsp;한국경제TV",
-        "categories": [
-          "기술이전",
-          "투자"
-        ],
-        "source_count": 2,
-        "related": [
-          {
-            "source": "이데일리",
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYmxmNXZHdi1ZZ3o5dHJ2VTBRR1pjNzRYY2VXczFwNmE0WEQ1bXRXRm9KYXhHWEVuUDRxSnUtNDZ6cFhYRE91VThDZzFDb0E0VXRHX0czNUozUEk1ZnJla2NSY1hJQmxFRkNIUmtvZk9PUE9BTVlYVmQtX2hpT1FpMg?oc=5",
-            "title": "이노보테라퓨틱스, AI로 신약 개발 속도 높인다…2028년부터 기술이전 본격화 - 이데일리"
-          }
-        ]
-      },
-      {
-        "title": "이노보테라퓨틱스 “AI로 신약후보 발굴 기간 단축…2028년 글로벌 기술수출” - 한국경제",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WWWphbDdNTFRTU1QzQ0dBMldqUjlCLW9ySlF2ajV4M2QwN1Q5MmpFMGZqLTFKaExUVzhNQU03Nmx5eTk4SUJUVUpjOUt1M2NSaGg2eXQ1RV9JZw?oc=5",
-        "pub_date": "2026-11-27 15:31",
-        "source": "한국경제",
-        "summary": "이노보테라퓨틱스 “AI로 신약후보 발굴 기간 단축…2028년 글로벌 기술수출”&nbsp;&nbsp;한국경제",
-        "categories": [
-          "기술이전"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "AI 신약개발 성과 앞세운 이노보테라퓨틱스…코스닥 입성 채비 - 매경헬스",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zNkxLX1dKWnpEME9OYXZ0VDZQTGgwams3Z0Fjc3pxVndsOFA1djE1d1piMFlhZDBSV0FQYVhsV1hIYUxyUXZxOHdhWkVXMUhteWtienMySE9QUUpkeHVqZ3BrV1hEODVvaVNyTA?oc=5",
-        "pub_date": "2026-11-27 15:31",
-        "source": "매경헬스",
-        "summary": "AI 신약개발 성과 앞세운 이노보테라퓨틱스…코스닥 입성 채비&nbsp;&nbsp;매경헬스",
-        "categories": [
-          "일반"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "[IPO챗] AI활용 신약개발 이노보테라퓨틱스 \"글로벌 기술이전 기회 확대\" - 매일경제 마켓",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MOUR0eTBhbEVsQl95MlhvNFZnQlU3Wm5iaTFweGxTZkRoeEg1ZVJ5YUpBSFQwS2pGd2FvRl9fdTJHbGpWenRPaFV2MjNwNVRhNWc?oc=5",
-        "pub_date": "2026-11-27 15:28",
-        "source": "매일경제 마켓",
-        "summary": "[IPO챗] AI활용 신약개발 이노보테라퓨틱스 \"글로벌 기술이전 기회 확대\"&nbsp;&nbsp;매일경제 마켓",
-        "categories": [
-          "기술이전",
-          "투자"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "박희동 이노보테라퓨틱스 대표 “흉터 치료제로 AI 신약 첫 상용화 도전” - 팜이데일리",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TOHBZcEFGTEpvRmZTTXFLRGJXUEpaS2lQR1VsNUtGd1U5aVNpZE9iS01PRklYSkstQ1NqUExWNXM3OE1lUVdYT3B1MWM0QzA0aDdkaDdKczg1MmVIYWhVTm9XQmpQYzk4S05qdl93?oc=5",
-        "pub_date": "2026-11-27 15:05",
-        "source": "팜이데일리",
-        "summary": "박희동 이노보테라퓨틱스 대표 “흉터 치료제로 AI 신약 첫 상용화 도전”&nbsp;&nbsp;팜이데일리",
-        "categories": [
-          "일반"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "이노보테라퓨틱스, AI 신약개발로 글로벌 도약…기술이전 불확실성·오버행은 부담 - 녹색경제신문",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00bTN0eXpwME9qaFcweWx0dXl4YXVXaWZnUWFmUjQxSmNjS2pBX0hMbm9fSmJNLXBxQWNfRk9zWW5PUVRxS04wbFI4OVlrUEdJdzlCOHJ6SU1ERkZLb0hiazdPUUljSDM2?oc=5",
-        "pub_date": "2026-11-27 15:04",
-        "source": "녹색경제신문",
-        "summary": "이노보테라퓨틱스, AI 신약개발로 글로벌 도약…기술이전 불확실성·오버행은 부담&nbsp;&nbsp;녹색경제신문",
-        "categories": [
-          "기술이전"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "이노보테라퓨틱스, 코스닥 상장으로 AI 신약개발·기술수출 가속 - PRESS9",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00SExic1J4VlF3QmZ4RHhkMnBxVTB0QTZpczFFQ1NBMm5IUHotZExwM0xQeUVGVmZIdERPRzN2NXNBU2VUVzNYVUVrN25GeGgwV1ZZbjJadUNObUlIZmFsZF9EOEdQUQ?oc=5",
-        "pub_date": "2026-11-27 14:30",
-        "source": "PRESS9",
-        "summary": "이노보테라퓨틱스, 코스닥 상장으로 AI 신약개발·기술수출 가속&nbsp;&nbsp;PRESS9",
-        "categories": [
-          "기술이전"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "이노보테라퓨틱스, 코스닥 IPO 추진…흉터 치료제 후속 임상에 공모자금 투입 - 더스탁(The Stock)",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MMU5SbGNjTmV6YXoxY0x4RDBGbGNnSXpIOE5rZW5SWVdyeDhaanZ2Szk0aWgwYXJ3TGdOVU1xYzBmNkctSi1XTE9VQk5jcEdrWGpMZXJJTGk5Z05sSndXZmt3RWt6Y0lsNXc?oc=5",
-        "pub_date": "2026-11-27 13:49",
-        "source": "더스탁(The Stock)",
-        "summary": "이노보테라퓨틱스, 코스닥 IPO 추진…흉터 치료제 후속 임상에 공모자금 투입&nbsp;&nbsp;더스탁(The Stock)",
-        "categories": [
-          "임상",
-          "투자"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "이노보테라퓨틱스 \"AI 플랫폼 딥제마로 임상 신약 4개 확보\" - 데이터투자",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JODY1OWd0ektIcjY4VWZjMjdkTUc0ZXhLV0Y5dlJ2d3FLZ192SXEwMDJhcTN4Q0F1SFZsY0FpckVieEdadEQwaGZ2amJnbEs1a2RTbkpyVlc1Y3VEZGdHRGF6SHZXb0pvNF9IOG1XVldkS3c?oc=5",
-        "pub_date": "2026-11-27 13:11",
-        "source": "데이터투자",
-        "summary": "이노보테라퓨틱스 \"AI 플랫폼 딥제마로 임상 신약 4개 확보\"&nbsp;&nbsp;데이터투자",
-        "categories": [
-          "임상",
-          "AI플랫폼",
-          "투자"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "이노보테라퓨틱스 \"임상신약 4개+기술이전 성과…AI플랫폼 역량 입증\" - 머니투데이 - 머니투데이",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5UlFJWk14UUVkQ1NWR05PUXFPQmlxbDJkNTQwTGhGaTVEMWRYT2xzc3lrSmpKLTBVSmRBMXN3VHRoZVBHSFM2NFhXcG0zaGZsZ3gtWEh1V2JFSkxxZmd0aV9ZU2J5bVlxaGF3THpBVdIBb0FVX3lxTFA5UlFJWk14UUVkQ1NWR05PUXFPQmlxbDJkNTQwTGhGaTVEMWRYT2xzc3lrSmpKLTBVSmRBMXN3VHRoZVBHSFM2NFhXcG0zaGZsZ3gtWEh1V2JFSkxxZmd0aV9ZU2J5bVlxaGF3THpBVQ?oc=5",
-        "pub_date": "2026-11-27 12:28",
-        "source": "머니투데이",
-        "summary": "이노보테라퓨틱스 \"임상신약 4개+기술이전 성과…AI플랫폼 역량 입증\" - 머니투데이&nbsp;&nbsp;머니투데이",
-        "categories": [
-          "기술이전",
-          "임상",
-          "AI플랫폼"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "이노보, 코스닥 상장 발판 美 임상 본격화…“2028년 글로벌 기술이전 추진” - 더바이오",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBydF9wcXFLU2QzMmY1UEd3SFFIYnRaWVlsQ0JvMkVTa0x1SmdoM3FJT2FySXRMRmtXQklrQUlGVDc0MjN4QnVLQUh4dE9wUTN4WVBuWlJnZ3pwXzBlTzBmdkFyVzNBLVEzTjJ1NdIBcEFVX3lxTE5MTDBKeGptVmZjNmVQUERDYjYzdkJSRm8xOTliODc1aUJVYmFLN3NCck9TTkc1UFZnM3BaWjdKNEoxTXhkY0h5ZmxEbC1WSkEySFNXV1ZCNVdOS19mWE1tQ3o1WXNGaFYycEdPYUVCYXM?oc=5",
-        "pub_date": "2026-11-27 12:14",
-        "source": "더바이오",
-        "summary": "이노보, 코스닥 상장 발판 美 임상 본격화…“2028년 글로벌 기술이전 추진”&nbsp;&nbsp;더바이오",
-        "categories": [
-          "기술이전",
-          "임상"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "\"AI, 초기 신약개발 주기 40% 단축\" 정량적 데이터 첫 공개 - 메디파나뉴스",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BY0JJWkRtcXM1cUJ4OTFZaGNhNDQ3NVBnMGI4TWFQaWRmOEtkYnJUSVFxa290Z0FBbGN1NFQyU0k5VXZfQjNkT3BCRnhfdXRLbUw4TUVVUmxkZkUyMGh0aTN4X3NfV2FNUzFv?oc=5",
-        "pub_date": "2026-11-27 11:50",
-        "source": "메디파나뉴스",
-        "summary": "\"AI, 초기 신약개발 주기 40% 단축\" 정량적 데이터 첫 공개&nbsp;&nbsp;메디파나뉴스",
-        "categories": [
-          "일반"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "\"신약 개발 돕는 AI연구원이 온다\"…히츠, 바이오 AI에이전트 공개 - 머니투데이 - 머니투데이",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03RW9fcnZnSjBPYWNKbTV5YVlrTElFazdaOG1tcUs4ZFY5bVBiWjRmVl9lZU1SYlNiQ1pMUHF4Ym16N0VseFNTWFhFeDRYRVZIajk1dTNsci13Vkd1ZENJTHZzOUF1ejZJbjNRZGxtTVA4WTJlRk9j0gF8QVVfeXFMTnU1UWpUYWZSNGNJbXdkeG1iLXRiWnNaaDJraUgwM3FzaGdPLUx1amZvdGZfNF9tTGJJd0tqR2hIbGpNbWk1VWNzRnVVZEZja2hzRllnQ043WkVwMUR0emY2NHZnZC1BemxWcTRMTk1RUkJlNHRwc0ZLN0NtQg?oc=5",
-        "pub_date": "2026-11-27 11:30",
-        "source": "머니투데이",
-        "summary": "\"신약 개발 돕는 AI연구원이 온다\"…히츠, 바이오 AI에이전트 공개 - 머니투데이&nbsp;&nbsp;머니투데이",
-        "categories": [
-          "일반"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "전남대·마틸로에이아이, AI로 신약·화장품 독성 예측…동물실험 대체 기술 개발 - AI타임스",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZV2laNFZJOGdFMlBlbzhSdFZoSnM2NXM0VmtPT3BBUWFraE9OLUR4dHVXUTRzTTBFMXFSNnZvaDl5UExVUFpwSWVuZEVkakVpdUtaSDBYNkJrQWhXQkxOVTFTV1V4OFFnZUE?oc=5",
-        "pub_date": "2026-11-27 11:20",
-        "source": "AI타임스",
-        "summary": "전남대·마틸로에이아이, AI로 신약·화장품 독성 예측…동물실험 대체 기술 개발&nbsp;&nbsp;AI타임스",
-        "categories": [
-          "일반"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "삼성바이오에피스, 中 TPD 바이오텍 이노타테라퓨틱스와 오픈 이노베이션 - 더바이오",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VQ3hSMjhON1ltSU5Td0IyOC02MFE2enN1Ulc5X3RvSzNtY3RhQ3RQQjNQaWx0MDZLVkRfSnFJMXlhTG1qYURJekZvS1E4M0NNNlN0MXVwa0NlWWt6UExmS0UyWjdrTjNPeDRrTNIBcEFVX3lxTE9BZ20walF5ME9FZDVyUHdVT25LQlh4emF6QXVtbVMzTFpCX1JXbzE5LU96c25uVTFmLVllbEd4Uzl4MjBxanBzanBFeHFEdU1IX2RhR1A4ZGdnZTltNkg5eGVhOVhpMjVqTzdpcWkzOFA?oc=5",
-        "pub_date": "2026-11-27 09:20",
-        "source": "더바이오",
-        "summary": "삼성바이오에피스, 中 TPD 바이오텍 이노타테라퓨틱스와 오픈 이노베이션&nbsp;&nbsp;더바이오",
-        "categories": [
-          "일반"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "[기자수첩] AI도 엄두 못 내는 신약 임상시험 : 네이버 블로그 - Naver Blog",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcWNDYmVrelh0bFg5QXh4Qnd6ZHcyUGIzeGRpSkJZZWRrNTlCRXVDa3ExYTdabmdiUnZQUHN6aGF3Vm1tQlZacUhxZkR6NXFuYS10REVtTmJ6RmJ3NUE3RUZ2RGFQMHdxWFkzWEpsNGItY2V3UGdvUFhDRVNyN21zMUtVeExJa0J0dHczaVA1cw?oc=5",
-        "pub_date": "2026-11-27 07:40",
+        "title": "[삼진제약 성장 모멘텀 명암] ‘AI신약발굴·ADC TF’ 도입 2년…반전 돌파구 잰걸음 : 네이버 블로그 - Naver Blog",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY3pSNXoxeWRHRF9rVFF3cWJmeHA5ZE9TdHZGZG1sRDJlQjdpOFZHMkxqWFF1eFpWMHA1elloOEd6aFdlN0gxVDZoRlRxaGhlNGdoWkc2WG5Hd3Z0SXhiRkdOdmxUU3dDNlQ3ZmNFSlJQcndEbnBkcm9VOURwZERUZHpoZUduNUg1Q0VHNkJSSQ?oc=5",
+        "pub_date": "2026-12-04 17:54",
         "source": "Naver Blog",
-        "summary": "[기자수첩] AI도 엄두 못 내는 신약 임상시험 : 네이버 블로그&nbsp;&nbsp;Naver Blog",
+        "summary": "[삼진제약 성장 모멘텀 명암] ‘AI신약발굴·ADC TF’ 도입 2년…반전 돌파구 잰걸음 : 네이버 블로그&nbsp;&nbsp;Naver Blog",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "내년 비만藥·AI 신약개발 30% 고성장···기술이전 기회 확대 - 시사저널e",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xY2VDSS1DM2RybXgtTncwMGlQeFdVVFc4a0pXT0RWenB3aDBJanJjcDB4ODNkTEVXa0hLX29nZm1UamQ4aS12TDdUNTJibWw4aTAxdHVnUE40UWxVZnNBZDA0bVVfMDBpemkxc2ZtUENOd0xjMlHSAXZBVV95cUxOMWNlQ0ktQzNkcm14LU53MDBpUHhXVVRXOGtKV09EVnpwd2gwSWpyY3AweDgzZExFV2tIS19vZ2ZtVGpkOGktdkw3VDUyYm1sOGkwMXR1Z1BONFFsVWZzQWQwNG1VXzAwaXppMXNmbVBDTndMYzJR?oc=5",
+        "pub_date": "2026-12-04 16:46",
+        "source": "시사저널e",
+        "summary": "내년 비만藥·AI 신약개발 30% 고성장···기술이전 기회 확대&nbsp;&nbsp;시사저널e",
+        "categories": [
+          "기술이전"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "'고속 성장'한 비만치료제, AI신약은 검증 단계…내년 K-바이오 전망 보니 - 뉴스1",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoNnQxTnVrSHpEa29VX3lUYlYwUF9WMnIxTm4xR0N2cnNrejFkWTFmVmVHR0xsWGd6UnlPYUFoZGxMbmM1cDJoYnY1VWk4dVdWZ3JrbUJxa1I1dnNYbkR4UQ?oc=5",
+        "pub_date": "2026-12-04 13:54",
+        "source": "뉴스1",
+        "summary": "'고속 성장'한 비만치료제, AI신약은 검증 단계…내년 K-바이오 전망 보니&nbsp;&nbsp;뉴스1",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "[HIF 2026] 윤태영 프로티나 대표 “AI 신약 개발은 검증 경쟁…내년 月 100만개 항체 분석” - Chosunbiz",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOUhFNmtjVFJEWHJVUklmb0c4WEp2STFmVFZrUm5CSnJ6QmxxM09ySnlVZktWLXBCZjR0bFdZZ2V5TENvSU9Da0V0WHllWHIzUVRsN3drRHpZTGZYU0J6V3hNN2ZzRUhYQUNwckhKbDNaeHI4bld1bURWaWROWWd6anhXWVBoOFp1M2U5bktPQ09vSFJFc19F0gGrAUFVX3lxTE9sbGQ5UWNUX0Vrd2syRTMwMk1ON2NXaGVkOXcyZHdYcENVMHo5Tkp5eEVMbUlXeU8tUTBwWl9xdWpGVTBRWUhFUks3VTZhV1NQYWVuR0poWWJwS2RYTEp2MGNyTUg2bUFkdzRLakFKMk1tVVl5TkJ2TGR5d0NxcWt3TkVFWUZqSWhZUFRhUFNyZzR1b1NnOG1HRkVGaTBQdHlnYXJoNzU4V2UtNA?oc=5",
+        "pub_date": "2026-12-04 13:11",
+        "source": "Chosunbiz",
+        "summary": "[HIF 2026] 윤태영 프로티나 대표 “AI 신약 개발은 검증 경쟁…내년 月 100만개 항체 분석”&nbsp;&nbsp;Chosunbiz",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "AI로 신약개발 비용 줄이면 약값도 내려갈까…제약산업에 던진 질문 - 메디파나뉴스",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JdUNfRGx5bGwtWWFRMFREYjh2NHhnc29NS01pV2R6ZHNYS0dINWlodUxVR3NkdmF1REdNM0YtMlM2X1pBOUNKVTllZmIyVGM5WGZCYk5WMFR3c1JuRmZ1Rk0tVDhWQk9IZk1n?oc=5",
+        "pub_date": "2026-12-04 12:17",
+        "source": "메디파나뉴스",
+        "summary": "AI로 신약개발 비용 줄이면 약값도 내려갈까…제약산업에 던진 질문&nbsp;&nbsp;메디파나뉴스",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "AI 신약개발·제조역량 글로벌 수준 혁신 추진 - 메디팜뉴스",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JWVg1Wk1CZ0U2WGgxNnNmN2pCUnlPVzJKQkxwR3Bqd1JZdS11SVJvMFAzN1hsT1hGb2Y0VnNaTDZuTWkyZmwyM2xzYjZQSUlfYktIa194S096Rnl5Q0d6bC1aejk5STA4aWVzWF95UU5kQdIBdkFVX3lxTE9LYWVick1IYW5TZ2VOSzZDdTI4TFd2SFkxN2ZhUGx5SUZJenZkamtuNS01N0twMDEzbTBVb2JVdHluUmtBMDY5STlZdmNCNlBPZHExb0YtV0s5MkVYc3NIOFZheFlqcnhUOEJ6RVd5eTktWW80UVE?oc=5",
+        "pub_date": "2026-12-04 09:51",
+        "source": "메디팜뉴스",
+        "summary": "AI 신약개발·제조역량 글로벌 수준 혁신 추진&nbsp;&nbsp;메디팜뉴스",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "쓰리빌리언, 유전진단 넘어 ‘AI 신약개발’ - 데일리메디",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSV096RExCeFZlQllRVjJ3QXBkeHBTOTZaRUp2TzE2Q0RGSnctSzl6ZmRqNlhyZ25oY0J5Y2R2UzNpQXJlZ3VVZm84ODd0dF9LX1Z3UWcyUEZRaWhtdzh2QmpHSQ?oc=5",
+        "pub_date": "2026-12-04 09:44",
+        "source": "데일리메디",
+        "summary": "쓰리빌리언, 유전진단 넘어 ‘AI 신약개발’&nbsp;&nbsp;데일리메디",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "'양자컴퓨팅∙AI 신약개발' 큐비트, 설립 6년만에 “폐업” - 바이오스펙테이터",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtbTRxWFlOcWVxRHVESkdWR3NVb2gxSlJfbWx3alY1Znp5SGVMM2ZUSUZ4TmxGQ2p5RW9qTEJfOE9RbFdmZHdpT1lnWnI3bFNCbTJnaHVIb01TNklpOVNFejRtblNaVkVUMm55Tw?oc=5",
+        "pub_date": "2026-12-04 06:43",
+        "source": "바이오스펙테이터",
+        "summary": "'양자컴퓨팅∙AI 신약개발' 큐비트, 설립 6년만에 “폐업”&nbsp;&nbsp;바이오스펙테이터",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "길리어드, AI 신약 개발에 다시 베팅…마일스톤 최대 13억 달러 - 약업신문",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42VDhHaFNuRUhRWGZGSWJLNVFFWld3WDhaX01LMEI1YWFJTEJ0WGxZdk9uQUt0dHpNMDJZUnRVUC1EbDYydGJDZ3hCZmZNX0ozRjladUJNNGRlbUNHT2o1alNGekphZw?oc=5",
+        "pub_date": "2026-12-04 06:01",
+        "source": "약업신문",
+        "summary": "길리어드, AI 신약 개발에 다시 베팅…마일스톤 최대 13억 달러&nbsp;&nbsp;약업신문",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 2,
+        "related": [
+          {
+            "source": "약업닷컴",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE03R0lVc0tLZnk0WU9rSVlsRURuMG15ZmRYcGN4SmFoWWowNnhWdnZuZW83Q0RWNGFka19MY1dBbnlETnhZUXV5WmJibEdGMndoMzQwWFVNSWN4NDdBemlaTHVxTXEtWlFrb2gwVTFCZw?oc=5",
+            "title": "길리어드, AI 신약 개발에 다시 베팅…마일스톤 최대 13억 달러 - 약업닷컴"
+          }
+        ]
+      },
+      {
+        "title": "\"AI 발굴·임상·GMP 한곳서\"…제약바이오, S-DBC 오픈 이노베이션 주목 - 더바이오",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9icl96UjdVU1AxSUpUM08yMXBfQUVXa0hUelpnMGFpRVB1T3AyTWtjaG15RWJHdnFyS09KV3hJVVhwZHVqdDl2cjBQdWoySFh1aVZmWXdaYjFQZ3VEOWdaVzFnRXd3U2xBYVc1adIBcEFVX3lxTFBCc3A5OGFybkUzb29hRnlZUmhQRHJDSTFtWnI2RVNiUFRTZU1KZ09fM3dMbTRYU1oxMFp4Y0ZBeHlEbG1kOU5OaDdGWDhqN1VLZXVNR28xdllsb0x3TjNkSUlDaDZpV2J0a2ttSmduOV8?oc=5",
+        "pub_date": "2026-12-04 05:50",
+        "source": "더바이오",
+        "summary": "\"AI 발굴·임상·GMP 한곳서\"…제약바이오, S-DBC 오픈 이노베이션 주목&nbsp;&nbsp;더바이오",
+        "categories": [
+          "임상"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "복지부, 제약산업 혁신 민ㆍ관협의체에서 AI 신약개발ㆍ제조 혁신 방안 논의 外 - 의약뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxbkZ2ak93eE9BaTRqbzYwODNNbE1FOWotSmQ5OG96WTZhYkxxZzFEeXRxWTRTb1I3Q0szS3JuV0V0MERGSVZoVWJhUWJ1eFFnLTdTY0NvQnh0eDZXSmVnZWhuc0RmOTBX?oc=5",
+        "pub_date": "2026-12-03 19:57",
+        "source": "의약뉴스",
+        "summary": "복지부, 제약산업 혁신 민ㆍ관협의체에서 AI 신약개발ㆍ제조 혁신 방안 논의 外&nbsp;&nbsp;의약뉴스",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 2,
+        "related": [
+          {
+            "source": "뉴시스",
+            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1OSVNWa3NIcVVLbzhfa0xKMHdBbVpDRUpYSDNCZk81WVF6eDd4LS0tLWpTeUtuZHpmWnJmbE4zaW1jTEhEenVaMVlCNDJFRW9WejJvZnlDY3JxN0hLSU9Gc0xlUVFrUmFwRFRhUmtrbFctOFZIMFhqLdIBeEFVX3lxTE1OSVNWa3NIcVVLbzhfa0xKMHdBbVpDRUpYSDNCZk81WVF6eDd4LS0tLWpTeUtuZHpmWnJmbE4zaW1jTEhEenVaMVlCNDJFRW9WejJvZnlDY3JxN0hLSU9Gc0xlUVFrUmFwRFRhUmtrbFctOFZIMFhqLQ?oc=5",
+            "title": "복지부, 제약산업 민관협의체 개최…AI 신약 개발 논의 - 뉴시스"
+          }
+        ]
+      },
+      {
+        "title": "AI 신약개발, 후보 발굴 넘어 임상·제조까지…민관 지원 논의 - 뉴스1",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fOVYwcV9fcVZUWFdfQW1sV0pvZk0ya0ZzaG5aS29DMHBMY2R6cUVCZ3NjcUxkOXprWmJnTWlxaDRoUExZZE4tZ0xpZ3ZCQWctYWNGblROd2V4Skxs?oc=5",
+        "pub_date": "2026-12-03 14:00",
+        "source": "뉴스1",
+        "summary": "AI 신약개발, 후보 발굴 넘어 임상·제조까지…민관 지원 논의&nbsp;&nbsp;뉴스1",
         "categories": [
           "임상"
         ],
         "source_count": 2,
         "related": [
           {
-            "source": "딜사이트",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9KUVZaWm45QlhMOUZYQWJxSDF2Z01RemZIWTFnRHNBb3U2VWxMYklhcHpzMld0MC1HQkU2ZjVFSHZoRE82NU5LZnRZMW9XRjQ?oc=5",
-            "title": "[기자수첩] AI도 엄두 못 내는 신약 임상시험 - 딜사이트"
+            "source": "더파마뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNGI0Vkh3N08tTlpodFM0V3RjZlljZVpVdGtfMDlERlBYeHhjZ0NYZllxWmlJSzRRVTNGUnJqc2hKZzVWaXctN2JDR3VxNE9fcEREdTJGb0E0Z3hjMFk0alZ6OTl5WE9VVUpQOGV1dWM0NUMwVE5QSFRkLUxzSllRRW1tcEZQODlIa2c?oc=5",
+            "title": "AI 신약개발, 후보 발굴 넘어 임상·제조 전주기 지원 추진 - 더파마뉴스"
           }
         ]
       },
       {
-        "title": "‘말로 신약 만드는 시대’?… 챗GPT·클로드, 바이오 영역까지 삼키나 - 조선일보",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOME1tVHd5ekszZ2dtNUE1MnRqVXBsbVlrY2NZZHgxWlRpNTlyT2RDYXdlMU8welpXek5aR3cxZFM1aTFiOVRPNGI4bGlTX1pXTzR4NDN6ZmVuc0NReFo0RGNRWTQ2UE1YUFlqcVJNNmxGSDlOZktnYUcxbW90Vjd5T2Q1VQ?oc=5",
-        "pub_date": "2026-11-27 06:03",
-        "source": "조선일보",
-        "summary": "‘말로 신약 만드는 시대’?… 챗GPT·클로드, 바이오 영역까지 삼키나&nbsp;&nbsp;조선일보",
+        "title": "이화여자대학교, 5개국 연구진과 AI 신약개발 글로벌 협력 확대…창립 140주년 국제심포지엄 개최 - 한국강사신문",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YUFlFUUpzTi1pcmt6eXA1TnB1TC1zbkVrc0ZCS2c2bXJtNHdMSGlJTmszZVNOcjZIbk9iNGtZbFUzRmcyZnJhdHNjQzAyd1B5UGJQUW04U2k1RkZhc003NzBTM1FmVTJ3bkpQNjRyckU?oc=5",
+        "pub_date": "2026-12-03 17:41",
+        "source": "한국강사신문",
+        "summary": "이화여자대학교, 5개국 연구진과 AI 신약개발 글로벌 협력 확대…창립 140주년 국제심포지엄 개최&nbsp;&nbsp;한국강사신문",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 2,
+        "related": [
+          {
+            "source": "이뉴스투데이",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIeWhRTllELWJMZ1dtU0JDY3o2YTNDM1VTXzk2WXhxTjJNajBKNHVuWTRteHJpVHFpaEw4NjY1WVFBRlUzaDk5alpobS1MTmp0UmxKLUZrU2dtZjdxWkFPMURORzdMQkxBWlpxT0syM0zSAXRBVV95cUxQZFQ0RkE4QVRZVUpEYVVvYTVnR2JOVlZlLVNPQnpyZWIxQjZ1QzN4aXZtQi05TkdrSjNZUGRUaHdmenY5bWxaeHR5R1c2a1lsSkNfMnBRWHI1b1AyV1B0N2pOb3A3amtwMnp1N1pOM0RwaXFDQQ?oc=5",
+            "title": "이화여대, 창립 140주년 기념 ‘AI 신약개발 국제심포지엄’ 개최 - 이뉴스투데이"
+          }
+        ]
+      },
+      {
+        "title": "AI 신약개발부터 mRNA 전달기술까지...케이메디허브, 글로벌 첨단바이오 협력의 길 넓혔다 - 프레시안",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9nVTZ1WUlRWm5OekdKdU5UVng0dlBmSDVPa2tfaXk4Y0ZRUTRpQlNxVWswaEZPOHFZbXZCX2hxQlc2LUFFRGo0MlFBbkNVdHp0cng2UGtneVlEUkF5QUFLMUpVem1BZ3NuMFNn?oc=5",
+        "pub_date": "2026-12-03 16:48",
+        "source": "프레시안",
+        "summary": "AI 신약개발부터 mRNA 전달기술까지...케이메디허브, 글로벌 첨단바이오 협력의 길 넓혔다&nbsp;&nbsp;프레시안",
         "categories": [
           "일반"
         ],
         "source_count": 1
       },
       {
-        "title": "의약품 ‘특허 절벽’에 다급한 제약사들… AI 신약 개발에 올 상반기 60조원 베팅 - 조선일보",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNnNibFdJMkdqQWJwdDdFalhReUdmLW1hT1hTMzFCS2h1RHBrNFpLNVlTMWNOQURaY215bDZYUDV1VW5rUHJtelhYcVVGRXRVejVKVWVVUVY2UDBkSFdMdTJMcVlJMjVaajVkYnZaYUs1LU9URTZxYjBlLWdUMmdkWVMwTQ?oc=5",
-        "pub_date": "2026-11-27 00:34",
-        "source": "조선일보",
-        "summary": "의약품 ‘특허 절벽’에 다급한 제약사들… AI 신약 개발에 올 상반기 60조원 베팅&nbsp;&nbsp;조선일보",
+        "title": "제5차 제약산업 혁신 민·관협의체 개최…AI 신약개발 최신 동향 점검 - MEDI:GATE NEWS",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ka1lIa1hYVWtfUHhxejFtcXFobkJuTk16S1ZEdDJXYkZibENSb3owZkNSQmp5R0lXSEJ0Z2lBeUtaeGRCYXd1SmNVMHlDY1lDcUE?oc=5",
+        "pub_date": "2026-12-03 16:46",
+        "source": "MEDI:GATE NEWS",
+        "summary": "제5차 제약산업 혁신 민·관협의체 개최…AI 신약개발 최신 동향 점검&nbsp;&nbsp;MEDI:GATE NEWS",
         "categories": [
           "일반"
         ],
         "source_count": 1
       },
       {
-        "title": "닥터노아, 이스라엘 뉴라라이트와 루게릭병 신약 개발 협력 - 데일리팜",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XYTNGYlpwSGdSZFVYNTdsMXNWaXgtaUF5azVYSkVSeXdKRVJ0MWk5OWlwNldhdTJNcV9aRUp6NGVWRVdpbDJlRVUxWG43MF93RHlJUkdn?oc=5",
-        "pub_date": "2026-11-26 19:08",
-        "source": "데일리팜",
-        "summary": "닥터노아, 이스라엘 뉴라라이트와 루게릭병 신약 개발 협력&nbsp;&nbsp;데일리팜",
+        "title": "길리어드, '제네시스'와 AI 신약개발 협력 확대 - 의약뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmQ2JDd0JjSXhkdlFxY21rM21SeXNJM0d5RE5TM2ZDSGp5ZWhZVWY4WUpMTlhVUUJOZGtod0VneW96YnFjSXRxck96NVJsRGNsZXZmVXB6bWRweHUxZEhnaDh3Vzl6OUdN?oc=5",
+        "pub_date": "2026-12-03 16:36",
+        "source": "의약뉴스",
+        "summary": "길리어드, '제네시스'와 AI 신약개발 협력 확대&nbsp;&nbsp;의약뉴스",
         "categories": [
           "일반"
         ],
         "source_count": 1
       },
       {
-        "title": "‘AI 신약 개발’ 갤럭스, 해외 투자유치·추가 기술이전 추진…2028년 IPO 목표 - 더바이오",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HLTJ5TDRQY3BzVVl2QUptNHdaX08xdGQtZWJiWGdiQWlPTThvNm9HUTF4aGxEZlhVLVlXZU5uUVNaVnJFVWZyM0N3cDhPNVFXNjYwaXdTME11VG83SzlPaHZhdE43Z2JtblpHNdIBcEFVX3lxTE1GYnl0ejF2TjlBcVlKLU1XYnNRdGJpck5GS1c3aURoVjk1a016N0dmVHlrQzFqWjNjb3Z2OHEtMDhJRzFfcjFvYnR4M3I3QzRYQXVGWWotYkhpbnVmcE1kVjEtSUJVV0FnQmk4bEtkU18?oc=5",
-        "pub_date": "2026-11-26 17:35",
-        "source": "더바이오",
-        "summary": "‘AI 신약 개발’ 갤럭스, 해외 투자유치·추가 기술이전 추진…2028년 IPO 목표&nbsp;&nbsp;더바이오",
+        "title": "신약개발 넘어 제조 현장까지…제약바이오 AI 전환 속도 - 프라임경제",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDeHNsZDNLZk5QY0dJRGpvM2ZNdHA3OFB5OHg2YU1SdkQ0RGpMTTR2cnlvenFQR3NJdGFNajlrZWFJNkJTWGc1Q19wVlN1b3lJT0xhejFjcmxMSl9kX1JPQm1nNVBUbVNsOWM4ZDZqR2JRQQ?oc=5",
+        "pub_date": "2026-12-03 16:24",
+        "source": "프라임경제",
+        "summary": "신약개발 넘어 제조 현장까지…제약바이오 AI 전환 속도&nbsp;&nbsp;프라임경제",
         "categories": [
-          "기술이전",
-          "투자"
+          "일반"
         ],
         "source_count": 1
       },
       {
-        "title": "원천 기술 플랫폼이 판도 바꾼다…알지노믹스·디앤디파마텍 수혜 '솔솔' - 핀포인트뉴스",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JZ3JkQWZYNXVJQjN2aXFRdDRaM2MwVHlrTkpRWGFWVDVfYnZlbm5RYnljNDdKRUlEUEZ0eTJ0ZmlGNjU1WndzcVY4clpZbzMtbmM0UEEwSF9oc0lJVG4wbTJfS0Q1SXRqUlN0NFgzdTlnemvSAXdBVV95cUxQcm9zb21oVG1sdzZNaHE4UjFQVHZfcWVLTWVIRm5EY3dpXzBFVGdBdVluc3k2MS1sVndYMFlEbEpaV2dkZXJQcXNmX1VPY3BzRWRkVmdYdloyZm50aTJHYWFfT1ZPeWYxQUFUVmJCMVdvYTVuOHpOWQ?oc=5",
-        "pub_date": "2026-11-26 17:11",
-        "source": "핀포인트뉴스",
-        "summary": "원천 기술 플랫폼이 판도 바꾼다…알지노믹스·디앤디파마텍 수혜 '솔솔'&nbsp;&nbsp;핀포인트뉴스",
+        "title": "쓰리빌리언, 신약 표적 탐색 AI 에이전트 개발…유전체 데이터 활용 확대 - 전자신문",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LWi12dFVOX2dkaDVHbEN3cTFGOUsyR0ZXLTNvaGJpR1NWRUdRM0dXNDVKbG1Zd2J4bV92c3RKQzdwY1ZaRE5NdWd6amo2UQ?oc=5",
+        "pub_date": "2026-12-03 16:02",
+        "source": "전자신문",
+        "summary": "쓰리빌리언, 신약 표적 탐색 AI 에이전트 개발…유전체 데이터 활용 확대&nbsp;&nbsp;전자신문",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 4,
+        "related": [
+          {
+            "source": "쿠키메디",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5OcGdzREp5LTY3UjFpdmtsbWNoelhfcE9kX1JFUWJmdkNoeTNjb1h1NDQ2NWo2NnRidUhRaHE5X19oME5WMTQzaTVuS0czM3lOdEJzcUNQUUdjeWZ5Sm9JMGxzbw?oc=5",
+            "title": "쓰리빌리언, 신약 표적 탐색 AI ‘모디파인더’ 개발…뉴립스서 공개 - 쿠키메디"
+          },
+          {
+            "source": "약업닷컴",
+            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zQTloSHBibHpjeFppYmhWN092UEFjcF9tWXhyWVZDcGdqZ0ZieWc4S2RjcE95RThjMlZhTFVHQ1RGaDcwZkVWaW12WVVQRXBsMXN2V1RESGNUZjRJdzdKd0VKaEZtWEk3WFR1SGFDV2VXRVJrRHNV?oc=5",
+            "title": "쓰리빌리언, 뉴립스서 신약 표적 탐색 AI 에이전트 ‘모디파인더’ 성과 발표 - 약업닷컴"
+          },
+          {
+            "source": "뉴스핌",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyR0JHTnFLYWRxbVFJdHMxQzJENTF1c1Vlb3NzcGxiOGJfM1luM0VjZXJRa1Nfd0t4LVdvaG90MmsyWHFlSVBvOEg5RHVaX3JEdDJOMFRBTm1JMWRy?oc=5",
+            "title": "쓰리빌리언, '뉴립스 2026'서 신약 표적 탐색 AI 에이전트 공개 - 뉴스핌"
+          }
+        ]
+      },
+      {
+        "title": "정부, AI 신약개발·제조혁신 전주기 지원체계 구축 추진 - 메디소비자뉴스",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xcE1UUi1QOGRmaW90MzR0WWVtV1g5WE5kc3N3b3FSNVdiRVF4UnhOVFFyOWs0Nm02TDdUNkNTQ1JKa3lWM3NuZnNRYTBFUEFNa0pSOVl2UktfNkJxVjFwbEk1cWlOZllzcEhCZU9sTm9ZUjDSAXZBVV95cUxNQVFudzB1Ylp5a3c4VG1ILW9RNlhHbENtdUNJWWxfTFlRQkdHei1ZOXdVRy14aFZYVlpWQXZnU1pFWUtGYV9CUHAwQ21oa3FkTlprVlZRX3FjX2VSejBtVTRCanhJSjhNNG9nNUZpbW1aekQ0MkdB?oc=5",
+        "pub_date": "2026-12-03 15:50",
+        "source": "메디소비자뉴스",
+        "summary": "정부, AI 신약개발·제조혁신 전주기 지원체계 구축 추진&nbsp;&nbsp;메디소비자뉴스",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 2,
+        "related": [
+          {
+            "source": "팍스메디컬뉴스",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YNHhpNXFRcTA4eW9YMUVKNDkwd2dabUZxWXhYS3F2MHhMMEoyOTFJRkRjdUkzbW0tVGF2VzE3cVgwYWE4V2VfVVdpUXdMNEtrc3g0LUM3UWQyRWZ4QWp6Z3puNnF4X0tacmNmODdTV3c?oc=5",
+            "title": "“신약개발-제조 현장서 AI 활용 확산하도록 전주기 지원체계 구축” - 팍스메디컬뉴스"
+          }
+        ]
+      },
+      {
+        "title": "복지부 AI 신약개발 전주기 지원 모색…제조 혁신까지 확대 - 메디칼타임즈",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6QnR3d0UzS0M1a1hzMllTdGZMcEJXVXBVYmhCRVNJMzhQZlp5Y0szWE8tVmw4R1VfMjZhRG9LOXhiYXJqTHlNZWgwTFlHcnI3R0d3QmU3MU9DMGhUUkhlWXlhRlVEdkRoMTFsR0tPT3ctZ2c?oc=5",
+        "pub_date": "2026-12-03 15:30",
+        "source": "메디칼타임즈",
+        "summary": "복지부 AI 신약개발 전주기 지원 모색…제조 혁신까지 확대&nbsp;&nbsp;메디칼타임즈",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 4,
+        "related": [
+          {
+            "source": "전자신문",
+            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRREdQcDRFc1ZoWGRxWGYweUpLNnl0cDZhZ1lCSk5DVEVpMmZxNUhmSk1zNEtjdHI2ZWh5N3VuaGJ2Zll2Zi1wTzdxR1Mwdw?oc=5",
+            "title": "복지부, AI 신약개발 전주기 지원 확대…제조 혁신 방안 마련 - 전자신문"
+          },
+          {
+            "source": "의학신문",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SR2JBb0xMR3FEdUtlVGdZcVk4dzg0b3VrblZSX3NvYno5WHRsbnlYa00xOHJ0MDBQZkNReGVoLU15TG5xbGFrRWJuWUhxUks1dHlYN1lzUFVlaElNRmlBZTJVMWZ2Z3NTbWc?oc=5",
+            "title": "복지부, AI 신약개발 전주기 지원·제조 혁신 방안 마련 추진 - 의학신문"
+          },
+          {
+            "source": "아시아경제",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xNVIyaHhqXzVleWpLejhUZFJKRFRNREFjZWpLU19jOVhldXVmSXhQQkw4dzR5ZlprRUY5QnhfbmxnenUwa2J3UlhEWnVha0Jra1ZsMFhvTERheW5xZHJyTA?oc=5",
+            "title": "신약개발·스마트공장 전환 속도…제약바이오 전주기 지원 모색 - 아시아경제"
+          }
+        ]
+      },
+      {
+        "title": "이화여대, 5개국 석학과 'AI 신약개발 전 주기 플랫폼' 구축 나선다 - 파이낸셜뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjY1hKY3VNdHM5YmVjUVZzOGxPRncwUEdGSS1JTEZrZzhMYWpIQzZnSFBybTF4RVI1amVZYnlpXzhFZUFXR25QT2JkVURzM2Y2YnA2aXd6YzhTdw?oc=5",
+        "pub_date": "2026-12-03 15:19",
+        "source": "파이낸셜뉴스",
+        "summary": "이화여대, 5개국 석학과 'AI 신약개발 전 주기 플랫폼' 구축 나선다&nbsp;&nbsp;파이낸셜뉴스",
         "categories": [
           "AI플랫폼"
         ],
         "source_count": 1
       },
       {
-        "title": "\"기술이전 잘하면 뭐하나\"…'주가 바닥' K-바이오 - 뉴시스",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xRWpqa1hWeFVIRlY0a0NOU3NxY1pGNmI2TGk2Q3FZZWt4TjVUamF2V2ZfQThhd2NyQlRhejJRb2o1c3RuSVlUSnFkQmtlX0FZMWxBakh0WjdHYzh2cmJNbNIBeEFVX3lxTE1JamkyTG1mOTY3NVN2WF9xcjRQN2pHNXE3OUtUTmRsYzZfQXItaDFpYTV1R2ZzN09YWDd4dHdmMjdMWTQ4ME1lbDZCd0VhMk9FNUdIeElTbno2aDM0enhnSVI0aUJkOTFCRklFZEhWdEZwVkdVMGl0dQ?oc=5",
-        "pub_date": "2026-11-26 14:43",
-        "source": "뉴시스",
-        "summary": "\"기술이전 잘하면 뭐하나\"…'주가 바닥' K-바이오&nbsp;&nbsp;뉴시스",
-        "categories": [
-          "기술이전"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "닥터노아바이오텍, 이스라엘 ‘뉴라라이트’와 AI 기반 ALS 신약 임상 개발 협력 - 더바이오",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yNUh1TlF3WGdIUHMtXzlrWlBYOVVaaU5tUzk0WFJseTNZS01wWEZxWEs5bThDVGZQZFRjU3dFUEJqWVBCMU5ZaUFNYkswSXhQaDRCN3N0bTQ0dmhZcjlYZFQtTWhmcDBHa01xamE4ZjLSAXBBVV95cUxPMjVIdU5Rd1hnSFBzLV85a1pQWDlVWmlObVM5NFhSbHkzWUtNcFhGcVhLOW04Q1RmUGRUY1N3RVBCallQQjFOWWlBTWJLMEl4UGg0QjdzdG00NHZoWXI5WGRULU1oZnAwR2tNcWphOGYy?oc=5",
-        "pub_date": "2026-11-26 11:25",
-        "source": "더바이오",
-        "summary": "닥터노아바이오텍, 이스라엘 ‘뉴라라이트’와 AI 기반 ALS 신약 임상 개발 협력&nbsp;&nbsp;더바이오",
+        "title": "AI 신약개발, 후보물질 넘어 임상·제조까지 지원한다 - شبكة تواصل الإخبارية",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpNjc0cmlpQnVoZFdLejI2cXVlSTM4aXN5OE9CNU15aHlhRm5jNGUxUTNITjVoZkYybDRHTm96MV93R1M4eGJKV0FHNmZvVlR4ZDZV?oc=5",
+        "pub_date": "2026-12-03 15:10",
+        "source": "شبكة تواصل الإخبارية",
+        "summary": "AI 신약개발, 후보물질 넘어 임상·제조까지 지원한다&nbsp;&nbsp;شبكة تواصل الإخبارية",
         "categories": [
           "임상"
         ],
-        "source_count": 1
+        "source_count": 2,
+        "related": [
+          {
+            "source": "재경일보",
+            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NWlM4OTlQUy16Ujg0Y3dkSnZUc0VZTXluLUhUMHhRZF9udHZ3bDFmTkFLTnhkLWY5Uk8tX1h3aGxQQlhvSmhubGtYVQ?oc=5",
+            "title": "AI 신약개발, 후보물질 넘어 임상·제조까지 지원한다 : 건강 - 재경일보"
+          }
+        ]
       },
       {
-        "title": "[인터뷰] 아이젠사이언스,“실험과 임상으로 증명되는 AI로 실제 신약 만든다” - 바이오타임즈",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aRzE3a0lBRThjNG5HTVRBRDd2UFJzSDdSanVDSGJwckZZcHJSUHg1STYta3RMWjlYWHNaX3RXTGQyM3V0VGdCY3BzdzZtbl9BSXMyRlpiVXVpLW1kamIxTFlLMVhaMlBPRmVQQw?oc=5",
-        "pub_date": "2026-11-25 17:37",
-        "source": "바이오타임즈",
-        "summary": "[인터뷰] 아이젠사이언스,“실험과 임상으로 증명되는 AI로 실제 신약 만든다”&nbsp;&nbsp;바이오타임즈",
-        "categories": [
-          "임상"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "셀트리온, 후보물질 도입 이어 AI 발굴까지···신약 개발 전략 다각화 - 뉴스웨이",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05Ylh3R3dPYk5zSjItRmFNelNQX3ZlQTdXbjVGNDU5UWhtbldrdmwtaERwaGI4bEU1bmwxb2QyVE10SFJIY2tXbVVJMWRJZ1oydlVISy1ld19Yb2poSnFQOW04VFd5alFpcGc?oc=5",
-        "pub_date": "2026-11-25 16:47",
-        "source": "뉴스웨이",
-        "summary": "셀트리온, 후보물질 도입 이어 AI 발굴까지···신약 개발 전략 다각화&nbsp;&nbsp;뉴스웨이",
-        "categories": [
-          "일반"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "JW중외제약, AI로 발굴한 STAT6 저해제 비임상 진입…정부 지원 확보 - 메디컬투데이",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00emt1QVJxZHRKS200SGZOTFMwZE8xRmtTZHVyendBWFh1bkNNNnRsTmNtcjN6SVYtUE9WU29UX2Y2aHd4UTY1R1o4UVVYTDFNUm1ueERNYUczZ1RDMldlOFA4Nl9qTVdDeURKTg?oc=5",
-        "pub_date": "2026-11-25 13:13",
-        "source": "메디컬투데이",
-        "summary": "JW중외제약, AI로 발굴한 STAT6 저해제 비임상 진입…정부 지원 확보&nbsp;&nbsp;메디컬투데이",
-        "categories": [
-          "임상"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "JW중외제약, AI 발굴 STAT6 표적 식도염 치료제 비임상 지원 - 파이낸셜뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RUGZSNmxSVWJ1TzFpZno0LUkzdng4eXpDVVVtTXAzMHczSUMteFQtTzNPTnhkVjdHOFZheWQxNVdYdWpGcWpJY1h0VnJ3STBONVpZT0w0M3ZkUQ?oc=5",
-        "pub_date": "2026-11-25 11:03",
-        "source": "파이낸셜뉴스",
-        "summary": "JW중외제약, AI 발굴 STAT6 표적 식도염 치료제 비임상 지원&nbsp;&nbsp;파이낸셜뉴스",
-        "categories": [
-          "임상"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "\"AI로 10년 내 암 치료 어렵다…신약 개발 4년 단축이 현실적\" - 디지털투데이",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xczc5bHRUcXBCaFBsSHNISGY4aERqeVlvRG5pbzVwUzJrellCcFJXekd1N1psZnZaNUN4R2pHcU9lRGoxV3MwQTJKUlpsSjFGWGtPcHpobHdXQVlrRWk1d0hSbWdpTTBScDhHdzA5ZTQtU1U?oc=5",
-        "pub_date": "2026-11-25 09:41",
-        "source": "디지털투데이",
-        "summary": "\"AI로 10년 내 암 치료 어렵다…신약 개발 4년 단축이 현실적\"&nbsp;&nbsp;디지털투데이",
-        "categories": [
-          "일반"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "이노보테라퓨틱스, AI로 신약 개발 속도 높인다…2028년부터 기술이전 본격화 - 이데일리",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYmxmNXZHdi1ZZ3o5dHJ2VTBRR1pjNzRYY2VXczFwNmE0WEQ1bXRXRm9KYXhHWEVuUDRxSnUtNDZ6cFhYRE91VThDZzFDb0E0VXRHX0czNUozUEk1ZnJla2NSY1hJQmxFRkNIUmtvZk9PUE9BTVlYVmQtX2hpT1FpMg?oc=5",
-        "pub_date": "2026-11-25 08:39",
+        "title": "이화여대에 글로벌 전문가 집결…AI 신약개발 협력 모색 - 이데일리",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNjJlaVZyN013dU5xazd4QTVfMkJZM1hGRnk2RG5kUmpXLWQ5cFRXU1YxbTE1Y3BVYkFDa192UzQzTnhCLXp0V0dDc0VuODExcUc2N3U0elczSkZvblIxSXM3ZVFrcHd1MHpsOGJGZnk4azFqdmVrZTlUeUpBaEM3Ng?oc=5",
+        "pub_date": "2026-12-03 14:36",
         "source": "이데일리",
-        "summary": "이노보테라퓨틱스, AI로 신약 개발 속도 높인다…2028년부터 기술이전 본격화&nbsp;&nbsp;이데일리",
+        "summary": "이화여대에 글로벌 전문가 집결…AI 신약개발 협력 모색&nbsp;&nbsp;이데일리",
         "categories": [
-          "기술이전"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "\"강스템바이오텍, 내년 글로벌 기술이전 기대감 고조\" - edaily.co.kr",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ19xN2RLY1dDOFc2cEVBcTF4SG9xNmFjVjZwSlpKNFlJRTlYWDNzVURsVkw3ZFl2ZV9fajhWd1ZYUGpqZ0d5QTFQTkVfa3RRYVNnVmxYUGtCRFRQVHdNdTJ5NGhOT2pid2NyeUNRNjdfeGdWcGJVOGlaZmNjc0pudw?oc=5",
-        "pub_date": "2026-11-25 08:17",
-        "source": "edaily.co.kr",
-        "summary": "\"강스템바이오텍, 내년 글로벌 기술이전 기대감 고조\"&nbsp;&nbsp;edaily.co.kr",
-        "categories": [
-          "기술이전"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "차바이오텍, 루푸스 신염 신약 개발 탄력…글로벌 기술이전 노린다 - AP신문",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XQkw2azRmYkxXQW94T2gyVVBEa1BhRlVkV1JabmUwQml4SGZGNzZvYy1PZDVtT2x2U3drYzJTeGhSQ2xNS1Y1Zmo0WDhvYjJDa3J6NnBxcHNxQ05KSDN1Y2hLUnlmbnFa0gFsQVVfeXFMTzF0ajM1SnluMjd2STVKMlFGM1ZEVGpHOHRBRmJZbEJCYm1uMGw2YjB3aGhJcWx2eWhDOHVXVzJUM25qSDdTQS1XSjVZaThWTlYwN2huM0VOY1FVVEpneFFLRjEzUjZWVkM1OFo2?oc=5",
-        "pub_date": "2026-11-25 02:39",
-        "source": "AP신문",
-        "summary": "차바이오텍, 루푸스 신염 신약 개발 탄력…글로벌 기술이전 노린다&nbsp;&nbsp;AP신문",
-        "categories": [
-          "기술이전"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "임상 성공하면 영웅, 실패하면 사기꾼… 우리가 놓친 '이것' - 히트뉴스",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LS1M0NlZxbzNHRklJUy16UGdwVFBWUWp5a21xdkVPU0ppeTlLUmFHZXh0WVhnTGQyaS1UTHBPeklMT0NDMGVoZHkwYl9LUkpCRmdtYXlndDNzSXZQYVRfU1VSQjh0Ti1KR0pJ?oc=5",
-        "pub_date": "2026-11-24 17:00",
-        "source": "히트뉴스",
-        "summary": "임상 성공하면 영웅, 실패하면 사기꾼… 우리가 놓친 '이것'&nbsp;&nbsp;히트뉴스",
-        "categories": [
-          "임상"
+          "일반"
         ],
         "source_count": 1
       }
     ],
     "international": [
       {
-        "title": "Biology Is Outsmarting Investors Betting Billions on AI Drugs - WSJ",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMXNBY0I5cDJoTFV5dFZjMmw5cUswRUtuOElKS1JOTEQzR3hKcThFZ2Z5VTc3UHhDTm1ta0xidE9fNVFROENUTVJoQmM5WmxFdkUxd0d5SE9IaEZ6cmlRelNyTmtocVkzS3BWYWdLdFpEZ0Y1bDZiMlNvYVlWNFhaUlQ0WHFzRU9WbktZRGw0MU12NU9ua0FqVklraGlCSzUtVzgtemdn?oc=5",
-        "pub_date": "2026-11-29 19:30",
-        "source": "WSJ",
-        "summary": "Biology Is Outsmarting Investors Betting Billions on AI Drugs&nbsp;&nbsp;WSJ",
-        "categories": [
-          "기술이전"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "Bide Pharmatech Board Secretary Zhou Yu: AI Drug Discovery Outsourcing Orders Pick Up, Gross Margin Rises Five to Six Percentage Points - BigGo Finance",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tVktfVGZRb09HbU41OXVOWVN1UldxV2sybEQ2U2FGZnFwMVRzOVh1dWxjR21vV3VWNDZSeDdBaWkzNmktcl90T1RPNVBzR29zUVI3c180TmZjZENZalRCSnUyZ2hleklpd0s4ZkFxX0wzaXRkYVE?oc=5",
-        "pub_date": "2026-11-29 12:35",
-        "source": "BigGo Finance",
-        "summary": "Bide Pharmatech Board Secretary Zhou Yu: AI Drug Discovery Outsourcing Orders Pick Up, Gross Margin Rises Five to Six Percentage Points&nbsp;&nbsp;BigGo Finance",
+        "title": "Video | Siddhartha Mukherjee on AI, Cancer Research And The Future Of Scientific Discovery - NDTV",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVldCeFR1Tk5jYUkwR1lnV0dYYXRPVGUyUlpEN3FsZGRTQmRsVnlja3JKWUVLX0FLb3FFNXVaZDVybEZXWUFOZUl6cDEzYVpKdlluOE9GVll6M0hwTTdRVjBpZ09FRXdIVzNRbTJ2WFBHNy05WVZqclNZR0EySkdQRi1mZk1ES2NJMkpBVE1waGhtNklxRXV6UzdpOUxfUExQYk1hZHoyWEVLOWFpdnI5RGkwMEdHdUE?oc=5",
+        "pub_date": "2026-12-06 19:42",
+        "source": "NDTV",
+        "summary": "Video | Siddhartha Mukherjee on AI, Cancer Research And The Future Of Scientific Discovery&nbsp;&nbsp;NDTV",
         "categories": [
           "일반"
         ],
         "source_count": 1
       },
       {
-        "title": "Spain Renews EU-OPENSCREEN Drug-Screening Pact: Total Fee Ceiling Flat, Two Labs' Caps Fall 42% - Tech Times",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTWwzaGwybXZ1WlhkVlZEQ0NjVHFVcVN6NVlEVEVSclQydHRLZllzQ1NDZm52YXNTc2VpMlVMZ0ZvWkcweWtBZ2lNTFg5R1lUM183UWNQMUtzRFgyZlk3ZlZKSkhKQ2tIeTZfNGtvdFIzWk9HWFRFRXhvVjRYNjZ2NXBYQVFLSVV3RTkyOWwtTzI3aUtDRlRnLUJSRi14UEdYbzcyekQ0TDVkdHpDTnA2N0lvQVZvT0hVRE9FUVFodkxXUG1sbzhKUzFRQWlfcVJYZ3h6ZUNBQVNLSkdXSzVz?oc=5",
-        "pub_date": "2026-11-29 11:54",
-        "source": "Tech Times",
-        "summary": "Spain Renews EU-OPENSCREEN Drug-Screening Pact: Total Fee Ceiling Flat, Two Labs' Caps Fall 42%&nbsp;&nbsp;Tech Times",
+        "title": "Novo Nordisk opens $250 million AI drug-discovery lab and biotech incubator - Superpower Daily",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcDA1SFNld1RfbFlwdEs4YWxBbGhrX0lvTWZ5c2Nyckl0WXdSaWxabmdsRkstclZqbW5lT3dVYkdNRzBrOTVGcUdVdWw4U0dJT0ZhYXhxbVp3MmE5ZGRoQ1k2S3BlSDdhdEVCdEJyTmktaUlRYk5FT05JQkFEX0NjY0p4N0tkZENPeDdESFBzQUNUelpvZDNaSFZidDU5VHBDWTJEa0V4eHNFYkJ4?oc=5",
+        "pub_date": "2026-12-06 18:45",
+        "source": "Superpower Daily",
+        "summary": "Novo Nordisk opens $250 million AI drug-discovery lab and biotech incubator&nbsp;&nbsp;Superpower Daily",
         "categories": [
           "일반"
         ],
         "source_count": 1
       },
       {
-        "title": "From Obesity Drugs to Cancer Treatments, Chinese Biotech Expands Its Role in AI-Driven Drug Discovery - https://economy.ac/",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wbmdvajF5LUpkM3puR05xUzBoUU5UazMtMm81ZUZ1LWpkS2JWZ1RLVEw0WlY5UGdLVWktbVlrMzFJdGhrMXlyQmVMc2J5ZjQ4M2VQYlJoQjJqdw?oc=5",
-        "pub_date": "2026-11-29 10:48",
-        "source": "https://economy.ac/",
-        "summary": "From Obesity Drugs to Cancer Treatments, Chinese Biotech Expands Its Role in AI-Driven Drug Discovery&nbsp;&nbsp;https://economy.ac/",
+        "title": "Novo Invests US$250m in AI-Powered Research Lab Facility - Healthcare Digital",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVDZtYVZZWTZRRm44ZkZraGU0cmx2cUZOU3BsNVdBVmVSWlh6UnQ1aFUzOXBDZ3NDOU5XMVpHWUY4MGVYX1c1OXZ1MEdmMUtNSjAzWWlZcFhDV1BoZ3d6SmdIMGp6bDdQTm5XQS1yMzkwRlNnRzRtOEVhamw4WUYwUktiWFl6MllDb3V4aHNRdkxWbjhyaUtpcXFTQjF4T0tkZEFoR1JfMjViNDlId0tTbTBnVQ?oc=5",
+        "pub_date": "2026-12-06 18:00",
+        "source": "Healthcare Digital",
+        "summary": "Novo Invests US$250m in AI-Powered Research Lab Facility&nbsp;&nbsp;Healthcare Digital",
         "categories": [
           "일반"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "Drug ads can sway AI’s medical advice, study finds — with potentially serious consequences - شبكة تواصل الإخبارية",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Da3dEQWFTaGFpbkFrQUF6a0hQeHF6WXFlWUo1c3JTazdpendvYjl1enVLSENjWUVjNFZfREJIUy0zZlZsSUNhM0RIejBjUDRXbTk0?oc=5",
-        "pub_date": "2026-11-29 04:55",
-        "source": "شبكة تواصل الإخبارية",
-        "summary": "Drug ads can sway AI’s medical advice, study finds — with potentially serious consequences&nbsp;&nbsp;شبكة تواصل الإخبارية",
-        "categories": [
-          "임상"
         ],
         "source_count": 2,
         "related": [
           {
-            "source": "New York Post",
-            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUHRXU3dEZHpjb2k5ZXZfNWdQWDNUYy15U2ZWWG9mMmJJLU9SM3pKcUVzUGlLMHJtZC1VWjR1a3JyTGNEOXYyS1JnZG9EYnA0ZThQMjhBOS1yUDNaWXAzc1dzY0s2WVJtdFhfWFRDX2dxUW5MYVhlaFdiZVJxSE5wNmtoNm1QdTVqNXhfQ0FBdw?oc=5",
-            "title": "Drug ads can sway AI’s medical advice, study finds — with potentially serious consequences - New York Post"
+            "source": "pharmaphorum",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FQ0doTDRvT0I0RGx2WUVkNllGbEVGcUs5SDdlbHdlcFBNX09LU3Q1WVVTTURpUnBNaWFpYkJOMldGS2VjV3l1LXZKYkQwa3d1dFJDem5jZVU3Nm5RZUt1M1RhN1VyOHp6Vy1pVW9qci1YUXYy?oc=5",
+            "title": "Novo opens $250m AI lab in Massachusetts - pharmaphorum"
           }
         ]
       },
       {
-        "title": "David Sinclair’s Longevity Update: Aging Reversed in Humans, Cancer Cure, and AI Drug Discovery #317 - BigGo Finance",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3TXRiNUVxd3hiUThsQTJsSWJLZ1N0NFZSbEdyUUNoN21reFZTb0EtUUlBcWkyVDJJZUNqTF81OWhCVkhzSjFuYXd6emNFQy1Sb1VnX2IyMUNIMjVUZlhz?oc=5",
-        "pub_date": "2026-11-29 01:57",
-        "source": "BigGo Finance",
-        "summary": "David Sinclair’s Longevity Update: Aging Reversed in Humans, Cancer Cure, and AI Drug Discovery #317&nbsp;&nbsp;BigGo Finance",
+        "title": "TiE Boston Launches Life Sciences Group with Discussion on AI’s Role in Drug Discovery - INDIA New England News",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc1drLWxJZmY4c2U1NFk2R01pOWdreHIzQmh4NU9FLU1iRUtoVWh3b3JRWFhEMl90aXM3czRFQXUtWjVOcVRLTWhKV0kwSU1IdWZqTWp3ZmtiWV9vSld3dlgtVDllNE16ejc0MHFDM0FkS01fc1kwUTloZW1hdERneDJaQ0N2dlI1YnpxLU9XYW9KNGtnMDhYaTJpUFplcFNfX3J3T014VG52THdUaVJ1b2hDY1U?oc=5",
+        "pub_date": "2026-12-06 00:26",
+        "source": "INDIA New England News",
+        "summary": "TiE Boston Launches Life Sciences Group with Discussion on AI’s Role in Drug Discovery&nbsp;&nbsp;INDIA New England News",
+        "categories": [
+          "임상"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "How AI Is Advancing Cancer Care At OSF - RiverBender.com",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVC0zLW4zNl81cHdXekJIVWd6NHdIcDd2Sko1NmZxR2FVUjJqcFRxMlU0WThnOXQ2NERkYzVSaENhM3Y2RldlZjJ1c1NPQk5KbmRkc3dlZ2x2VGhydjloT25zSUxubFEzandsWi1ibktfUURtbWRLRnl0REZrTTA0dEJUVkhtU0FWYzJBeEctM0daeWs?oc=5",
+        "pub_date": "2026-12-05 23:15",
+        "source": "RiverBender.com",
+        "summary": "How AI Is Advancing Cancer Care At OSF&nbsp;&nbsp;RiverBender.com",
         "categories": [
           "일반"
         ],
         "source_count": 1
       },
       {
-        "title": "Sanofi, Danaher, MSD: This Week’s Top Healthcare Stories - Healthcare Digital",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMlMxa0ttN3lJbkNyM3VfRGR1QnJ3a1dTOHQ1dk5BNlRhM213MmFVd1Vlb1h2VE1ZY1NfZWZXRmFycU1UaGNMZktMcnBQU3VGUEtoNTVXLUhQS0xOSUttMW5NRkMyOHJNZ3lDeWhMRHM2RDRLMnRwbXQxTDFOOW5JSjhRNXRzYWxXdlBsSEluN2UwMDVoNTRrTmJtNkpHeHNPNUdOV0lUbjJGV2IyWDZUTHYzbUlWTm1NZUNn?oc=5",
-        "pub_date": "2026-11-28 00:25",
-        "source": "Healthcare Digital",
-        "summary": "Sanofi, Danaher, MSD: This Week’s Top Healthcare Stories&nbsp;&nbsp;Healthcare Digital",
+        "title": "Agentic AI Enters the Trial: Who’s Accountable When the System Makes the Call? - The Clinical Trial Vanguard",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOajNmVlhDUEQtWkVZS1RDT05OMFZQVDJoaE9hU2NsZnJxelJndWhLVG5rbElYVmVzNDlkZFR2S2Z5QnpyXzl6ZTJtUmlUWkxVYVR2OUhTeTBEV1dGWXFiUGtVS1JUTDVGYXRRcDhtenhnSGdrRVRXTVk5bHExSmpQNFA0dWFTVmVWMDJ1X1plM2VBek5EcHBDTG9hMVA3LUIweXEtVE5mQ20wSWI1TEJwTm94Rm96LUYxRzNsbC15SQ?oc=5",
+        "pub_date": "2026-12-05 17:21",
+        "source": "The Clinical Trial Vanguard",
+        "summary": "Agentic AI Enters the Trial: Who’s Accountable When the System Makes the Call?&nbsp;&nbsp;The Clinical Trial Vanguard",
         "categories": [
-          "일반"
+          "임상"
         ],
         "source_count": 1
       },
       {
-        "title": "Tempus AI and AstraZeneca Extend Oncology Partnership to 2031 - Voice of Healthcare",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQV29FbWViT2FaR01DWTBKVWJxcG00XzlMYm1iZWhyWXF5T1JhVEt1MUkxVUVtRldsdmRmamtwbHVyNFVCLXl6VEpFRV8zTU42SlU0TzRFS3FibndLYXNtUlpuVDRpd0pGSU1aaDR6S1hOS3NoTUJkbVRJSFFLWUxBS1ZMZFQ4SzYtdndPZnlRUUtoeWlqN2c?oc=5",
-        "pub_date": "2026-11-27 22:17",
-        "source": "Voice of Healthcare",
-        "summary": "Tempus AI and AstraZeneca Extend Oncology Partnership to 2031&nbsp;&nbsp;Voice of Healthcare",
-        "categories": [
-          "기술이전"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "China’s Tencent makes AI drug discovery breakthrough with Nature paper - South China Morning Post",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYUJVQW80Vk1pX0tzaEdkTmxIUmZITDZweW5JUEgzdHg5d0R2czE2R1dOWDlGYXZPNTBfNnJJcnJTLVY1NjJJZ2VGeU5vVmhKLVBCMkFUODk4Y2F3ZmJWS25IcnJOZUNYcWF3eTgxdmQ3N0xacUlES2hOSDhqblRCaVNDWFBycXdsMFF6S3AxaU0wazVCQUdRZ0IzWHluT3FCdjJHbzg0TWQtSjJCZFNqV3cxbkxQcmM4MFHSAboBQVVfeXFMUFVsU2Z2V2xQbmhtZTllaFdra0QwV3dhdGxRX1ZTQS1uY1dCUHp4RVdqcjN5eElKY1JvSnFPVU1YclFhNWlqTG1WYjhtTWdiVlhZV2p2Y1VFYmVNWDFGbENwOGNxMHJkLVZ5SFp0NzJ3LXhfMEZQRnZrLXpwYklqMC1hWmJrTTREVnFWS05rZy1lQTZrcVB1UHNSSmstYXExS0M5aXVDUEQzQk9tOFhhTVpsMUNTdzlIMXhB?oc=5",
-        "pub_date": "2026-11-27 21:30",
-        "source": "South China Morning Post",
-        "summary": "China’s Tencent makes AI drug discovery breakthrough with Nature paper&nbsp;&nbsp;South China Morning Post",
-        "categories": [
-          "일반"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "Cash in as drug companies get an AI boost - MoneyWeek",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTnc1V0VJTFY2elhCTDhqemd2aC1vMzlJMkdmV1BvVkZaM3QxNGhkY2l5Sm9maVdFM21zRFNPZGpya3RhLVA5SVRfOUhQS29VSU9GYTQyUW5oLWdxUWRmRnZxdkM2dTVid3d4WEJVd281WWRSZTR1N2p1YnlxOTFLMFZYUDZ3S1UyX2pCcWY5UlRlc00?oc=5",
-        "pub_date": "2026-11-27 21:30",
-        "source": "MoneyWeek",
-        "summary": "Cash in as drug companies get an AI boost&nbsp;&nbsp;MoneyWeek",
-        "categories": [
-          "일반"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "Emirates Drug Establishment explores AI applications in drug discovery and regulatory assessment - Zawya",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVGJZSnF5TmF1ekktTEdHU3hPbG9CSHFfZmlSRnEzODNETXlxblVuYlBvNjZjNUE2Y0ZXLWRHUy1Ta3NxOFFHd1ZyU3duSGlmMFY2bzBLXzJNUUc1NmhCZHZua2RhT2lXOVhuTnhXZ0NRUkx3Y0JlQ1FHdWZUQXdHaDFoNjBGZUV3al9Xazg1aVh0dGtOVmx2czV2Yy1keDVqUUxQZWNia2hFR2pVVWdGSks2UkRLUUVtRjExcU9KVG1ZYUxnWFVadEtZdlBtMzZGOExaYkVOU2FjRHc?oc=5",
-        "pub_date": "2026-11-27 21:12",
-        "source": "Zawya",
-        "summary": "Emirates Drug Establishment explores AI applications in drug discovery and regulatory assessment&nbsp;&nbsp;Zawya",
-        "categories": [
-          "일반"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "£20m Cambridge hub launches to advance human disease models and AI drug discovery - Business Weekly",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUkN3Y0piLW10ZENOUFlkSjFUQ2p2T2E1dzhDdDBQRFhNcWlCbHkxc1NEcnpNd0t5OG02ako3Z2tWeUp4R0lTNE1oOC0zN2RuZTJ0SFR5NS1ZMHBMZlNKbHVOX2cxWE55ZXhsTTh2cDFzMWR4ZUlnV0xfbkIzV00tdDJDMmFla3hRcERwNjNFcXFHVms3UnQ3cFpJM2EyOVJzSUYzZlBSU3BEZlJPank0aTNLOTllcHAzU0IzQkhR?oc=5",
-        "pub_date": "2026-11-27 17:25",
-        "source": "Business Weekly",
-        "summary": "£20m Cambridge hub launches to advance human disease models and AI drug discovery&nbsp;&nbsp;Business Weekly",
-        "categories": [
-          "일반"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "What Happens to Drug Patents When AI Biotech Companies Fail? - The Scientist",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSVZ2YnJQRS0yeHkwaV9US08tNDZYX01DLUhfOWs5WDBOeVVhVkExOEFqcWRjdXZpMTcxVzMwRk9WOFpBWVZWV3VONWNqd0RwYWRzMGstNXdsOFZ5Z1pJbDV3c0swNXV2R1FqaExUcm1sLXNFejE3MlZqc3lvVS05MkpNY3JWQV83cDZGUC10OXd2ckpTOVVCX1hUYw?oc=5",
-        "pub_date": "2026-11-27 14:30",
+        "title": "How an AI Crash Could Stall Quantum Drug Research and Development - The Scientist",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS1RfRWI2TFNEOEZMWVhaZnlaM3gxeUhuVmx6enJxa1JqeGFfcGJKaHBvRWJxbnl1WFBkUjIySTl4RERIVWJWeGZYWGpfZ2cxX0t0b0I3UVNmU3lfSTM1Qm5HU2pVWS1LRDdyOTFQR0VnYWtHYU5oR3NZdmkySDM1T1FjRmthUW5DZm0wOEpPUFFyMFdXNEhGN0NhYXFid3c1LW5B?oc=5",
+        "pub_date": "2026-12-05 14:16",
         "source": "The Scientist",
-        "summary": "What Happens to Drug Patents When AI Biotech Companies Fail?&nbsp;&nbsp;The Scientist",
+        "summary": "How an AI Crash Could Stall Quantum Drug Research and Development&nbsp;&nbsp;The Scientist",
         "categories": [
           "일반"
         ],
         "source_count": 1
       },
       {
-        "title": "InnoVo Therapeutics says four clinical-stage drug candidates and licensing deals demonstrate its AI platform capabilities - 머니투데이",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rNVVyM0pUVDRYVkplaWRrUnhiUlJvdk1LRTNXVUt3V3daaFN6RXBfdlFPVHhMNEZaQWpIX21GX1QyZ2pCN0ZucnFOLXhlT0RIVF9ZOXFrLWFnR0V5Ukw4MC1lQ2dzdjBXTGJpeTFn?oc=5",
-        "pub_date": "2026-11-27 12:28",
-        "source": "머니투데이",
-        "summary": "InnoVo Therapeutics says four clinical-stage drug candidates and licensing deals demonstrate its AI platform capabilities&nbsp;&nbsp;머니투데이",
+        "title": "AI Drug Discovery Boom Continues as Nvidia, Google Both Roll Out Biological Models; Wet-Lab Demand Emerges as New Bottleneck - BigGo Finance",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KaUFFdXRLMVBFa1FaMkJZcmZ1dnBacGlqQ1h3UXpvdUVTVUVGeE5nd1lsVVJrYWROQ2JsU0c4N25ON3pLdGI3WGFqeUlFdHhkTmtpSXE3ZDhSc05WSWxBR25PdXdnZ3BjUTNvWnJBbERFRjRHc1E?oc=5",
+        "pub_date": "2026-12-05 11:35",
+        "source": "BigGo Finance",
+        "summary": "AI Drug Discovery Boom Continues as Nvidia, Google Both Roll Out Biological Models; Wet-Lab Demand Emerges as New Bottleneck&nbsp;&nbsp;BigGo Finance",
         "categories": [
-          "기술이전",
-          "임상",
-          "AI플랫폼"
+          "규제/허가"
         ],
         "source_count": 1
       },
       {
-        "title": "Large Models Flood into Drug R&amp;D: Closed Loops, Physical Bottlenecks and Betting on Validation - 36Kr",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtdUxYR2NDTERZNTN4MUFVcUc2eHd5QUlyNTA4U3Y3S3RjaEZmWDMwb3Y4R0FyeW04d1p3MkJaTVF2Tk1WaUNpQzlJVDBvanBZVFVn?oc=5",
-        "pub_date": "2026-11-27 12:01",
-        "source": "36Kr",
-        "summary": "Large Models Flood into Drug R&D: Closed Loops, Physical Bottlenecks and Betting on Validation&nbsp;&nbsp;36Kr",
+        "title": "Insilico and Hansa to Collaborate on AI-Powered Enzyme Discovery - Contract Pharma",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUVNsNXlXeUl1X3NJSl91M05TMXJSVVlCcWM1TjA2Q3BzNWR3eFFnWWV4b2xMVndoV2RYcG5FNEpSMlhYeHd0cWRGdlduTk5KbVpKWnNTakFtWk13dlpRMEM0MmZaWVRfZHhMSW1OcWkyZEU5N0lDRTgwZWE0Q3UwWERpSEUxYVFBMk1CS0c2Qm9sQ3Izd1d2djVFOFVLRHI4alV1YkozSWM1eW1wZVM4?oc=5",
+        "pub_date": "2026-12-05 05:45",
+        "source": "Contract Pharma",
+        "summary": "Insilico and Hansa to Collaborate on AI-Powered Enzyme Discovery&nbsp;&nbsp;Contract Pharma",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 4,
+        "related": [
+          {
+            "source": "PharmExec.com",
+            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRlE5R2RDLXdHLUh6VnUzd3NOVkRiRXhYbGJkVlhtVGRPMzg4TERoRFI3M2lQbWlZaW9VYThYXzNPMzYyeFo1RkRwRnpQMnp2bko1Z2xKTUNjOUt5WWw0bWJ1SWVsRnZ3UEZmcHF0dlJyQVhsbS0xb2U0NFhiWUdDZVYwaUhIakxHZm1XTXI1czFldzlTZFltLUhLbw?oc=5",
+            "title": "Insilico Medicine and Hansa Biopharma Launch AI Enzyme Discovery Collaboration - PharmExec.com"
+          },
+          {
+            "source": "Briefs Finance",
+            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPS0dmdkRnTHUwaXRnTm1CVHduLXMwdVk4VG1uelNtSklYbG1ValczdUp5R0tiV2FQWndEUjJDcEM2YlU3a3ZzZzkwbkc0bUk5M0NQUlRYMkF6aTNIOGxwSXVtMVBUYlNxQnlWZHBIWE9DUnRJUVVnRGl6MHViYWdxdF9mR19qUHFvRWZHUy1fbVdLUQ?oc=5",
+            "title": "Insilico, Hansa Biopharma Team on AI Enzyme Design - Briefs Finance"
+          },
+          {
+            "source": "Manufacturing Chemist",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQenJyR2dBdGNScEdabnVyMnJRcnpUSmg0akxKQWg4QS1kNWVvVTIyTlhoOFM5MW5lTW0taDJlTEFZMGtYZjMyTXZpY0dsczRYbm9pek52a29JaU52ZVRWTEVLNjVfWTVHQ0ZkdnZGcTB2Z3daQmxLYkJreHhudWMzdldwZDE2Q0tDRWlN?oc=5",
+            "title": "Hansa Biopharma and Insilico Medicine to create novel AI-designed enzymes - Manufacturing Chemist"
+          }
+        ]
+      },
+      {
+        "title": "Why Is InSilico Medicine Cayman TopCo (SEHK:3696) Testing Its AI Drug Model Now? - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ2F1blIwczJOMWVBa1JRaGtpSnJOR1NLQTdwaUkxZzI4YkhCdUNDM0ZMalV1RmVFdnVfTjRGalNGNjNDUzdWSl83c3FXQlI2MDBPLTN3UFM1dlpzTk1JUGdvWWY4VU9YTnFZOWdnbVFicFpzUTJGVEhCZ3NodFVGYmNYZmhDUU1HcXJLNG5tdV8yd042blhRT3d1OA?oc=5",
+        "pub_date": "2026-12-05 05:16",
+        "source": "Yahoo Finance",
+        "summary": "Why Is InSilico Medicine Cayman TopCo (SEHK:3696) Testing Its AI Drug Model Now?&nbsp;&nbsp;Yahoo Finance",
         "categories": [
           "일반"
         ],
         "source_count": 1
       },
       {
-        "title": "OpenAI and Anthropic Design Proteins for Drug Development - 조선일보",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZEZHbFFhMWYyczBSbUxpdnB4TmxOY1Y0eHQ0M3I0Y3pQb0t4cm00Tmw0dHFWbjVRQl9Cb2Z1MFRpUnl3SWFBa0wwVHBYdEg2em15M3NHeWp4QTJEel9vRTNnbUZrR0JFT0hHVVd2am9Wek9MNWhwS0tmemZELVhEbXh1VE5GbVRY?oc=5",
-        "pub_date": "2026-11-27 08:09",
-        "source": "조선일보",
-        "summary": "OpenAI and Anthropic Design Proteins for Drug Development&nbsp;&nbsp;조선일보",
+        "title": "Partnering with Isomorphic Labs: Drug Discovery Is an AI Problem - Sequoia Capital",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeUl2LUZJdllvOXQzTW9RVUo1US1qWFF2RmxKV3oxUHFyUko4SzdZU1BzTTVsNDBlR0VENEt0LU5mRERVXzJsOHpyeW53SUJsOVB4WUhSdWJKMjBySmtvajZmMjBoSDJ1M2twMnkyZ0Z1Yl9NREhsZWxGQXUwRlE3cDhSU1NPS3ktcDZlbWJjT1dKMmRDRTVwX2JB?oc=5",
+        "pub_date": "2026-12-04 09:00",
+        "source": "Sequoia Capital",
+        "summary": "Partnering with Isomorphic Labs: Drug Discovery Is an AI Problem&nbsp;&nbsp;Sequoia Capital",
         "categories": [
           "일반"
         ],
         "source_count": 1
       },
       {
-        "title": "Cathie Wood: AI Saves Billion in Biotech Costs - 5 Stocks to Watch - CRISPR Therapeutics (NASDAQ:CRSP), I - Benzinga",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaDdqM2h3VzZkU1o3THNRanh2d3ZMejVtWGt3WXFPa2s4RGI2ZWVaX0h5Q29fX1ZMOS1rWFJXWS1BNklYYm9WUHNPRWZiU1hPSzNRaFVFRXlkWDQ0b0F3ek1ZdmNvTXpwN3A1NHIwQ3ltUDhZLVVrT2dacnRxWnlUZ2Q1M1A2MTZUQUZfS0VSZGxIV2hmc1phX1J3?oc=5",
-        "pub_date": "2026-11-27 03:45",
-        "source": "Benzinga",
-        "summary": "Cathie Wood: AI Saves Billion in Biotech Costs - 5 Stocks to Watch - CRISPR Therapeutics (NASDAQ:CRSP), I&nbsp;&nbsp;Benzinga",
-        "categories": [
-          "기술이전"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "Pharma Companies Turn to AI Amid Patent Cliff - 조선일보",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQnJCTW1EWmlLb21NMDcwUHoyYlItQmZYWUZ2Ym5kVmdJLUtlbnFtSFNYUDFQa0FiamVlSFZ0Q243Q1FCQXlGLWw3N2MxNkwxTmNFbnJhNEpjdTkxREtDZ0tvV2t1VWNtLTN3amM2ckpKUGZKNmtpRFdlUkpYdDhXNndjWW0yN09m?oc=5",
-        "pub_date": "2026-11-27 00:38",
-        "source": "조선일보",
-        "summary": "Pharma Companies Turn to AI Amid Patent Cliff&nbsp;&nbsp;조선일보",
-        "categories": [
-          "일반"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "Leash Biosciences raises US$11m to advance AI drug discovery - Health Tech World",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ09CTVdUMS10TzlSbVZXWlZ1dnlxLVYzaW5Ia05lRkRBY0hnMUZnMmlNQ1FmaG93NEZEMngtUGFPNGhYeGxRQWdGZWhtQ1FyajdYRUNVRlA4Sm9uQ3pENkM1d1F2RHJHaHZqVmRueTViNmZSWWlCVVgzdUM2ei02dDF5NkI4eVNEbVM5QjIzVVFHNS1JanNtVks0RlhMUQ?oc=5",
-        "pub_date": "2026-11-26 18:05",
-        "source": "Health Tech World",
-        "summary": "Leash Biosciences raises US$11m to advance AI drug discovery&nbsp;&nbsp;Health Tech World",
+        "title": "Talus Bio Raises $14M to Scale Structure-Free AI Drug Discovery - Genetic Engineering and Biotechnology News",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNU1NOSXVQQkNfZXkzRmtEcU42aGdaZ0loMHNNTTU2ZTFDOHZPcHZfZVNBVHg2c0cwMjVza3hEWWxOVDQzT1V6Z2VpQWoxc1N6a0FXcjlTaUNTRm1LejU5S1BWZldNNnNTNjhiZ09hVjJ0bWNlWkw1Y1k1T2pxcG10LVdONl9iX0RVWk45dXJuRVNvZ1hjbjNiMUpldDFvWV90cFpyOGkwakRHWkdkSnoycDdVOG1yWXZKRDBjMmdR?oc=5",
+        "pub_date": "2026-12-04 04:52",
+        "source": "Genetic Engineering and Biotechnology News",
+        "summary": "Talus Bio Raises $14M to Scale Structure-Free AI Drug Discovery&nbsp;&nbsp;Genetic Engineering and Biotechnology News",
         "categories": [
           "일반"
         ],
         "source_count": 2,
         "related": [
           {
-            "source": "MobiHealthNews",
-            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZTYyWnk4eG5fYk9KOThibEdOeVJjdHBaVlRudUlWS3dZN2J4Y2h2NmtoQzJuMm16OFFRWnlDbjhPOENfQVRiR29GVXVmN0x2NGRLUmpScERUTlFHT1o1eEZ2WFQwYlQtQW00N0dSdFNjaVlWM2tvNUxHQXA4YWdodElvaTZqZWktcUxQczFzWjk1QQ?oc=5",
-            "title": "Leash Biosciences raises $11M to train AI for drug discovery - MobiHealthNews"
+            "source": "BioSpace",
+            "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVzBCQjJwNWxuVk1RV3RSYWRNWlp6YzI5VTNqQzl4Z29jSTFDbkcxcm1uSVJOYjNrSml5NXo1Y0Vod253b1hRbVB0Nmh1SEoyYk5GOFFDTGVQVGdhejRkdk41M04wdXUxeThwRzVDNm41YUhtX2lGVXc2N0c2TC01RV9ZQTlZT3ZRS2IxM1cxOHpiWEZETHR1MThjdmFVc0tRUnJhS2dnWXNrNzVOY1NtZmNBNGMzMTBFTTUyYnMyM3lseHdSS3piQXpRSlF0c2NPdXhIdF9USQ?oc=5",
+            "title": "Talus Bio Adds $14 Million to Scale Structure-Free AI Drug Discovery Across the Entire Human Proteome - BioSpace"
           }
         ]
       },
       {
-        "title": "Structure first, AI second: The path to faster MLR - pharmaphorum",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iTXlrQnJuTE80dWdEU2ZuQnB4cUlDY21KZ2tiVWx3cHF0SXZaSWFnQkFicUlkT215MlpaNHZELTdKMzItd09hS1NNUEJKSldBRy1aTGhWT2dxSEo5RFlyNjdsenRoS2kxRGZIcG9kTnYzWkZOYkUyOVluZDJtZVk?oc=5",
-        "pub_date": "2026-11-26 17:00",
-        "source": "pharmaphorum",
-        "summary": "Structure first, AI second: The path to faster MLR&nbsp;&nbsp;pharmaphorum",
+        "title": "SK Biopharmaceuticals Secures Global Rights to Opakalim | PharmExec - PharmExec.com",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYUFRcUcwaXZ2eEM3NjVDSFRaOGl0cVNsbUxKQk5JUTEtc1hVTUlsWk03MW4yQUNwTVotekdCR05mV1N5dzl4UWh0dGcyRmU3X21lLWYtS01QMTFNaWZ3QVVEd0NhVnlaMF91SGREM2RJZHBob2d4YVprWURzblhxU3JWTXd2aHlJM2k5VEU3VURYbFE?oc=5",
+        "pub_date": "2026-12-04 04:02",
+        "source": "PharmExec.com",
+        "summary": "SK Biopharmaceuticals Secures Global Rights to Opakalim | PharmExec&nbsp;&nbsp;PharmExec.com",
         "categories": [
           "일반"
         ],
         "source_count": 1
       },
       {
-        "title": "US House panel urges curbs on investment and drug licensing deals with China - Chosunbiz",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNay12dnkxMWxxZmZhWVNydHFvSVFKUDRDUlNUVWRSU3NUaWdaNVdRTW9lWldwcWdWc19ZN0xQRDZtbzBWV2JyTFhvRUFjQWltQ3dCczVpdmxQWVY5M1o3VHpmdmpXLXRfc3BqZ1h0V3hBNzYyZktWSHJua2Nsc2VGMdIBlAFBVV95cUxOa1BLdEd0Vm1EY0VxR1hGSnc4eGZZUFZpWXl1SDRZRUZFQnVELVQ5U3IzVFJwVkJobGhUQTZuTnZGODN1T3lKZy1DT0RfRUg4Z2ZYMHNQWlFsUl9BN0J4S1RGaU9pT1dDVmRWM092dmpRVE9xbVg4aFRoZ1ZiRkw5b21GY29FbEZwdEZSRHFleXI0X0Zp?oc=5",
-        "pub_date": "2026-11-26 11:26",
-        "source": "Chosunbiz",
-        "summary": "US House panel urges curbs on investment and drug licensing deals with China&nbsp;&nbsp;Chosunbiz",
-        "categories": [
-          "기술이전",
-          "투자"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "GenScript Convenes AI, Biotech and Investment Leaders in London as Faster AI-Enabled Drug Design Raises the Stakes for Biological Evidence - The Malaysian Reserve",
-        "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOOWF4TEVHREV6TWdMUGM4VnRTNV90WlhveWhDU2Y2Qzl4Zy1SbzBrbEFoN3dEOWxGYUNVeksxa0dtMEs2MWJWOWFYZmlMWFlLY21pcm1fZG9uWFpEdk1STW01X1JISnd1SHZDcFB4LWF0VlNweUl2MThPMEpaa09LM0llU25KVkNUOVRLWjB6NDR3a1VuNS0xMGZEQVltNjIxU1N0MFBjd2p6cFdTcnRkUzBrR3UzMmdTdXh5bnNGV1VYUV9VUGFyNHpaMGpLYUdtd0dtQTl4M1YwRzR2dGFEdG83OGJUYnI2LWozZVlhRGZXUGEzdEQxc1RWQ3Y0dFlLSzNCRHhfaVVybEQ1Snc?oc=5",
-        "pub_date": "2026-11-26 07:43",
-        "source": "The Malaysian Reserve",
-        "summary": "GenScript Convenes AI, Biotech and Investment Leaders in London as Faster AI-Enabled Drug Design Raises the Stakes for Biological Evidence&nbsp;&nbsp;The Malaysian Reserve",
-        "categories": [
-          "투자"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "GenScript Convenes AI, Biotech and Investment Leaders in London as Faster AI-Enabled Drug Design Raises the Stakes for Biological Evidence - PR Newswire",
-        "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOSHJNaUZjYnJGZUxwR0ltRVdlZldZc3prcE4tRi13YW9HS0oxRktMZU5pWHVZMmJDSFVZcG02bFFlWm1LejFtWjhoR2RqM1lEWTlhLUpoaTYxdWRqazRQVDN0REtqZzdzc0xRY3N0TUZObVZ4ZElzY1NjTldkOGNBeGFRanZoTVVfMDJxQ28ySENmRzFLTkYtTTVaOG9qLWZ5emMyVHY1NVJYZmZITFNqV1BkV2doc0NtRkw4cTdDUmFvWTFVT0NyZGRMNEhpLTVPT0xWSjJZbkJSYWlZSFFSSldUSHo5aWhQeTcwcnI0WnNtTk5mTDhZbEtNQVZ0Q182QXRENVlUMmk3UmliUFA2YUNha0NLTG1odVk3MkJR?oc=5",
-        "pub_date": "2026-11-26 05:59",
-        "source": "PR Newswire",
-        "summary": "GenScript Convenes AI, Biotech and Investment Leaders in London as Faster AI-Enabled Drug Design Raises the Stakes for Biological Evidence&nbsp;&nbsp;PR Newswire",
-        "categories": [
-          "투자"
-        ],
-        "source_count": 1
-      },
-      {
-        "title": "AstraZeneca commits another $200M to Tempus for cancer drug development - Crain's Chicago Business",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSng1RS1PRWV6WHB3aGRHTlNtVk5XeTYyRzlxdGpyQXZFM0VJOS1JVmY5cEdXWWc5Qi1CUFl0SGMwQmVEdm5hVFNLNWVLd3NIYkdnQWJvRUs0ZGNvRzl6ZGozN1VpaEhoQUxkREFZeWxHUEJKR1pYbThDRkIxZzM2alB5T0E5T0d4Yl9DblAxQlg?oc=5",
-        "pub_date": "2026-11-26 01:53",
-        "source": "Crain's Chicago Business",
-        "summary": "AstraZeneca commits another $200M to Tempus for cancer drug development&nbsp;&nbsp;Crain's Chicago Business",
+        "title": "Genesis Molecular AI Expands AI-Driven Drug Discovery Collaboration with Gilead Sciences - PharmExec.com",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTEptb1hsWTNHTnMwWFUtMG1QaXUzYXhhOHRjdVlHYzdpNkxHWUJXV3lIdEk2N0FDZE5aa1YtWFJmenJQc1ZpQ1kxcU11NUFaSUJNbWF0SldBUFRqMkxwOG9MaDFzT0tHYXQ3ZjVoTW54Uk1aNFRWVWVyMGM2Z3VKOVBkbmM5YVdvd2ZZdTlaam05bXJjcFVjQzVHbzQ?oc=5",
+        "pub_date": "2026-12-03 23:43",
+        "source": "PharmExec.com",
+        "summary": "Genesis Molecular AI Expands AI-Driven Drug Discovery Collaboration with Gilead Sciences&nbsp;&nbsp;PharmExec.com",
         "categories": [
           "일반"
         ],
         "source_count": 1
       },
       {
-        "title": "GSK (LSE:GSK) Faces A New Risk As Its AI Supplier Turns Drug Rival - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNczA1aGxuLVJCRWsyektTLW5zcWRUWXFpdG1MZUZfd05HQldpdGJfQ1RnRHRhMDJNUUFkemJUck1RTFh1T2N5V2VGTkNlYlJzTE5PRW5weXcybFF5QlNraVFkY1VlQ1pDemh0LUJ1MlZlWlFyaTk3MXpuT2J4MkZVaUFBTlBCS09TbFRn?oc=5",
-        "pub_date": "2026-11-25 21:10",
-        "source": "Yahoo Finance",
-        "summary": "GSK (LSE:GSK) Faces A New Risk As Its AI Supplier Turns Drug Rival&nbsp;&nbsp;Yahoo Finance",
+        "title": "Is medicine ready for agentic AI? - Nature",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpakphZnFTUXBpb29pNE1zQmRJWWY3R19ZVmJJa3ZSbUFnSHVObDY3Z01xOTE0aXo2ZEVnZnlELVZkREh1UUpXNjJ4bnlLcXVKTE5sUnZwT2N2S2hFUWR3?oc=5",
+        "pub_date": "2026-12-03 20:07",
+        "source": "Nature",
+        "summary": "Is medicine ready for agentic AI?&nbsp;&nbsp;Nature",
         "categories": [
           "일반"
         ],
         "source_count": 1
       },
       {
-        "title": "AI is not the cure-all for drug development - Financial Times",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbVZlajQwVGtYWUNTcW95NmUwZXQ5dlE2VmNoamdKUnlmRTlESEt2RWhBZnQxUjZ5ZUp1Vk5iazBqNkhQNFpUTHpMalhDTXh4ZVZOSDNnRlYza1ktUmxPSm5vSEhFREtPVWxFQU5FbFlMdDdWU0tweExOeE9nb3pWOEp4NUc?oc=5",
-        "pub_date": "2026-11-25 14:02",
-        "source": "Financial Times",
-        "summary": "AI is not the cure-all for drug development&nbsp;&nbsp;Financial Times",
+        "title": "China Proposes 40 Export Controls on AI, Biotech, Solar - shattered.io",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVXZTQktZNWc5ZWFoai1HOXlwV3BSbDJGQzlSTnpMMUswbmtiU1pBTTdHYU8yNHdiMmR6bHdCMEJIM3oxUklfTUZpb01WWWl0OWkwelhvRGhTMDhjbXRCR3BDRUFZOHd4eF8yWmx4Y3JZOHpTRDNiYm1Yb09QX09uR2d5TTRuY3FqeHg1V3RB?oc=5",
+        "pub_date": "2026-12-03 17:33",
+        "source": "shattered.io",
+        "summary": "China Proposes 40 Export Controls on AI, Biotech, Solar&nbsp;&nbsp;shattered.io",
         "categories": [
           "일반"
         ],
         "source_count": 1
       },
       {
-        "title": "Developing human-relevant muscle models for drug discovery with Mark Lewis - Drug Discovery News",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUkhXMS1YSkFWbEdfaHM2dm5rN1pRUUotTHRldVEydE1fT21hRXEyQWthS1luZ2JCX1RtQXhVRkJTWDVvNXVjU2JRS2VBZmVSUEdzaXljRmtVb0tsR0Z4bUZYMVc1ZU83aWxNRDZqemRwQ19BRXlielRMY3diZC16WVdoZnlTYWR4c0FaQWR6b2NnNWh0RV9wNkZsb193ZVRHTUVBaExqdWhjampwbmFWQUNrYTY?oc=5",
-        "pub_date": "2026-11-25 07:46",
-        "source": "Drug Discovery News",
-        "summary": "Developing human-relevant muscle models for drug discovery with Mark Lewis&nbsp;&nbsp;Drug Discovery News",
+        "title": "Gilead Sciences (GILD) Expanded Its AI Drug Discovery Research Scope - Simply Wall St",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQc3BHMmFWRDJTTlNCRnJuR2VYZHI2azRTMENNMEs2MEVRVUE2THk4aXN6T2F6UmlFMEl6eDNJWGlTdVlVeTBFRm43SkQwMHZtZFJob21xTDUteExkYU9nMU04ZGFYT050N0w2M0tyU25XcmpoTmhENmM2bFI1RUU1U2xRNFZCSFF3UDJYeWxaRzlrV1c1TkRoZV96cnoxajgyM2VPUDJnTVFoN1VXRW9Kd3MxQTJPaFRnUEdlWU94b2pTcFF1NGROaVU4S3BpV2NNQWUyUU5Rd0ZEZE1jV2I0dERWc9IB6AFBVV95cUxPNWFneVBOMV9OVXBSNC0walNJYndfTlJoaVExdTBMbGVwVkZKWGdydkM1VnVUVkI2eHJseVNRTjdCU2VFSll3TFhiZDhVc19lTHlOYkNEOWxOamlXSzZ5RFFqb3BYQ1NqOHMxWExoa01Bdjk4d2hianlnSzBIcC1CQlpQNS1zU0Nqd0lldUNsQ2tsVjg5TDNESy1TeUFJZVFCR1ZHWEdpbDgwT04xQkJFZXY3eDl2NGxPRHR0Uko0enNrUm9DVVRfbEtQeDVmcHJuLTNyc3psaE5zZUZNellMYnpFdWlUNnhp?oc=5",
+        "pub_date": "2026-12-03 17:10",
+        "source": "Simply Wall St",
+        "summary": "Gilead Sciences (GILD) Expanded Its AI Drug Discovery Research Scope&nbsp;&nbsp;Simply Wall St",
         "categories": [
           "일반"
         ],
         "source_count": 1
       },
       {
-        "title": "Leash Bio lands $11M seed to feed AI drug design with its own data - Dealroom",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQclNOeEMzc0NZbVNmSXdCSGluRlB3c2dIRGItWGVSNVNlWjdOaW5BWmVFVTF6Y0dZMmtzX2xrbUx1UjNPMS1yZkdpSkUyV0p6bmVBWV9IdEYtX3d2VTJKeGRkQlZmRHc1VzQzNDBrMjFDYWVCNDdod2Q0LUhRN3B0WU1pRks5amUzU1pIbVpMN2RQWXVmR2ZTeEVmTGZ3ZEJo?oc=5",
-        "pub_date": "2026-11-24 21:46",
-        "source": "Dealroom",
-        "summary": "Leash Bio lands $11M seed to feed AI drug design with its own data&nbsp;&nbsp;Dealroom",
+        "title": "AI Drug Development to Support Beyond Candidate Discovery to Clinical Trials and Manufacturing - 재경일보",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJamlxdEFIWFg1RkJXQ1NJSnVKclJ0cXZENzRzdWxnNU1vQTlYdnA1V1FoRWNPS0g0VTVmNENLUHk3ZFpEMGN6R2duci1kTDNsMzUxS1E0QThSb0cwYzNsc1Jn?oc=5",
+        "pub_date": "2026-12-03 16:00",
+        "source": "재경일보",
+        "summary": "AI Drug Development to Support Beyond Candidate Discovery to Clinical Trials and Manufacturing&nbsp;&nbsp;재경일보",
+        "categories": [
+          "임상"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "World's First AI-Developed Painkiller Enters Human Trials: Founder Volunteers as First Test Subject - 36氪",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TU0lrR2VVTFI1bDJUdmdkVjFiT09GOTRweVdybEhpbnNBQU9PY29wYjRFT2U5UFlCOUtsdEhDc2dSTERVODkyRjFmVHJKMVZ2NmR3?oc=5",
+        "pub_date": "2026-12-03 13:03",
+        "source": "36氪",
+        "summary": "World's First AI-Developed Painkiller Enters Human Trials: Founder Volunteers as First Test Subject&nbsp;&nbsp;36氪",
+        "categories": [
+          "임상"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "Talus Bio raises $14 million for AI drug discovery that skips protein structures - Superpower Daily",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeVJMYTAwRkY2ZTZLckhQdTRlY1VMbFJfYXljcHRwUjJGMGZudnJxVV9YcmxLOEdJMUxOLVVmN2Y2SmRsUHFIbzdfQUtPdWx2S2pSaHRaYzRDcjBTU2lpT3M0RDRwNWFPRWN3T3FwTkpzVGEzUmdLUUNOVjFEbVh0YnJqX3JMZHEwWGNfYy1vSk1EUnktTDk3RFJlVnVEYTIyZ09pUkVsbkVZY3JKRXpjeEUxQQ?oc=5",
+        "pub_date": "2026-12-03 09:47",
+        "source": "Superpower Daily",
+        "summary": "Talus Bio raises $14 million for AI drug discovery that skips protein structures&nbsp;&nbsp;Superpower Daily",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "Gilead closes potential $1.3 billion deal with AI partner - San Francisco Business Times - The Business Journals",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNek1DQjNJaXlmWDZqVFRDMTFiV2hsVGJzeVE2cm9mM3NjcS1kaTRsYmRhSllUYWoxQW8tYnN2YjFjY0NoRUZlSVVwcTdLRDZXenJqWG10T0tHYlZ6WXBkTEplcjlqTmt4bVZ3UXlPbWNlcnVycWh0Tnl6UTZhVDhaMTV0LVJ6QXVnZ0J3UUZ3Z180emFPcHktYV9NUUJfb2Rvb0hqdGw5UQ?oc=5",
+        "pub_date": "2026-12-03 07:40",
+        "source": "The Business Journals",
+        "summary": "Gilead closes potential $1.3 billion deal with AI partner - San Francisco Business Times&nbsp;&nbsp;The Business Journals",
         "categories": [
           "기술이전"
         ],
         "source_count": 1
       },
       {
-        "title": "MSD &amp; Isomorphic Labs Partner on Oncology AI Drug Discovery - Healthcare Digital",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOGxZbGJ5alpXTXlvQzR1ZjRTVXp5TDlibjRoYm80amhXN3VHLXhxeWl1bW9mMGRaazI4czktb29lcFh3R2g4UUZydXVCZkY2eTF1cFZ3ZXdKT1VuUVpmZ0FINndYUGd3VXZidXh1OXRGOE01NmhVM2J1VEgtVmFpRlBrQlZTUUFwM2pxaXBnVXdMQVpsZ0Jubw?oc=5",
-        "pub_date": "2026-11-24 03:00",
-        "source": "Healthcare Digital",
-        "summary": "MSD & Isomorphic Labs Partner on Oncology AI Drug Discovery&nbsp;&nbsp;Healthcare Digital",
+        "title": "Novo expands AI drug discovery ambitions with $250M R&amp;D facility - FirstWord Pharma",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtT0VoN3BZbkZ6VV9HWnhNUkRjcG5ZUkhvWEtRMFplXzRSS2t5S1lhNnNqT1FrUnZGS21mYkFiZlFFT2RIcm9RVC10Wm85U2RfV2dJ?oc=5",
+        "pub_date": "2026-12-03 06:13",
+        "source": "FirstWord Pharma",
+        "summary": "Novo expands AI drug discovery ambitions with $250M R&D facility&nbsp;&nbsp;FirstWord Pharma",
         "categories": [
           "일반"
         ],
         "source_count": 1
       },
       {
-        "title": "AI drug discovery’s new bottleneck is the lab - European Biotechnology Magazine",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUEFFQXlUdWpBNTFPUHdIU3JDZ25xZXZDeU9RbWRRQTgzWnktZUtXZ1c0cXNzLUh0aHl5Mmd0WDEwaXRDamVhOUh2dllLVnJvdkNlS3RXRWExREZpWGlkN0tsUjAxNVZ6QndIeEhxdHRHRGZmSHJsUVdLOV9ENlF5SVNESHR6NmY2V056RWRXTDVGbXAzMEE?oc=5",
-        "pub_date": "2026-11-23 21:51",
-        "source": "European Biotechnology Magazine",
-        "summary": "AI drug discovery’s new bottleneck is the lab&nbsp;&nbsp;European Biotechnology Magazine",
+        "title": "Gilead tacks on two more targets to AI drug discovery pact with Genesis - FirstWord Pharma",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtdVdSdjFSVmx1YWEtZWpOb3kwNGRBMmdpVE5ndFE3OWlLWDZVTTlGVnJidXJnQk8xUGRFY3ZoRUp6T3ZfWlFRYXNjdnVkZ3c2ZVZn?oc=5",
+        "pub_date": "2026-12-03 04:58",
+        "source": "FirstWord Pharma",
+        "summary": "Gilead tacks on two more targets to AI drug discovery pact with Genesis&nbsp;&nbsp;FirstWord Pharma",
         "categories": [
           "일반"
         ],
         "source_count": 1
       },
       {
-        "title": "Artificial Intelligence at Amgen – Two Use Cases - Emerj Artificial Intelligence Research",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tbkYxcmNfY2o2b3lFQk8yUlBjaklOdWs3Y2prMkYwc01NcHhTVU1Pc1pBM0poaVFNRkFRWWpMUHBBcjRjc1BMM2xFb2dNVTNQRjFsU0FuX3NfMmZ2MHJyXzliNGVJc0IyWFZqWG40ZDdmN28?oc=5",
-        "pub_date": "2026-11-23 20:01",
-        "source": "Emerj Artificial Intelligence Research",
-        "summary": "Artificial Intelligence at Amgen – Two Use Cases&nbsp;&nbsp;Emerj Artificial Intelligence Research",
+        "title": "Gilead adds targets to Genesis AI alliance in expanded $1.3B deal - Fierce Biotech",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbFRDTVQ1eU9QdGNPdWhTTDhtU18zWXRVZFhSbVZLeUJKTVhnU2JTNnhmM0V6dE5TLWYtRzNUeklRWGVMcUYxQ3lxWGVvaDIxd0FTWW9vYTdNT0RyVG52QWk3bm9WYlJZUUV6aXFlcU4tX1Nlc0ctOTkxMGJMVnNyVkluRnktOFBCNUdFejNfamUyMFVHdTF2NFZHbw?oc=5",
+        "pub_date": "2026-12-02 23:32",
+        "source": "Fierce Biotech",
+        "summary": "Gilead adds targets to Genesis AI alliance in expanded $1.3B deal&nbsp;&nbsp;Fierce Biotech",
         "categories": [
-          "일반"
+          "기술이전"
         ],
         "source_count": 1
       },
       {
-        "title": "AI Drug Developers Post Higher Trial Success as Deals Hit $46 Billion - PYMNTS.com",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUkwyRzdOT3N2OEs4VDcwclNkNEc0cUNIekhnX0RQTElxZEg0OUVMb3FCeG5mNjNXWnF3bENfQnEtWXpHQzEwc21sbDVnRERXNGNZX2F6Yk52QUU2Q21BOW9uMVBEWDJVZkN5YmZwZDhUQUNibEFQakFJaXFuRHc1OGp1UlhXb3JsekZsZmh1WXpUM2pSaF85bjR0Qnp2SEFZWUhJSW9UejVpWjdMZkNGNVJvWWM0ZDcyM1NmRkpER29vVHVG?oc=5",
-        "pub_date": "2026-11-23 18:06",
-        "source": "PYMNTS.com",
-        "summary": "AI Drug Developers Post Higher Trial Success as Deals Hit $46 Billion&nbsp;&nbsp;PYMNTS.com",
+        "title": "AI Drug Discovery in 2027: Clinical Results Will Reset the Leaderboard - Unite.AI",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUnAxM2hVMVJkbGxoc3BaVWZpZ0d3eDVicWlHaXFUcmxFZzR4QVhPaDgwTEtjckFYWnlWbkpRS3djY2dtT3dJcjZhd0w1UGNBSTc4ei1YUWhCaG9rbDJuRm5oS1ZKSElTMVNqOUpkdFBNOFJ2RjFPSXVvU1N0Mkk1RnBlQlVZTWQxQ2o5MC13MVdzTWpaMkE?oc=5",
+        "pub_date": "2026-12-02 23:00",
+        "source": "Unite.AI",
+        "summary": "AI Drug Discovery in 2027: Clinical Results Will Reset the Leaderboard&nbsp;&nbsp;Unite.AI",
         "categories": [
-          "기술이전",
           "임상"
         ],
         "source_count": 1
       },
       {
-        "title": "20+ Healthcare AI Use Cases with Examples - AIMultiple",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80ekdfUDFkSFd6azRmWHN4ekk4cFNlSEdIRF9LQmFzLW1Bb3pfeHYzODFqTXZ0TkE2NFZzYUV0TzlGTms5VjlYYUhXWGhrMUJUOTk5S3FHamdBQQ?oc=5",
-        "pub_date": "2026-11-23 17:00",
-        "source": "AIMultiple",
-        "summary": "20+ Healthcare AI Use Cases with Examples&nbsp;&nbsp;AIMultiple",
+        "title": "U.S. pharma firm signs $1 billion AI drug deal with Israeli biotech - Haaretz",
+        "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOZGQ4WXBQd0dXUnc5VGZEWmxZYkpNdlpuV1ZZTDlIdDR2Y2tZQzZ0dFllclN0N29leGtLNGd5cDJHTlNTUXBrLTBmSzd1ODlyRVVhRENuRGE3dUJ6R3JyMGcxODhTYTRWWWNWT3VnZ0tNUmZoNEIwMm5nY2RvYVV6TlJhbnNoX2JxemxYeXRNZklkMHRqYlhqUmNkeHJxMUppMmRacFE4Q1p2Vjg4VFoyeFhGUDhIRXBkOXA0bjlBdExrNGNORVhTLWx3bkNpTm5WazY2amFEQ2Fac293VUNzTm1vd2dzUWttdFVtblhYZlB6djRwc2NpVmhhSDYxUGx5aS14XzF4azNodXI1Qy1ZaUI2S3BTVTFESlR5M0VzQjhxNE4tRUdLbUN3?oc=5",
+        "pub_date": "2026-12-02 22:10",
+        "source": "Haaretz",
+        "summary": "U.S. pharma firm signs $1 billion AI drug deal with Israeli biotech&nbsp;&nbsp;Haaretz",
+        "categories": [
+          "기술이전"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "Seattle startup Talus Bio lands $14M for AI that targets floppy, hard-to-drug proteins - GeekWire",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4xZGpsQTNweDJpREFObWdta0tnRW9zSUxKYW9LX1N4WWZmRF9UYXVUUl84RHlOcXVRdXNFWEo2SkJoX0RCNzBSWWdn?oc=5",
+        "pub_date": "2026-12-02 22:00",
+        "source": "GeekWire",
+        "summary": "Seattle startup Talus Bio lands $14M for AI that targets floppy, hard-to-drug proteins&nbsp;&nbsp;GeekWire",
         "categories": [
           "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "AI Learns to Design Molecules with Desirable Drug-Like Properties | Newswise - Newswise",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRDRUNURUeFBsR0tlam85aWRDNWRuZnBadFhKRlZ3RDlYYjJncHJLUEtlYnNhTjBjU2kzcVhmVE5nUTFfNVlRM0dTLVEzZ0NJcWRfaWVpQTRZYk1xc3lJMXdfbHRXMlNKRXJRRFhpTlBWV0xfbkJ3U2FSLTBFVEV0N3dWa0xDRjhzeGlvM2tnRy1DVkRMWmxIcF84LW1kdnlT0gGgAUFVX3lxTE9ENFQ1RFR4UGxHS2VqbzlpZEM1ZG5mcFp0WEpGVndEOVhiMmdwcktQS2Vic2FOMGNTaTNxWGZUTmdRMV81WVEzR1MtUTNnQ0lxZF9pZWlBNFliTXFzeUkxd19sdFcyU0pFclFEWGlOUFZXTF9uQndTYVItMEVURXQ3d1ZrTENGOHN4aW8za2dHLUNWRExabEhwXzgtbWR2eVM?oc=5",
+        "pub_date": "2026-12-02 21:45",
+        "source": "Newswise",
+        "summary": "AI Learns to Design Molecules with Desirable Drug-Like Properties | Newswise&nbsp;&nbsp;Newswise",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "Biotech Megarounds Are On The Rise, Boosted By AI - Crunchbase News",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUXVZVU9FZFc2M2c5UjFKRFBNemhreWtDd0tvQTBjNUhJZ3JaOTF6OGVQWWNhc05wbS1MQkd4T0FER2NENGlzWm80LUtFSDRreGNNRVJwYklScnJWVi1yZjZubHRNZnBwa3Voc0t6SEFKNk5SMG55RVh3NkVnZEQzY2d5eXlJcjlV?oc=5",
+        "pub_date": "2026-12-02 21:00",
+        "source": "Crunchbase News",
+        "summary": "Biotech Megarounds Are On The Rise, Boosted By AI&nbsp;&nbsp;Crunchbase News",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "Eleven clinical trials that will shape medicine in 2027 - Nature",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oSW9UZzNSVUlzdFBXQlVRNlpDRDk0WXJVUzFGMW9ja2tQb1FiUDRucktCTUFIQUNjWWlYUUUzMHYwNVlGd2xBVkpDRmxnSnoyN1J6MGFoQk16T1FFOV9N?oc=5",
+        "pub_date": "2026-12-02 20:15",
+        "source": "Nature",
+        "summary": "Eleven clinical trials that will shape medicine in 2027&nbsp;&nbsp;Nature",
+        "categories": [
+          "임상"
         ],
         "source_count": 1
       }
