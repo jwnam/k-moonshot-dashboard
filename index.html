@@ -2264,7 +2264,10 @@ function renderProjectStatus(idx){
 
 // ── 사업별 상세 ──
 function openProjectDetail(id, taskIdx){
-  if (location.hash !== '#project/' + id) location.hash = 'project/' + id;
+  // 과제 인덱스를 해시에 포함 → 해시변경으로 routeFromHash가 재호출돼도 선택 과제가 유지됨
+  // (미포함 시 재호출이 taskIdx 없이 총괄(tasks[0])로 덮어써 '총괄만 보이는' 버그 발생)
+  const want = '#project/' + id + (taskIdx != null ? '/' + taskIdx : '');
+  if (location.hash !== want) location.hash = want.slice(1);
   const el = document.getElementById('projects-detail');
   fetch('data/projects/' + id + '.json?t=' + Date.now(), {cache:'no-store'})
     .then(r => r.json())
@@ -2470,7 +2473,8 @@ function toggleProjectTasks(id){
 
 // ── 해시 라우팅 (딥링크 지원) ──
 function routeFromHash(){
-  const m = location.hash.match(/^#project\/(.+)$/);
+  // #project/<id> 또는 #project/<id>/<과제인덱스>
+  const m = location.hash.match(/^#project\/([^/]+)(?:\/(\d+))?$/);
   if (m) {
     // 사업별 수행현황 탭 활성화
     const tab = document.getElementById('tab-projects-status');
@@ -2478,7 +2482,7 @@ function routeFromHash(){
       const link = Array.prototype.slice.call(document.querySelectorAll('nav.tabs a')).filter(a => (a.getAttribute('onclick')||'').indexOf("'projects-status'")>-1)[0];
       if (link) showTab('projects-status', link);
     }
-    openProjectDetail(decodeURIComponent(m[1]));
+    openProjectDetail(decodeURIComponent(m[1]), m[2] != null ? parseInt(m[2], 10) : undefined);
   } else {
     closeProjectDetail();
   }
