@@ -1,6 +1,6 @@
 {
   "note": "K-문샷 AI신약 미션 연계사업 현황 — 출처: Google Drive /사업관리/ 내 사업별 '마일스톤·성과관리 양식' docx. 예산·기간·사업구분은 제1회 운영위(2026-09-29) 안건2 붙임3 기준. 매월 1일 동기화.",
-  "last_synced": "2026-10-10",
+  "last_synced": "2026-12-08",
   "budget_unit": "백만원(국비)",
   "legend": {
     "green": "마일스톤 일정대로 진행",
@@ -91,7 +91,7 @@
     },
     {
       "key": "협력사업현황",
-      "label": "협력사업",
+      "label": "관련사업",
       "drive_folder_id": "126UdmhU4T2OighffwKRibMKiog3hVgkf",
       "projects": [
         {
@@ -161,6 +161,32 @@
           "light": "pending",
           "detail": false,
           "drive_folder_id": "1dxYm0hNQQVMzqOifSJn3lfe4NQYbSpj5"
+        },
+        {
+          "id": "p-synergy-bio-platform",
+          "name": "통합 바이오 데이터 분석·활용 시너지 플랫폼 구축사업",
+          "org": null,
+          "pi": null,
+          "grade": "밀접관련***",
+          "period": "'25~'28",
+          "b26": null,
+          "b27": null,
+          "light": "pending",
+          "detail": false,
+          "drive_folder_id": null
+        },
+        {
+          "id": "p-digital-bio-leading",
+          "name": "AI데이터기반 디지털바이오 선도사업",
+          "org": null,
+          "pi": null,
+          "grade": "밀접관련***",
+          "period": "'23~'27",
+          "b26": null,
+          "b27": null,
+          "light": "pending",
+          "detail": false,
+          "drive_folder_id": null
         },
         {
           "id": "p-korean-molecular-map",
