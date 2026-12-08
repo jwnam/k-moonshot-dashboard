@@ -133,7 +133,7 @@
           "b26": 2400,
           "b27": 3200,
           "light": "pending",
-          "detail": false,
+          "detail": true,
           "drive_folder_id": "1B5xUhGtUNicHIvIySE0o7FSWcHN3Jmce"
         },
         {
@@ -146,7 +146,7 @@
           "b26": 13500,
           "b27": 18000,
           "light": "pending",
-          "detail": false,
+          "detail": true,
           "drive_folder_id": "1EOUDtcRkCyTHY5js3V8jA4y6mG8alCZL"
         },
         {
