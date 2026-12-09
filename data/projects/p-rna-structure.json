@@ -1,0 +1,103 @@
+{
+  "id": "p-rna-structure",
+  "name": "구조기반 RNA 신약개발",
+  "category": "협력사업현황",
+  "folder_mark": null,
+  "status": {
+    "light": "pending",
+    "auto": true,
+    "override": null
+  },
+  "check_history": [],
+  "source_doc": {
+    "folder_url": null,
+    "last_synced": "2026-12-08"
+  },
+  "rfp_url": null,
+  "tasks": [
+    {
+      "task_name": "데이터생산",
+      "overview": {
+        "lead_org": null,
+        "pi": null,
+        "co_pi": null,
+        "period_raw": null,
+        "period_start": null,
+        "period_end": null,
+        "budget_total_mw": null,
+        "budget_26_mw": null,
+        "budget_27_mw": null,
+        "objective": null,
+        "research_content": null,
+        "mission_relevance": null,
+        "emails": []
+      },
+      "milestones": [],
+      "outcomes": {
+        "data": [],
+        "ai_model": [],
+        "drug": []
+      },
+      "progress_log": [],
+      "needs": {
+        "difficulties": "",
+        "data_needs": "",
+        "collab_needs": ""
+      },
+      "rfp": null,
+      "status": {
+        "light": "pending",
+        "auto": true,
+        "override": null
+      },
+      "check_history": [],
+      "source_doc": {
+        "folder_url": null,
+        "last_synced": "2026-12-08",
+        "source_note": "데이터생산/ (성과관리 양식 작성 전 — 폴더 구조 기반 과제 틀)"
+      }
+    },
+    {
+      "task_name": "총괄",
+      "overview": {
+        "lead_org": null,
+        "pi": null,
+        "co_pi": null,
+        "period_raw": null,
+        "period_start": null,
+        "period_end": null,
+        "budget_total_mw": null,
+        "budget_26_mw": null,
+        "budget_27_mw": null,
+        "objective": null,
+        "research_content": null,
+        "mission_relevance": null,
+        "emails": []
+      },
+      "milestones": [],
+      "outcomes": {
+        "data": [],
+        "ai_model": [],
+        "drug": []
+      },
+      "progress_log": [],
+      "needs": {
+        "difficulties": "",
+        "data_needs": "",
+        "collab_needs": ""
+      },
+      "rfp": null,
+      "status": {
+        "light": "pending",
+        "auto": true,
+        "override": null
+      },
+      "check_history": [],
+      "source_doc": {
+        "folder_url": null,
+        "last_synced": "2026-12-08",
+        "source_note": "총괄/ (성과관리 양식 작성 전 — 폴더 구조 기반 과제 틀)"
+      }
+    }
+  ]
+}

@@ -66,43 +66,347 @@
     {
       "task_name": "뇌특화",
       "overview": {
-        "lead_org": null,
-        "pi": null,
-        "co_pi": null,
-        "period_raw": null,
-        "period_start": null,
-        "period_end": null,
-        "budget_total_mw": null,
+        "lead_org": "연세대학교 (공동: 한국뇌연구원)",
+        "pi": "양헌무",
+        "co_pi": "윤종혁",
+        "period_raw": "2025-07-01~2030-12-31",
+        "period_start": "2025-07-01",
+        "period_end": "2030-12-31",
+        "budget_total_mw": 9500.4,
         "budget_26_mw": null,
         "budget_27_mw": null,
-        "objective": null,
-        "research_content": null,
-        "mission_relevance": null,
+        "objective": "기증 시신에서 확보한 정상 뇌와 다장기 조직의 해부학적 위치·세포유형·분자정보를 연계하여 한국인 디지털 분자지도를 구축함. 기증 시신 10구의 전뇌를 100개 이상 부위로 구획하고, 이 중 3구에서 다중오믹스 데이터를 생산·분석하는 것을 목표로 함.",
+        "research_content": "① 1단계 : Post-mortem 다장기 자원화와 정상 분자 지도 구축 및 뇌-다장기 특화 오믹스 표준 체계 정립● 1단계에서는 시신 기반 오믹스 연구의 윤리적, 기술적 기반을 마련하고 초기 정상 분자지도를 구축하는 것을 목표로 함. 기증 시신은 연세대학교 수술해부센터에서 확보하며, 세브란스 뇌은행 자원과 기증 동의 자료를 활용한다. 부검은 부검실에서 연구진들과 함께 동시다발적으로 진행한다. IRB와 기증 동의서에 의거하여, 기증자 본인 또는 유족으로부터 시신의 일부를 연구에 이용하거나 수집 및 보존하여 연구 목적으로 제공하는 것에 대한 동의를 받은 경우로 한정하여 연구를 수행함. 관련 보완이 필요할 경우 IRB와 수술해부센터와 협의하여 진행함● 우선 18구 내외의 기증 시신을 확보하여 기증 동의 절차, 전신 해부 기반 조직 수집 SOP, 해부학적 부위 정의 기준을 표준화함. 또한 병리 전문의와 협력하여 정상 조직을 판별하고 메타데이터 구조를 확립함● 특히 뇌의 경우, 전두엽, 해마, 시상, 기저핵 등 주요 영역을 채집한 후 1차적으로 단일세포 데이터를 생산함. 공동 연구자들과 함께 각 영역의 세포 구성과 유전자 발현 특성을 생산·분석하여 정상 뇌의 해부학적·분자생물학적 기준선을 수립함● 나아가 뇌를 포함한 5종 장기(뇌, 심장, 폐, 신장, 근육)에 대해서는 공동연구개발기관과 내부연구진들의 협력으로 다양한 오믹스 기법을 적용함. 여기에는 조직별 전장 유전체 분석(long read WGS), bulk RNA-seq, single-cell/nucleus RNA-seq(sc/snRNA-seq), single nucleus methyl 3C sequencing(snm3C-seq), GeoMx 기반 공간전사체 분석, 단백체, 대사체 분석이 포함되며, 이를 통해 유전체 중심의 기초 Multi-Omics 분석 체계를 구축함② 2단계 : 고해상도 3차원 디지털 뇌지도 완성과 다장기 네트워크 데이터 통합 분석 체계 구현● 2단계에서는 누적 시신 48구 이상과 뇌를 포함한 14개 이상의 장기를 기증 시신별로 확보하여, 주요 장기 5종에 대한 고해상도 다장기 디지털 분자지도를 구축함● 뇌의 고해상도 공간전사체를 포함한 다중오믹스 데이터를 K-BDS에 등록하고 웹포털을 개설하여 연구자들과 공유할 예정임● 뇌-간, 뇌-장 축을 중심으로 장기 간 신호전달 경로를 분석하고 인과적 네트워크 모델을 구축하여, 노화 궤적과 전임상 생체지표의 패턴을 정량적으로 분석함. 이 결과는 메타데이터 오믹스 계층 간 API 기반 시각화 프레임워크를 통해 공유할 계획임● 김용수 교수(네덜란드, Amsterdam UMC)와 Alexej Abyzov 교수(미국, Mayo Clinic)와의 국제 협력을 통해, 48구 장기의 방대한 오믹스 데이터를 기계학습 기반으로 통합 분석하고 조직별 3차원 발현 지도를 구축함● 모든 데이터는 GTEx, HuBMAP, BICCN 등 국제 대형 컨소시엄과 호환되는 좌표계와 온톨로지 기반 메타데이터 구조로 정제하며, K-BDS 연계 국가 디지털 분자지도 플랫폼 탑재를 위한 국제 표준 공유 포맷 개발을 함께 진행함",
+        "mission_relevance": "K-문샷 AI신약 미션 전략 1-➍ 레퍼런스 데이터  “AI-ready 초거대·특화 데이터를 확보하고, 신약개발 단계별 벤치마크, 레퍼런스 데이터를 연계하는 공유·활용체계”관련으로 한국인 5대장기 중심의 정상조직 다중오믹스 참조데이터와 지도 구축으로 신약개발과 질병 데이터 연구에 활용.",
         "emails": []
       },
-      "milestones": [],
+      "milestones": [
+        {
+          "year": 1,
+          "year_label": "2025",
+          "quarter": 4,
+          "no": "1-4-1",
+          "title": "동의·윤리 및 정상조직 구득·자원화 기반",
+          "criteria": "기증자 5명·혈액 포함 14종 장기 자원화; IRB·SOP",
+          "status": "●",
+          "status_text": "● 1차년도 연차보고서 기준 기증 시신 5구에서 14종 장기 자원을 확보하고 병리 판독 및 자원화를 수행함.",
+          "due": "2025-12-31"
+        },
+        {
+          "year": 1,
+          "year_label": "2025",
+          "quarter": 4,
+          "no": "1-4-2",
+          "title": "5종 장기·뇌 특수오믹스 파일럿 및 QC",
+          "criteria": "생산·QC 체계 및 뇌 특수오믹스 표준절차",
+          "status": "●",
+          "status_text": "● 5종 정상 장기의 다중오믹스 데이터를 생산하고 품질평가 및 표준 프로토콜을 확립함(1차년도 연차보고서).",
+          "due": "2025-12-31"
+        },
+        {
+          "year": 1,
+          "year_label": "2025",
+          "quarter": 4,
+          "no": "1-4-3",
+          "title": "분석·전처리 및 기관 협력체계",
+          "criteria": "공통 QC workflow, Kinnex, 단백체·지질체 전처리·분석체계",
+          "status": "●",
+          "status_text": "● 2025년 공통 QC, Kinnex 및 단백체·지질체 전처리·분석 체계 구축.",
+          "due": "2025-12-31"
+        },
+        {
+          "year": 2,
+          "year_label": "2026",
+          "quarter": 1,
+          "no": "2-1-1",
+          "title": "자원·임상·실험정보 및 SOP 정비",
+          "criteria": "기증자–조직–위치–assay 연계표, QC·분할 기준",
+          "status": "◑",
+          "status_text": "◑ Anatomical GPS 체표·장기 도식과 시료 분할 규칙 개발. SOP 확정 및 위치 검증 진행 필요.",
+          "due": "2026-03-31"
+        },
+        {
+          "year": 2,
+          "year_label": "2026",
+          "quarter": 2,
+          "no": "2-2-1",
+          "title": "오믹스 생산 및 고난도 assay 표준화",
+          "criteria": "승인 연간 생산표에 따른 생산·QC; Iso-Seq·고심도 SOP",
+          "status": "◑",
+          "status_text": "◑ 2026.05.27 Iso-Seq/Kinnex 2회 시퀀싱(2개 donor, RNA 입력 12개). RNA 및 pooled library QC 보완 중.",
+          "due": "2026-06-30"
+        },
+        {
+          "year": 2,
+          "year_label": "2026",
+          "quarter": 3,
+          "no": "2-3-1",
+          "title": "순차 납품 QC 및 통합 입력자료 확보",
+          "criteria": "납품별 raw·행렬·QC·메타데이터와 적격성 판정",
+          "status": "◑",
+          "status_text": "◑ 9월 30일 기준, 7월에 신장, 폐 snRNA seq 4개의 시료의 FASTQ와 Cell Ranger 산출물을 수령하고 9월에 근육,신장 2개 run의 FASTQ를 수령하여 파일 페어를 확인함",
+          "due": "2026-09-30"
+        },
+        {
+          "year": 2,
+          "year_label": "2026",
+          "quarter": 4,
+          "no": "2-4-1",
+          "title": "누적 자원 확보 및 자원화 고도화",
+          "criteria": "누적 기증 시신 8구(조정 목표), 혈액 포함 14종 장기 자원화",
+          "status": "◑",
+          "status_text": "◑ Pilot–7 시료 라벨 8개 및 조직 슬라이드 39장 확인. 자원화 완료 기증자 수는 원장 대조 후 확정.",
+          "due": "2026-12-31"
+        },
+        {
+          "year": 2,
+          "year_label": "2026",
+          "quarter": 4,
+          "no": "2-4-2",
+          "title": "오믹스별 지도 및 좌표 정합 기반",
+          "criteria": "장기별 지도·정합 기준, 단일세포–공간 발현 연계 해석 착수",
+          "status": "◑",
+          "status_text": "◑ 조직별 Iso-Seq 발현 분석, PFC/HIF snm3C 실험 및 GPS 도식 개발 진행. 다중오믹스 좌표 정합 검증 필요.",
+          "due": "2026-12-31"
+        },
+        {
+          "year": 2,
+          "year_label": "2026",
+          "quarter": 4,
+          "no": "2-4-3",
+          "title": "K-BDS 등록·공유 및 포털 설계",
+          "criteria": "BioSample–BioData 연계·등록·공유 증빙, 메타데이터·포털 설계",
+          "status": "◑",
+          "status_text": "◑ snRNA-seq 6개 run과 처리 파일 48개 항목의 K-BDS 제출 후보 목록을 정리함. QC 결과를 반영해 최종 제출 대상을 확정할 예정이며, 제출, 등록번호 발급, 공유 실적은 확인이 필요함.",
+          "due": "2026-12-31"
+        },
+        {
+          "year": 3,
+          "year_label": "2027",
+          "quarter": 4,
+          "no": "3-4-1",
+          "title": "정상 뇌-다장기 분자지도 시범",
+          "criteria": "누적 ≥20명; 시범 통합지도·K-BDS 등록",
+          "status": "○",
+          "status_text": "점검 시점 미도래",
+          "due": "2027-12-31"
+        },
+        {
+          "year": 4,
+          "year_label": "2028",
+          "quarter": 4,
+          "no": "4-4-1",
+          "title": "고해상도 데이터·공간오믹스 확대",
+          "criteria": "누적 ≥30명; GIT 확장·고해상도 공간오믹스",
+          "status": "○",
+          "status_text": "점검 시점 미도래",
+          "due": "2028-12-31"
+        },
+        {
+          "year": 5,
+          "year_label": "2029",
+          "quarter": 4,
+          "no": "5-4-1",
+          "title": "뇌-다장기 네트워크 및 표준화",
+          "criteria": "누적 ≥40명; 통합 네트워크·공유체계 고도화",
+          "status": "○",
+          "status_text": "점검 시점 미도래",
+          "due": "2029-12-31"
+        },
+        {
+          "year": 6,
+          "year_label": "2030",
+          "quarter": 4,
+          "no": "6-4-1",
+          "title": "한국인 뇌-장기 디지털 지도 고도화",
+          "criteria": "누적 기증 시신 48구(조정 목표), 뇌 3차원 지도 구축 및 참조자료 공유",
+          "status": "○",
+          "status_text": "점검 시점 미도래",
+          "due": "2030-12-31"
+        }
+      ],
       "outcomes": {
-        "data": [],
+        "data": [
+          {
+            "no": 1,
+            "name": "정상조직·임상·위치 메타데이터",
+            "type": "기증자·조직·부위·병리·QC 연계표",
+            "target": "2026년 누적 10구, 최종 50구. 혈액 포함 14종 장기, 해부학적 위치 200곳 이상.",
+            "expected": "2026.12 연간 목표; 최종 6차년도",
+            "current": "2025년 5명 자원화 보고. KMAP Pilot–7 작업 라벨 8개와 조직 슬라이드 39장 목록 확보. 최종 누적 자원화 건수 및 병리 적격성 확인 중."
+          },
+          {
+            "no": 2,
+            "name": "정상 장기 일반 WGS",
+            "type": "short/long-read row data·변이·QC",
+            "target": "최종 260건: 뇌·심장·폐·신장·근육 각 50, GIT 10; 연간 배분 미확정",
+            "expected": "연차별 순차; 최종 6차년도",
+            "current": "2025년 WGS 생산·QC 기반 구축. 2026년 시료별 생산·분석 및 등록 실적 집계 필요."
+          },
+          {
+            "no": 3,
+            "name": "High bulk WGS",
+            "type": "약 300× row data·QC",
+            "target": "최종 30건(뇌·심장·폐·신장·근육·장 각 5건)",
+            "expected": "연차별; 2026 SOP 목표",
+            "current": "2026년 고심도 WGS 생산·QC 완료 건수 확인 필요."
+          },
+          {
+            "no": 4,
+            "name": "정상 장기 bulk 전사체",
+            "type": "RNA-seq  row data·expression matrix",
+            "target": "최종 280건: 뇌 70, 기타 4종 각 50, GIT 10",
+            "expected": "연차별 순차",
+            "current": "2026년 RNA-seq 생산·QC·분석 및 등록 실적 집계 필요."
+          },
+          {
+            "no": 5,
+            "name": "단일세포·단일핵 전사체",
+            "type": "FASTQ·행렬·QC",
+            "target": "최종 280건; 연간 배분 미확정",
+            "expected": "2026 일부 배치; 연차별 순차",
+            "current": "2026.11.17 기준 snRNA-seq 6개 run 및 FASTQ 24개 MD5 확인 완료. 4개 run QC 실패로 troubleshooting 및 재실험 진행 중. 최종 분석 적격성은 재검 예정."
+          },
+          {
+            "no": 6,
+            "name": "Full-length 전사체",
+            "type": "Iso-Seq/Kinnex isoform·주석",
+            "target": "최종 30건; 2026 수량·SOP 승인 확인",
+            "expected": "2026 표준화 및 연차별 생산",
+            "current": "2026.05.27 Iso-Seq 2 runs: 2개 donor, 12개 RNA 입력, 1개 pooling library. FLNC 20,391,503 reads 확보. RNA 10/12개 low RIN, pooled library low quantity로 QC 보완 중."
+          },
+          {
+            "no": 7,
+            "name": "뇌 공간전사체",
+            "type": "GeoMx 발현행렬·ROI·이미지",
+            "target": "최종 50건(해마형성체 중심 계획)",
+            "expected": "연차별 순차",
+            "current": "2026년 공간전사체 생산·ROI 분석 및 등록 실적 확인 필요."
+          },
+          {
+            "no": 8,
+            "name": "단일세포 후성유전체",
+            "type": "snm3C-seq 메틸화·염색질",
+            "target": "최종 40건",
+            "expected": "연차별 순차",
+            "current": "PFC/HIF 시료의 핵 분리, in-situ 3C, FACS sorting 및 자동화 공정 수행. 최종 sequencing QC 및 methylome/contact-map 결과 확인 필요."
+          },
+          {
+            "no": 9,
+            "name": "뇌 염색질 구조·후성유전체",
+            "type": "Hi-C/CiFi/Fiber-seq 등",
+            "target": "최종 10건",
+            "expected": "연차별 순차",
+            "current": "2026년 선정 기술의 실제 생산 및 QC 완료 건수 확인 필요."
+          },
+          {
+            "no": 10,
+            "name": "단백체·인산화단백체·지질체",
+            "type": "질량분석 원시·동정·정량",
+            "target": "최종 각각 370건; 3종 별도 집계",
+            "expected": "연차별; 2026 DB 구축 목표",
+            "current": "KBRI DIA LC-MS 조건 최적화와 비표적 lipidomics 분석 자료 확보. 인체 시료별 최종 정량 및 등록 실적 집계 필요."
+          },
+          {
+            "no": 11,
+            "name": "통합 뇌-장기 지도·공유자료",
+            "type": "정합 기준·참조지도·메타데이터",
+            "target": "2026 오믹스별 지도·정합 기준·등록/포털 설계; 2027 시범지도",
+            "expected": "2026~2027; 최종 고도화",
+            "current": "Anatomical GPS 위치 코드·장기 분할 도식 개발, Iso-Seq 조직별 발현 예비 분석 진행. 다중오믹스 좌표 정합 및 최종 지도 검증 필요."
+          }
+        ],
         "ai_model": [],
         "drug": []
       },
-      "progress_log": [],
+      "progress_log": [
+        {
+          "date": "2026.11.12",
+          "author": "정석원",
+          "milestone": "1-4-1",
+          "result": "2025년 동의·IRB, 정상조직 구득, 장기별 샘플링 SOP 및 병리 판독 체계 구축.",
+          "type": "과거 보고자원·SOP"
+        },
+        {
+          "date": "2026.11.12",
+          "author": "정석원",
+          "milestone": "1-4-21-4-3",
+          "result": "2025년 다중오믹스 QC, HIF/PFC 세포 구성 비교, Kinnex 및 단백체·지질체 전처리·분석 기반 구축.",
+          "type": "과거 보고분석 기반"
+        },
+        {
+          "date": "2026.11.12",
+          "author": "정석원",
+          "milestone": "2-3-1",
+          "result": "2026.07 신장·폐 snRNA-seq 4개 시료의 FASTQ·Cell Ranger 산출물과 QC 지표 수령. 후속 품질평가 및 재실험 검토 진행.",
+          "type": "부분 산출producer QC"
+        },
+        {
+          "date": "2026.11.12",
+          "author": "정석원",
+          "milestone": "2-3-1",
+          "result": "2026.09 KMAP7 근육·신장 2개 run의 FASTQ 파일 수령 및 pair 확인. 최종 QC 판정 진행.",
+          "type": "부분 산출파일 확인"
+        },
+        {
+          "date": "2026.11.12",
+          "author": "정석원",
+          "milestone": "2-1-12-4-3",
+          "result": "BioSample–BioData 연계 기준과 파일명, 메타데이터 및 원시자료 등록 절차 정리.",
+          "type": "행정·등록준비 기록"
+        },
+        {
+          "date": "2026.11.20",
+          "author": "정석원",
+          "milestone": "2-4-1",
+          "result": "KMAP Pilot–7 작업 라벨 8개 및 KMAP0–6 조직 슬라이드 39장 목록 확보(심장 7, 신장 7, 폐 8, 근육 7, HIF 5, PFC 5).",
+          "type": "조직 자원 현황 / 인벤토리"
+        },
+        {
+          "date": "2026.11.20",
+          "author": "정석원",
+          "milestone": "2-3-1",
+          "result": "2026.11 snRNA-seq 6개 run의 FASTQ 24개 MD5 대조 완료. 4개 run QC 실패(Kmap0_Lt_Lung, Kmap1_Lt_Kidney, Kmap1_Lt_Lung, Kmap7_Lt_muscle). 원인 분석 및 재실험 진행 중.",
+          "type": "QC 실패 / 재실험 진행"
+        },
+        {
+          "date": "2026.11.20",
+          "author": "정석원",
+          "milestone": "2-2-1 2-4-2",
+          "result": "2026.05.27 Iso-Seq 시퀀싱 2 runs, 12개 RNA 입력, FLNC 20,391,503 reads 확보. RIN 저하, pooled library 수량 및 일부 isoform 구조 QC 보완 중.",
+          "type": "long-read 생산 / QC 보완"
+        },
+        {
+          "date": "2026.11.20",
+          "author": "정석원",
+          "milestone": "2-1-1 2-4-2",
+          "result": "Anatomical GPS 체표·장기 위치 코드와 심실 분할안 정리. PFC/HIF snm3C 핵 분리·3C·FACS 공정 및 KBRI 단백체·지질체 최적화 실험 수행.",
+          "type": "GPS·공동기관 방법 개발"
+        },
+        {
+          "date": "2026.11.20",
+          "author": "정석원",
+          "milestone": "2-4-3",
+          "result": "snRNA-seq 6개 run 및 processed-file 48개 항목의 K-BDS 제출 목록 정리. BioSample·BioData 및 공유 단계 연계 진행.",
+          "type": "메타데이터 정리 / 등록 대기"
+        }
+      ],
       "needs": {
-        "difficulties": null,
-        "resources": null,
-        "issues": null
+        "difficulties": "",
+        "data_needs": "",
+        "collab_needs": ""
       },
       "rfp": null,
       "status": {
-        "light": "pending",
+        "light": "미정",
         "auto": true,
         "override": null
       },
       "check_history": [],
       "source_doc": {
         "folder_url": "https://drive.google.com/drive/folders/1ao4f6mGUUZUWRaZTNazyahXfETf_Ljiw",
-        "last_synced": "2026-11-08",
-        "source_note": "뇌특화_마일스톤·성과관리 양식.docx (양식 작성 전 상태)"
+        "last_synced": "2026-12-08",
+        "source_note": "뇌특화_마일스톤·성과관리 양식.docx (docx 표 직접 파싱 — 완전 반영)"
       }
     },
     {

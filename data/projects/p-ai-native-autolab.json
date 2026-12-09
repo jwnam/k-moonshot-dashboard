@@ -1,0 +1,271 @@
+{
+  "id": "p-ai-native-autolab",
+  "name": "AI네이티브 첨단바이오 자율실험실",
+  "category": "협력사업현황",
+  "folder_mark": null,
+  "status": {
+    "light": "pending",
+    "auto": true,
+    "override": null
+  },
+  "check_history": [],
+  "source_doc": {
+    "folder_url": null,
+    "last_synced": "2026-12-08"
+  },
+  "rfp_url": null,
+  "tasks": [
+    {
+      "task_name": "감염병",
+      "overview": {
+        "lead_org": null,
+        "pi": null,
+        "co_pi": null,
+        "period_raw": null,
+        "period_start": null,
+        "period_end": null,
+        "budget_total_mw": null,
+        "budget_26_mw": null,
+        "budget_27_mw": null,
+        "objective": null,
+        "research_content": null,
+        "mission_relevance": null,
+        "emails": []
+      },
+      "milestones": [],
+      "outcomes": {
+        "data": [],
+        "ai_model": [],
+        "drug": []
+      },
+      "progress_log": [],
+      "needs": {
+        "difficulties": "",
+        "data_needs": "",
+        "collab_needs": ""
+      },
+      "rfp": null,
+      "status": {
+        "light": "pending",
+        "auto": true,
+        "override": null
+      },
+      "check_history": [],
+      "source_doc": {
+        "folder_url": null,
+        "last_synced": "2026-12-08",
+        "source_note": "감염병_AI네이티브_자율실험실/ (성과관리 양식 작성 전 — 폴더 구조 기반 과제 틀)"
+      }
+    },
+    {
+      "task_name": "액체생검(Biopsy 2.0)",
+      "overview": {
+        "lead_org": null,
+        "pi": null,
+        "co_pi": null,
+        "period_raw": null,
+        "period_start": null,
+        "period_end": null,
+        "budget_total_mw": null,
+        "budget_26_mw": null,
+        "budget_27_mw": null,
+        "objective": null,
+        "research_content": null,
+        "mission_relevance": null,
+        "emails": []
+      },
+      "milestones": [],
+      "outcomes": {
+        "data": [],
+        "ai_model": [],
+        "drug": []
+      },
+      "progress_log": [],
+      "needs": {
+        "difficulties": "",
+        "data_needs": "",
+        "collab_needs": ""
+      },
+      "rfp": null,
+      "status": {
+        "light": "pending",
+        "auto": true,
+        "override": null
+      },
+      "check_history": [],
+      "source_doc": {
+        "folder_url": null,
+        "last_synced": "2026-12-08",
+        "source_note": "액체생검(Biopsy 2.0)_자율실험실/ (성과관리 양식 작성 전 — 폴더 구조 기반 과제 틀)"
+      }
+    },
+    {
+      "task_name": "오가노이드 약물효능검증",
+      "overview": {
+        "lead_org": null,
+        "pi": null,
+        "co_pi": null,
+        "period_raw": null,
+        "period_start": null,
+        "period_end": null,
+        "budget_total_mw": null,
+        "budget_26_mw": null,
+        "budget_27_mw": null,
+        "objective": null,
+        "research_content": null,
+        "mission_relevance": null,
+        "emails": []
+      },
+      "milestones": [],
+      "outcomes": {
+        "data": [],
+        "ai_model": [],
+        "drug": []
+      },
+      "progress_log": [],
+      "needs": {
+        "difficulties": "",
+        "data_needs": "",
+        "collab_needs": ""
+      },
+      "rfp": null,
+      "status": {
+        "light": "pending",
+        "auto": true,
+        "override": null
+      },
+      "check_history": [],
+      "source_doc": {
+        "folder_url": null,
+        "last_synced": "2026-12-08",
+        "source_note": "오가노이드_약물효능검증_자율실험실/ (성과관리 양식 작성 전 — 폴더 구조 기반 과제 틀)"
+      }
+    },
+    {
+      "task_name": "차세대 전달체",
+      "overview": {
+        "lead_org": null,
+        "pi": null,
+        "co_pi": null,
+        "period_raw": null,
+        "period_start": null,
+        "period_end": null,
+        "budget_total_mw": null,
+        "budget_26_mw": null,
+        "budget_27_mw": null,
+        "objective": null,
+        "research_content": null,
+        "mission_relevance": null,
+        "emails": []
+      },
+      "milestones": [],
+      "outcomes": {
+        "data": [],
+        "ai_model": [],
+        "drug": []
+      },
+      "progress_log": [],
+      "needs": {
+        "difficulties": "",
+        "data_needs": "",
+        "collab_needs": ""
+      },
+      "rfp": null,
+      "status": {
+        "light": "pending",
+        "auto": true,
+        "override": null
+      },
+      "check_history": [],
+      "source_doc": {
+        "folder_url": null,
+        "last_synced": "2026-12-08",
+        "source_note": "차세대_전달체_자율실험실/ (성과관리 양식 작성 전 — 폴더 구조 기반 과제 틀)"
+      }
+    },
+    {
+      "task_name": "초병렬 효소개량",
+      "overview": {
+        "lead_org": null,
+        "pi": null,
+        "co_pi": null,
+        "period_raw": null,
+        "period_start": null,
+        "period_end": null,
+        "budget_total_mw": null,
+        "budget_26_mw": null,
+        "budget_27_mw": null,
+        "objective": null,
+        "research_content": null,
+        "mission_relevance": null,
+        "emails": []
+      },
+      "milestones": [],
+      "outcomes": {
+        "data": [],
+        "ai_model": [],
+        "drug": []
+      },
+      "progress_log": [],
+      "needs": {
+        "difficulties": "",
+        "data_needs": "",
+        "collab_needs": ""
+      },
+      "rfp": null,
+      "status": {
+        "light": "pending",
+        "auto": true,
+        "override": null
+      },
+      "check_history": [],
+      "source_doc": {
+        "folder_url": null,
+        "last_synced": "2026-12-08",
+        "source_note": "초병렬_효소개량_자율실험실/ (성과관리 양식 작성 전 — 폴더 구조 기반 과제 틀)"
+      }
+    },
+    {
+      "task_name": "총괄주관",
+      "overview": {
+        "lead_org": null,
+        "pi": null,
+        "co_pi": null,
+        "period_raw": null,
+        "period_start": null,
+        "period_end": null,
+        "budget_total_mw": null,
+        "budget_26_mw": null,
+        "budget_27_mw": null,
+        "objective": null,
+        "research_content": null,
+        "mission_relevance": null,
+        "emails": []
+      },
+      "milestones": [],
+      "outcomes": {
+        "data": [],
+        "ai_model": [],
+        "drug": []
+      },
+      "progress_log": [],
+      "needs": {
+        "difficulties": "",
+        "data_needs": "",
+        "collab_needs": ""
+      },
+      "rfp": null,
+      "status": {
+        "light": "pending",
+        "auto": true,
+        "override": null
+      },
+      "check_history": [],
+      "source_doc": {
+        "folder_url": null,
+        "last_synced": "2026-12-08",
+        "source_note": "총괄주관-범용/ (성과관리 양식 작성 전 — 폴더 구조 기반 과제 틀)"
+      }
+    }
+  ]
+}

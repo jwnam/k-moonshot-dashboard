@@ -2203,7 +2203,9 @@ function renderProjectStatus(idx){
     const rows = cat.projects.map(p => {
       const clickable = p.detail;
       const tasks = (p._detail && p._detail.tasks && p._detail.tasks.length > 1) ? p._detail.tasks : null;
-      const org = [p.org, p.pi].filter(Boolean).join(' · ') || '<span style="color:var(--muted);">—</span>';
+      // 요약 목록 기관·연구책임자: index.json에 없으면(detail 사업) 상세 JSON overview에서 보완
+      const dov = (p._detail && p._detail.overview) || {};
+      const org = [p.org || dov.lead_org, p.pi || dov.pi].filter(Boolean).join(' · ') || '<span style="color:var(--muted);">—</span>';
       if (tasks) {
         const name = `<span class="proj-caret" id="caret-${p.id}">▸</span> <span class="proj-name-link">${p.name}</span> <span style="font-size:10px;color:var(--accent3);">${tasks.length}개 과제 ▾</span>`;
         const main = `<tr class="clickable" onclick="toggleProjectTasks('${p.id}')">
@@ -2264,7 +2266,10 @@ function renderProjectStatus(idx){
 
 // ── 사업별 상세 ──
 function openProjectDetail(id, taskIdx){
-  if (location.hash !== '#project/' + id) location.hash = 'project/' + id;
+  // 과제 인덱스를 해시에 포함 → 해시변경으로 routeFromHash가 재호출돼도 선택 과제가 유지됨
+  // (미포함 시 재호출이 taskIdx 없이 총괄(tasks[0])로 덮어써 '총괄만 보이는' 버그 발생)
+  const want = '#project/' + id + (taskIdx != null ? '/' + taskIdx : '');
+  if (location.hash !== want) location.hash = want.slice(1);
   const el = document.getElementById('projects-detail');
   fetch('data/projects/' + id + '.json?t=' + Date.now(), {cache:'no-store'})
     .then(r => r.json())
@@ -2287,6 +2292,20 @@ function projectSectionsHtml(t, ctx){
   t = t || {}; ctx = ctx || {};
   const ov = t.overview || {};
   const esc = s => (s==null||s==='') ? '<span style="color:var(--muted);">—</span>' : String(s);
+  // 글머리기호(□ ○ - ⦁) 앞에 개행·들여쓰기를 넣어 계층 구조로 표시 (원본 데이터에 개행이 없어 한 줄로 나오는 문제 해결)
+  const fmtBullets = s => {
+    if (s == null || s === '') return '<span style="color:var(--muted);">—</span>';
+    let h = String(s).replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+    // 사업마다 글머리기호 체계가 달라(①②·□■·●▶·○·-·⦁ 등) 모두 포괄해 계층 줄바꿈.
+    // 중점(·)은 '위치·세포유형' 같은 구분자로도 쓰이므로 제외.
+    h = h.replace(/\s*([①-⑳❶-❿])/g, '\n$1')          // 원숫자 = 최상위
+         .replace(/\s*([□■▣])/g, '\n$1')               // 사각 = 최상위
+         .replace(/\s*([●▶○◦])/g, '\n  $1')            // 채운/빈 원·삼각 = 1단계
+         .replace(/\s+-\s(?=\S)/g, '\n    - ')          // 공백-하이픈 = 2단계
+         .replace(/\s*(⦁)/g, '\n      $1')              // ⦁ = 3단계
+         .replace(/^\n+/, '');
+    return h;
+  };
   const MS_SYM = { '●':{cls:'done',t:'달성'}, '◑':{cls:'part',t:'수행중'}, '○':{cls:'notyet',t:'미달성'}, '':{cls:'notyet',t:'미달성'} };
 
   // ① 개요
@@ -2302,9 +2321,9 @@ function projectSectionsHtml(t, ctx){
     ${taskRow}
     <tr><th>주관기관</th><td>${esc(ov.lead_org)}</td><th>연구책임자</th><td>${esc(ov.pi)}${ov.co_pi?' · (공동) '+ov.co_pi:''}</td></tr>
     <tr><th>사업기간</th><td>${esc(ov.period_raw)}</td><th>총 연구비</th><td>${esc(budget)}</td></tr>
-    <tr><th>사업 목표</th><td colspan="3">${esc(ov.objective)}</td></tr>
-    <tr><th>주요 연구내용</th><td colspan="3">${esc(ov.research_content)}</td></tr>
-    <tr><th>K-문샷 관련성</th><td colspan="3">${esc(ov.mission_relevance)}</td></tr>
+    <tr><th>사업 목표</th><td colspan="3" style="white-space:pre-wrap;line-height:1.7;">${fmtBullets(ov.objective)}</td></tr>
+    <tr><th>주요 연구내용</th><td colspan="3" style="white-space:pre-wrap;line-height:1.7;">${fmtBullets(ov.research_content)}</td></tr>
+    <tr><th>K-문샷 관련성</th><td colspan="3" style="white-space:pre-wrap;line-height:1.7;">${fmtBullets(ov.mission_relevance)}</td></tr>
     <tr><th>담당자 이메일</th><td colspan="3">${emails}</td></tr>
   </table>`;
 
@@ -2470,7 +2489,8 @@ function toggleProjectTasks(id){
 
 // ── 해시 라우팅 (딥링크 지원) ──
 function routeFromHash(){
-  const m = location.hash.match(/^#project\/(.+)$/);
+  // #project/<id> 또는 #project/<id>/<과제인덱스>
+  const m = location.hash.match(/^#project\/([^/]+)(?:\/(\d+))?$/);
   if (m) {
     // 사업별 수행현황 탭 활성화
     const tab = document.getElementById('tab-projects-status');
@@ -2478,7 +2498,7 @@ function routeFromHash(){
       const link = Array.prototype.slice.call(document.querySelectorAll('nav.tabs a')).filter(a => (a.getAttribute('onclick')||'').indexOf("'projects-status'")>-1)[0];
       if (link) showTab('projects-status', link);
     }
-    openProjectDetail(decodeURIComponent(m[1]));
+    openProjectDetail(decodeURIComponent(m[1]), m[2] != null ? parseInt(m[2], 10) : undefined);
   } else {
     closeProjectDetail();
   }
