@@ -4,14 +4,18 @@
   "category": "협력사업현황",
   "folder_mark": null,
   "status": {
-    "light": "pending",
+    "light": "미정",
     "auto": true,
-    "override": null
+    "override": null,
+    "reasons": [
+      "마일스톤 일정(분기말) 정보 미입력 — 판정 보류"
+    ],
+    "delay_quarters": 0,
+    "delay_verdicts": 0
   },
   "check_history": [],
   "source_doc": {
-    "folder_url": null,
-    "last_synced": "2026-12-08"
+    "last_synced": "2026-12-10"
   },
   "rfp_url": null,
   "tasks": [
@@ -52,9 +56,8 @@
       },
       "check_history": [],
       "source_doc": {
-        "folder_url": null,
-        "last_synced": "2026-12-08",
-        "source_note": "감염병_AI네이티브_자율실험실/ (성과관리 양식 작성 전 — 폴더 구조 기반 과제 틀)"
+        "last_synced": "2026-12-10",
+        "source_note": "(성과관리 양식 작성 전 — 폴더 구조 기반 과제 틀)"
       }
     },
     {
@@ -94,9 +97,8 @@
       },
       "check_history": [],
       "source_doc": {
-        "folder_url": null,
-        "last_synced": "2026-12-08",
-        "source_note": "액체생검(Biopsy 2.0)_자율실험실/ (성과관리 양식 작성 전 — 폴더 구조 기반 과제 틀)"
+        "last_synced": "2026-12-10",
+        "source_note": "(성과관리 양식 작성 전 — 폴더 구조 기반 과제 틀)"
       }
     },
     {
@@ -136,9 +138,8 @@
       },
       "check_history": [],
       "source_doc": {
-        "folder_url": null,
-        "last_synced": "2026-12-08",
-        "source_note": "오가노이드_약물효능검증_자율실험실/ (성과관리 양식 작성 전 — 폴더 구조 기반 과제 틀)"
+        "last_synced": "2026-12-10",
+        "source_note": "(성과관리 양식 작성 전 — 폴더 구조 기반 과제 틀)"
       }
     },
     {
@@ -178,9 +179,8 @@
       },
       "check_history": [],
       "source_doc": {
-        "folder_url": null,
-        "last_synced": "2026-12-08",
-        "source_note": "차세대_전달체_자율실험실/ (성과관리 양식 작성 전 — 폴더 구조 기반 과제 틀)"
+        "last_synced": "2026-12-10",
+        "source_note": "(성과관리 양식 작성 전 — 폴더 구조 기반 과제 틀)"
       }
     },
     {
@@ -220,9 +220,8 @@
       },
       "check_history": [],
       "source_doc": {
-        "folder_url": null,
-        "last_synced": "2026-12-08",
-        "source_note": "초병렬_효소개량_자율실험실/ (성과관리 양식 작성 전 — 폴더 구조 기반 과제 틀)"
+        "last_synced": "2026-12-10",
+        "source_note": "(성과관리 양식 작성 전 — 폴더 구조 기반 과제 틀)"
       }
     },
     {
@@ -262,9 +261,8 @@
       },
       "check_history": [],
       "source_doc": {
-        "folder_url": null,
-        "last_synced": "2026-12-08",
-        "source_note": "총괄주관-범용/ (성과관리 양식 작성 전 — 폴더 구조 기반 과제 틀)"
+        "last_synced": "2026-12-10",
+        "source_note": "(성과관리 양식 작성 전 — 폴더 구조 기반 과제 틀)"
       }
     }
   ]
