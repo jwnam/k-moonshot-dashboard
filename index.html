@@ -25,7 +25,11 @@
   @media (max-width: 700px) { .grid-2, .grid-3, .grid-6 { grid-template-columns: 1fr; } }
 
   /* Header */
-  header { background: linear-gradient(135deg, #1a1d2e 0%, #252840 100%); border-bottom: 1px solid var(--border); padding: 20px 0; }
+  header { position: relative; background: linear-gradient(135deg, rgba(20,22,36,.86) 0%, rgba(37,40,64,.70) 55%, rgba(26,29,46,.80) 100%), url('images/consilium/hero-bg.jpg'); background-size: cover; background-position: center 28%; border-bottom: 1px solid var(--border); padding: 34px 0 30px; cursor: pointer; overflow: hidden; transition: background-position .4s ease; }
+  header::after { content: '📷 협의회 출범식 · 클릭하여 갤러리'; position: absolute; right: 16px; bottom: 10px; font-size: 11px; color: rgba(226,232,240,.75); background: rgba(10,12,20,.45); padding: 3px 10px; border-radius: 20px; backdrop-filter: blur(4px); pointer-events: none; }
+  header:hover { background-position: center 34%; }
+  header:hover::after { color: #fff; background: rgba(34,211,238,.35); }
+  .header-title h1, .header-title p { text-shadow: 0 2px 10px rgba(0,0,0,.55); }
   .header-inner { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 12px; }
   .header-title h1 { font-size: 22px; font-weight: 700; }
   .header-title h1 span { color: var(--accent); }
@@ -413,7 +417,7 @@ async function submitGate(ev){
 }
 </script>
 
-<header>
+<header onclick="openLaunchGallery(0)" title="협의회 출범식 사진 갤러리 열기">
   <div class="container header-inner">
     <div class="header-title">
       <h1>🧬 K-Moonshot AI신약 미션 <span>대시보드</span></h1>
@@ -2505,6 +2509,74 @@ function routeFromHash(){
 }
 window.addEventListener('hashchange', routeFromHash);
 loadProjects();
+</script>
+
+<!-- ══ 협의회 출범식 사진 갤러리 ══════════════════════════════ -->
+<style>
+  #launch-gallery { position: fixed; inset: 0; z-index: 2000; display: none; background: rgba(6,8,15,.94); backdrop-filter: blur(6px); flex-direction: column; }
+  #launch-gallery.open { display: flex; }
+  .lg-top { display: flex; align-items: center; justify-content: space-between; padding: 16px 22px; color: #e2e8f0; }
+  .lg-top .lg-title { font-size: 15px; font-weight: 700; }
+  .lg-top .lg-title small { color: #94a3b8; font-weight: 400; margin-left: 8px; }
+  .lg-close { width: 40px; height: 40px; border: none; border-radius: 50%; background: rgba(255,255,255,.1); color: #fff; font-size: 24px; cursor: pointer; transition: background .2s, transform .2s; }
+  .lg-close:hover { background: rgba(255,255,255,.22); transform: rotate(90deg); }
+  .lg-stage { flex: 1; display: flex; align-items: center; justify-content: center; position: relative; padding: 0 16px; min-height: 0; }
+  .lg-stage img { max-width: min(1100px, 92vw); max-height: 76vh; border-radius: 10px; box-shadow: 0 20px 60px rgba(0,0,0,.6); object-fit: contain; }
+  .lg-nav { position: absolute; top: 50%; transform: translateY(-50%); width: 52px; height: 52px; border: none; border-radius: 50%; background: rgba(255,255,255,.12); color: #fff; font-size: 26px; cursor: pointer; transition: background .2s; }
+  .lg-nav:hover { background: rgba(34,211,238,.4); }
+  .lg-prev { left: 20px; } .lg-next { right: 20px; }
+  .lg-count { text-align: center; color: #94a3b8; font-size: 12px; margin: 10px 0 6px; }
+  .lg-thumbs { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; padding: 6px 16px 20px; overflow-x: auto; }
+  .lg-thumbs img { width: 92px; height: 60px; object-fit: cover; border-radius: 6px; cursor: pointer; opacity: .45; border: 2px solid transparent; transition: opacity .2s, border-color .2s; }
+  .lg-thumbs img:hover { opacity: .8; }
+  .lg-thumbs img.active { opacity: 1; border-color: var(--accent2); }
+  @media (max-width: 640px){ .lg-stage img{ max-height: 60vh; } .lg-nav{ width:42px;height:42px;font-size:20px; } }
+</style>
+<div id="launch-gallery" onclick="if(event.target===this)closeLaunchGallery()">
+  <div class="lg-top">
+    <div class="lg-title">📷 K-문샷 AI신약 미션 사업협의회 출범식 <small>2026-12-08 · JW중외제약 과천 본사</small></div>
+    <button class="lg-close" onclick="closeLaunchGallery()" aria-label="닫기">&times;</button>
+  </div>
+  <div class="lg-stage">
+    <button class="lg-nav lg-prev" onclick="launchGalleryStep(-1)" aria-label="이전">‹</button>
+    <img id="lg-main" src="" alt="협의회 출범식">
+    <button class="lg-nav lg-next" onclick="launchGalleryStep(1)" aria-label="다음">›</button>
+  </div>
+  <div class="lg-count"><span id="lg-idx">1</span> / 6</div>
+  <div class="lg-thumbs" id="lg-thumbs"></div>
+</div>
+<script>
+(function(){
+  const IMGS = ['launch-01.jpg','launch-02.jpg','launch-03.jpg','launch-04.jpg','launch-05.jpg','launch-06.jpg']
+    .map(f => 'images/consilium/' + f);
+  let cur = 0;
+  const main = () => document.getElementById('lg-main');
+  function paint(){
+    main().src = IMGS[cur];
+    document.getElementById('lg-idx').textContent = cur + 1;
+    document.querySelectorAll('#lg-thumbs img').forEach((t,i)=>t.classList.toggle('active', i===cur));
+  }
+  window.openLaunchGallery = function(i){
+    cur = i || 0;
+    const tw = document.getElementById('lg-thumbs');
+    if (!tw.children.length) tw.innerHTML = IMGS.map((s,i)=>`<img src="${s}" onclick="launchGalleryGo(${i})" alt="썸네일 ${i+1}">`).join('');
+    paint();
+    document.getElementById('launch-gallery').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  };
+  window.closeLaunchGallery = function(){
+    document.getElementById('launch-gallery').classList.remove('open');
+    document.body.style.overflow = '';
+  };
+  window.launchGalleryStep = function(d){ cur = (cur + d + IMGS.length) % IMGS.length; paint(); };
+  window.launchGalleryGo = function(i){ cur = i; paint(); };
+  document.addEventListener('keydown', e=>{
+    if (!document.getElementById('launch-gallery').classList.contains('open')) return;
+    if (e.key === 'Escape') closeLaunchGallery();
+    else if (e.key === 'ArrowLeft') launchGalleryStep(-1);
+    else if (e.key === 'ArrowRight') launchGalleryStep(1);
+  });
+})();
 </script>
 </body>
 </html>
