@@ -1,0 +1,97 @@
+{
+  "id": "p-rna-rm-screening",
+  "name": "초고속-고정밀 RNA 화학적 변형(RM) 스크리닝 플랫폼 개발",
+  "category": "협력사업현황",
+  "folder_mark": null,
+  "overview": {
+    "lead_org": null,
+    "pi": null,
+    "co_pi": null,
+    "period_raw": null,
+    "period_start": null,
+    "period_end": null,
+    "budget_total_mw": null,
+    "budget_26_mw": null,
+    "budget_27_mw": null,
+    "objective": "다양한 종류의 RM 표준물질 제작에 기반하여 고정밀·초고속으로 단분자에서 스크리닝할 수 있는 플랫폼을 개발하고, 대규모 RM 데이터베이스를 구축한다.",
+    "research_content": null,
+    "mission_relevance": null,
+    "emails": []
+  },
+  "milestones": [],
+  "outcomes": {
+    "data": [],
+    "ai_model": [],
+    "drug": []
+  },
+  "progress_log": [],
+  "needs": {
+    "difficulties": "",
+    "data_needs": "",
+    "collab_needs": ""
+  },
+  "status": {
+    "light": "미정",
+    "auto": true,
+    "override": null,
+    "reasons": [
+      "마일스톤 일정(분기말) 정보 미입력 — 판정 보류"
+    ],
+    "delay_quarters": 0,
+    "delay_verdicts": 0
+  },
+  "check_history": [],
+  "source_doc": {
+    "last_synced": "2026-12-20",
+    "source_note": "RFP 핵심요약 반영 (성과관리 양식 작성 전)"
+  },
+  "rfp_url": "https://drive.google.com/drive/folders/1p4Trzx1kLGvDK51Gb_ySO0kBx54nzwID",
+  "rfp": {
+    "rfp_name": "초고속-고정밀 RNA 화학적 변형(RM) 스크리닝 플랫폼 개발",
+    "mgmt_no": "2026-차세대바이오-01-지정공모-06",
+    "trl": "TRL [시작]2단계 ~ [종료]4단계",
+    "final_goal": "다양한 종류의 RM 표준물질 제작에 기반하여 고정밀·초고속으로 단분자에서 스크리닝할 수 있는 플랫폼을 개발하고, 대규모 RM 데이터베이스를 구축한다.",
+    "phase_goals": [
+      {
+        "phase": "1단계 ('26~'28, 1차년도 9개월·55억/1차년도 15억)",
+        "goals": [
+          "RNA 화학적 변형(RM) 정밀 분석 표준 시스템 구축 및 AI 모델 제작",
+          "최소 10종 RM(m6A·m5C·pseudouridine·inosine·m1Ψ 포함) 합성 표준물질 라이브러리 제작·물리화학적 분석",
+          "합성 표준물질 기반 AI 학습용 고품질 데이터셋 구축",
+          "시퀀싱 기반 고정밀 RM 검출 AI 모델 구축 및 2종 이상 방법 다각 검증"
+        ]
+      },
+      {
+        "phase": "2단계 ('29~'30, 40억)",
+        "goals": [
+          "AI 기반 초고속 RM 스크리닝 플랫폼 고도화(재학습 기능 필수)",
+          "실제 생명시스템(감염병·질환 모델 등) 적용 대규모 RNA 변형 DB 구축·공개",
+          "AI 플랫폼 기반 Atlas 제작·신규 생명현상 규명(사용자 친화 인터페이스)"
+        ]
+      }
+    ],
+    "kpis": [
+      "합성 RM 표준물질 라이브러리·QC(최소 10종 RM, 1단계)",
+      "AI 학습용 데이터셋 확보·K-BDS 등록(1단계)",
+      "고정밀 RM 검출 AI 모델 프로토타입(국내 최고수준, 1단계)→고도화(세계 최고수준, 2단계)",
+      "RNA 화학변형 Atlas 제작(전문가 만족도, 2단계)",
+      "SCIE(JCR 상위 10%)·특허 단계별 자율",
+      "합성 표준물질 순도(예: 95%) 물리화학 분석 리포트",
+      "단일분자 분석 Read 수·길이 분포(예: 10^6개, 500nt↑ Read 50%↑)"
+    ],
+    "considerations": [
+      "국가전략기술(첨단바이오/디지털헬스데이터) / 기술료·3책5공",
+      "선정 1개 과제 내외, 총 5년(3+2)·1차년도 9개월, 1차 15억→이후 20억 내외",
+      "주관이 공동기관 자율 구성(필수참여 제한없음), 유사과제 중복지원 지양",
+      "데이터 K-BDS·AI 모델 K-BDI 등록·연계·공개 구체 제시 의무",
+      "AI 학습데이터 범위·모델 수준·평가방법·연산량 제시, 단계평가 후 계속지원",
+      "(비)임상·인체유래 IACUC/IRB 및 생명윤리·개인정보 동의",
+      "연구비 GPU 지양(공공클라우드), AI바이오 혁신거점(시범)과 협력",
+      "표준물질 국내 물질은행 기탁·공개(상업구매·공개제법만), 결과는 RNA 서열과 함께 TSV/HDF5/modbam 등으로 제공"
+    ],
+    "file_name": "[2026-차세대바이오-01-지정공모-06] 초고속-고정밀 RNA 화학적 변형(RM) 스크리닝 플랫폼 개발.hwp",
+    "url": "https://drive.google.com/drive/folders/1p4Trzx1kLGvDK51Gb_ySO0kBx54nzwID",
+    "url_note": "사업 폴더 링크 — 직접 파일 링크는 Drive 재인증 후 갱신",
+    "last_synced": "2026-12-20"
+  }
+}

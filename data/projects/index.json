@@ -1,6 +1,6 @@
 {
     "note": "K-문샷 AI신약 미션 연계사업 현황 — 출처: Google Drive /사업관리/ 내 사업별 '마일스톤·성과관리 양식' docx. 예산·기간·사업구분은 제1회 운영위(2026-09-29) 안건2 붙임3 기준. 매월 1일 동기화.",
-    "last_synced": "2026-12-19",
+    "last_synced": "2026-12-20",
     "budget_unit": "백만원(국비)",
     "legend": {
         "green": "마일스톤 일정대로 진행",
@@ -25,9 +25,10 @@
                     "b26": null,
                     "b27": 10000,
                     "light": "pending",
-                    "detail": false,
+                    "detail": true,
                     "drive_folder_id": "18vr4JSWvmO-dEKhLuK8p5WmK-_UlUyJx",
-                    "category": "핵심사업현황"
+                    "category": "핵심사업현황",
+                    "last_synced": "2026-12-20"
                 },
                 {
                     "id": "p-autolab-hub",
@@ -39,9 +40,10 @@
                     "b26": null,
                     "b27": 16000,
                     "light": "pending",
-                    "detail": false,
+                    "detail": true,
                     "drive_folder_id": "1Rgvc4InUnV4-dvqywiXxUqUuL1WELXrL",
-                    "category": "핵심사업현황"
+                    "category": "핵심사업현황",
+                    "last_synced": "2026-12-20"
                 },
                 {
                     "id": "digital-ai-cell",
@@ -241,9 +243,10 @@
                     "b26": 1500,
                     "b27": 2000,
                     "light": "pending",
-                    "detail": false,
+                    "detail": true,
                     "drive_folder_id": "1p4Trzx1kLGvDK51Gb_ySO0kBx54nzwID",
-                    "category": "협력사업현황"
+                    "category": "협력사업현황",
+                    "last_synced": "2026-12-20"
                 },
                 {
                     "id": "p-nams-oral",
