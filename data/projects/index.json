@@ -415,9 +415,10 @@
                     "b26": 1800,
                     "b27": 2400,
                     "light": "pending",
-                    "detail": false,
+                    "detail": true,
                     "drive_folder_id": "17AJkiB7WrBKrKlwoNhoq3rYUBiVpA1Jp",
-                    "category": "협력사업현황"
+                    "category": "협력사업현황",
+                    "last_synced": "2026-12-20"
                 },
                 {
                     "id": "p-new-modality-rare",
