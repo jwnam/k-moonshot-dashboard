@@ -1,0 +1,105 @@
+{
+  "id": "p-ai-bio-hub-pilot",
+  "name": "AIxBio 혁신 연구거점 조성 시범사업",
+  "category": "핵심사업현황",
+  "folder_mark": null,
+  "status": {
+    "light": "미정",
+    "auto": true,
+    "override": null,
+    "reasons": [
+      "마일스톤 일정(분기말) 정보 미입력 — 판정 보류"
+    ],
+    "delay_quarters": 0,
+    "delay_verdicts": 0
+  },
+  "check_history": [],
+  "source_doc": {
+    "last_synced": "2026-12-19"
+  },
+  "rfp_url": null,
+  "tasks": [
+    {
+      "task_name": "인프라주관",
+      "overview": {
+        "lead_org": null,
+        "pi": null,
+        "co_pi": null,
+        "period_raw": null,
+        "period_start": null,
+        "period_end": null,
+        "budget_total_mw": null,
+        "budget_26_mw": null,
+        "budget_27_mw": null,
+        "objective": null,
+        "research_content": null,
+        "mission_relevance": "K-문샷 AI신약 미션 ❷-2,3 AI신약 설계 후보물질 고속검증 인프라 구축 및 산학연 혁신 생태계 구축 — 인체수준 데이터 활용체계 구축으로 FM기반 저분자 설계 기술 개발과 저분자신약 기반 고속검증 인프라 구축·실증",
+        "emails": []
+      },
+      "milestones": [],
+      "outcomes": {
+        "data": [],
+        "ai_model": [],
+        "drug": []
+      },
+      "progress_log": [],
+      "needs": {
+        "difficulties": "",
+        "data_needs": "",
+        "collab_needs": ""
+      },
+      "rfp": null,
+      "status": {
+        "light": "pending",
+        "auto": true,
+        "override": null
+      },
+      "check_history": [],
+      "source_doc": {
+        "last_synced": "2026-12-19",
+        "source_note": "미션 관련성 반영 (개요·마일스톤 작성 전)"
+      }
+    },
+    {
+      "task_name": "총괄주관",
+      "overview": {
+        "lead_org": null,
+        "pi": null,
+        "co_pi": null,
+        "period_raw": null,
+        "period_start": null,
+        "period_end": null,
+        "budget_total_mw": null,
+        "budget_26_mw": null,
+        "budget_27_mw": null,
+        "objective": null,
+        "research_content": null,
+        "mission_relevance": "K-문샷 AI신약 미션 ❷-2,3 AI신약 설계 후보물질 고속검증 인프라 구축 및 산학연 혁신 생태계 구축 — 인체수준 데이터 활용체계 구축으로 FM기반 저분자 설계 기술 개발과 저분자신약 기반 고속검증 인프라 구축·실증",
+        "emails": []
+      },
+      "milestones": [],
+      "outcomes": {
+        "data": [],
+        "ai_model": [],
+        "drug": []
+      },
+      "progress_log": [],
+      "needs": {
+        "difficulties": "",
+        "data_needs": "",
+        "collab_needs": ""
+      },
+      "rfp": null,
+      "status": {
+        "light": "pending",
+        "auto": true,
+        "override": null
+      },
+      "check_history": [],
+      "source_doc": {
+        "last_synced": "2026-12-19",
+        "source_note": "미션 관련성 반영 (개요·마일스톤 작성 전)"
+      }
+    }
+  ]
+}

@@ -15,7 +15,7 @@
   },
   "check_history": [],
   "source_doc": {
-    "last_synced": "2026-12-10"
+    "last_synced": "2026-12-19"
   },
   "rfp_url": null,
   "tasks": [
@@ -33,7 +33,7 @@
         "budget_27_mw": null,
         "objective": null,
         "research_content": null,
-        "mission_relevance": null,
+        "mission_relevance": "K-문샷 AI신약 미션 전략2-1 자율실험실 원천기술 확보 – AI-네이티브 첨단바이오 분야 공통/특화분야 A2G2 자율실험실 원천기술 개발 AI가상실험실 + 자동화 장비 연결 Lab-in-the-Loop 체계 구축",
         "emails": []
       },
       "milestones": [],
@@ -56,8 +56,8 @@
       },
       "check_history": [],
       "source_doc": {
-        "last_synced": "2026-12-10",
-        "source_note": "(성과관리 양식 작성 전 — 폴더 구조 기반 과제 틀)"
+        "last_synced": "2026-12-19",
+        "source_note": "미션 관련성 반영 (개요·마일스톤 작성 전)"
       }
     },
     {
@@ -74,7 +74,7 @@
         "budget_27_mw": null,
         "objective": null,
         "research_content": null,
-        "mission_relevance": null,
+        "mission_relevance": "K-문샷 AI신약 미션 전략2-1 자율실험실 원천기술 확보 – AI-네이티브 첨단바이오 분야 공통/특화분야 A2G2 자율실험실 원천기술 개발 AI가상실험실 + 자동화 장비 연결 Lab-in-the-Loop 체계 구축",
         "emails": []
       },
       "milestones": [],
@@ -97,8 +97,8 @@
       },
       "check_history": [],
       "source_doc": {
-        "last_synced": "2026-12-10",
-        "source_note": "(성과관리 양식 작성 전 — 폴더 구조 기반 과제 틀)"
+        "last_synced": "2026-12-19",
+        "source_note": "미션 관련성 반영 (개요·마일스톤 작성 전)"
       }
     },
     {
@@ -115,7 +115,7 @@
         "budget_27_mw": null,
         "objective": null,
         "research_content": null,
-        "mission_relevance": null,
+        "mission_relevance": "K-문샷 AI신약 미션 전략2-1 자율실험실 원천기술 확보 – AI-네이티브 첨단바이오 분야 공통/특화분야 A2G2 자율실험실 원천기술 개발 AI가상실험실 + 자동화 장비 연결 Lab-in-the-Loop 체계 구축",
         "emails": []
       },
       "milestones": [],
@@ -138,8 +138,8 @@
       },
       "check_history": [],
       "source_doc": {
-        "last_synced": "2026-12-10",
-        "source_note": "(성과관리 양식 작성 전 — 폴더 구조 기반 과제 틀)"
+        "last_synced": "2026-12-19",
+        "source_note": "미션 관련성 반영 (개요·마일스톤 작성 전)"
       }
     },
     {
@@ -156,7 +156,7 @@
         "budget_27_mw": null,
         "objective": null,
         "research_content": null,
-        "mission_relevance": null,
+        "mission_relevance": "K-문샷 AI신약 미션 전략2-1 자율실험실 원천기술 확보 – AI-네이티브 첨단바이오 분야 공통/특화분야 A2G2 자율실험실 원천기술 개발 AI가상실험실 + 자동화 장비 연결 Lab-in-the-Loop 체계 구축",
         "emails": []
       },
       "milestones": [],
@@ -179,25 +179,25 @@
       },
       "check_history": [],
       "source_doc": {
-        "last_synced": "2026-12-10",
-        "source_note": "(성과관리 양식 작성 전 — 폴더 구조 기반 과제 틀)"
+        "last_synced": "2026-12-19",
+        "source_note": "미션 관련성 반영 (개요·마일스톤 작성 전)"
       }
     },
     {
       "task_name": "초병렬 효소개량",
       "overview": {
-        "lead_org": null,
-        "pi": null,
+        "lead_org": "포항공과대학교",
+        "pi": "이정욱",
         "co_pi": null,
-        "period_raw": null,
-        "period_start": null,
-        "period_end": null,
-        "budget_total_mw": null,
+        "period_raw": "2026.04.01 ~ 2026.12.31",
+        "period_start": "2026-04-01",
+        "period_end": "2026-12-31",
+        "budget_total_mw": 8250,
         "budget_26_mw": null,
         "budget_27_mw": null,
-        "objective": null,
-        "research_content": null,
-        "mission_relevance": null,
+        "objective": "AI-네이티브 자율실험실 구축을 통한 효소 개량 설계-평가-분석 자동화 플랫폼 구축",
+        "research_content": "바이오분야 반도체라고 할 수 있는 효소의 성능을 빠르고 효과적으로 개량할 수 있는 기술은 White(바이오화학)·Red(의료)·Green(식물)·Yellow(식품) 바이오 산업 경쟁력과 직결된다. 본 과제는 효소 개량 전 과정을 재구성 무세포 시스템 기반 단백질 발현 혁신, 광학 신호기반 초병렬 활성평가 혁신, 자동화 기기 연동 AI 기반 효소개량 반복학습/자율설계 혁신으로 AI-네이티브 자율실험실 기반 효소 개량 플랫폼을 구축한다. '설계-DNA 투입-무세포 발현-효소 반응-분석-학습' 사이클을 10시간 미만 반복 주기와 수동 세포 실험 대비 100배 이상 초병렬 처리량으로 구현하고, AI agent가 변이 라이브러리 설계부터 실험 실행·결과 해석·다음 실험 설계까지 폐루프로 연결한다.",
+        "mission_relevance": "K-문샷 AI신약 미션 전략2-1 자율실험실 원천기술 확보 – AI-네이티브 첨단바이오 분야 공통/특화분야 A2G2 자율실험실 원천기술 개발 AI가상실험실 + 자동화 장비 연결 Lab-in-the-Loop 체계 구축",
         "emails": []
       },
       "milestones": [],
@@ -220,8 +220,8 @@
       },
       "check_history": [],
       "source_doc": {
-        "last_synced": "2026-12-10",
-        "source_note": "(성과관리 양식 작성 전 — 폴더 구조 기반 과제 틀)"
+        "last_synced": "2026-12-19",
+        "source_note": "docx 개요 파싱 (마일스톤·성과 미작성)"
       }
     },
     {
@@ -238,7 +238,7 @@
         "budget_27_mw": null,
         "objective": null,
         "research_content": null,
-        "mission_relevance": null,
+        "mission_relevance": "K-문샷 AI신약 미션 전략2-1 자율실험실 원천기술 확보 – AI-네이티브 첨단바이오 분야 공통/특화분야 A2G2 자율실험실 원천기술 개발 AI가상실험실 + 자동화 장비 연결 Lab-in-the-Loop 체계 구축",
         "emails": []
       },
       "milestones": [],
@@ -261,8 +261,8 @@
       },
       "check_history": [],
       "source_doc": {
-        "last_synced": "2026-12-10",
-        "source_note": "(성과관리 양식 작성 전 — 폴더 구조 기반 과제 틀)"
+        "last_synced": "2026-12-19",
+        "source_note": "미션 관련성 반영 (개요·마일스톤 작성 전)"
       }
     }
   ]

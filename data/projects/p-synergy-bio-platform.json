@@ -4,9 +4,14 @@
   "category": "협력사업현황",
   "folder_mark": null,
   "status": {
-    "light": "pending",
+    "light": "미정",
     "auto": true,
-    "override": null
+    "override": null,
+    "reasons": [
+      "마일스톤 일정(분기말) 정보 미입력 — 판정 보류"
+    ],
+    "delay_quarters": 0,
+    "delay_verdicts": 0
   },
   "check_history": [],
   "source_doc": {

@@ -15,7 +15,7 @@
   },
   "check_history": [],
   "source_doc": {
-    "last_synced": "2026-12-10"
+    "last_synced": "2026-12-19"
   },
   "rfp_url": null,
   "tasks": [
@@ -33,7 +33,7 @@
         "budget_27_mw": null,
         "objective": null,
         "research_content": null,
-        "mission_relevance": null,
+        "mission_relevance": "K-문샷 AI신약 미션 전략로드맵 전략1-2 신약설계 가속화 기술 확보 — 뉴 모달리티별 신약 유효·선도·후보물질 설계 기술 확보 및 고도화 / 세계 최고 수준의 RNA 구조기반 치료제 설계 기술 확보",
         "emails": []
       },
       "milestones": [],
@@ -56,8 +56,8 @@
       },
       "check_history": [],
       "source_doc": {
-        "last_synced": "2026-12-10",
-        "source_note": "(성과관리 양식 미작성 — 폴더 구조 기반 과제 틀)"
+        "last_synced": "2026-12-19",
+        "source_note": "미션 관련성 반영 (개요·마일스톤 작성 전)"
       }
     },
     {
@@ -74,7 +74,7 @@
         "budget_27_mw": null,
         "objective": null,
         "research_content": null,
-        "mission_relevance": null,
+        "mission_relevance": "K-문샷 AI신약 미션 전략로드맵 전략1-2 신약설계 가속화 기술 확보 — 뉴 모달리티별 신약 유효·선도·후보물질 설계 기술 확보 및 고도화 / 세계 최고 수준의 RNA 구조기반 치료제 설계 기술 확보",
         "emails": []
       },
       "milestones": [],
@@ -97,8 +97,8 @@
       },
       "check_history": [],
       "source_doc": {
-        "last_synced": "2026-12-10",
-        "source_note": "(성과관리 양식 미작성 — 폴더 구조 기반 과제 틀)"
+        "last_synced": "2026-12-19",
+        "source_note": "미션 관련성 반영 (개요·마일스톤 작성 전)"
       }
     },
     {
@@ -115,7 +115,7 @@
         "budget_27_mw": null,
         "objective": null,
         "research_content": null,
-        "mission_relevance": null,
+        "mission_relevance": "K-문샷 AI신약 미션 전략로드맵 ❶-2 AI신약 모달리티별 설계 가속화 기술 확보 — 뉴 모달리티별 신약 유효·선도·후보물질 설계 기술 확보 및 고도화 / 세계 최고 수준의 RNA 구조기반 치료제 설계 기술 확보",
         "emails": []
       },
       "milestones": [],
@@ -138,8 +138,8 @@
       },
       "check_history": [],
       "source_doc": {
-        "last_synced": "2026-12-10",
-        "source_note": "(성과관리 양식 미작성 — 폴더 구조 기반 과제 틀)"
+        "last_synced": "2026-12-19",
+        "source_note": "미션 관련성 반영 (개요·마일스톤 작성 전)"
       }
     }
   ]
