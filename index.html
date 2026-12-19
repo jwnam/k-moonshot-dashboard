@@ -2284,16 +2284,32 @@ function openProjectDetail(id, taskIdx){
   const want = '#project/' + id + (taskIdx != null ? '/' + taskIdx : '');
   if (location.hash !== want) location.hash = want.slice(1);
   const el = document.getElementById('projects-detail');
-  fetch('data/projects/' + id + '.json?t=' + Date.now(), {cache:'no-store'})
-    .then(r => r.json())
-    .then(p => {
-      renderProjectDetail(p, el);
-      if (taskIdx != null && p.tasks && p.tasks[taskIdx]) showProjectTask(taskIdx);
-      document.getElementById('projects-overview').style.display = 'none';
-      el.style.display = 'block';
-      window.scrollTo(0, 0);
-    })
-    .catch(e => { el.innerHTML = `<div class="section"><p style="color:var(--red)">상세 데이터를 불러오지 못했습니다 (${id}).</p></div>`; el.style.display='block'; document.getElementById('projects-overview').style.display='none'; });
+  const show = (p) => {
+    renderProjectDetail(p, el);
+    if (taskIdx != null && p.tasks && p.tasks[taskIdx]) showProjectTask(taskIdx);
+    document.getElementById('projects-overview').style.display = 'none';
+    el.style.display = 'block';
+    window.scrollTo(0, 0);
+  };
+  // 1) loadProjects()가 이미 받아둔 상세 데이터 재사용 → 클릭 시 재fetch 실패 경로 제거
+  let cached = null;
+  if (typeof _projIndex !== 'undefined' && _projIndex) {
+    for (const c of _projIndex.categories) for (const pr of c.projects) if (pr.id === id && pr._detail) cached = pr._detail;
+  }
+  if (cached) { try { show(cached); return; } catch(e) { console.error('render(cached) 실패:', id, e); } }
+  // 2) 캐시가 없을 때만 fetch (재시도 1회 포함)
+  const tryFetch = (n) => fetch('data/projects/' + id + '.json?t=' + Date.now(), {cache:'no-store'})
+    .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(show)
+    .catch(e => {
+      if (n > 0) return new Promise(res => setTimeout(res, 400)).then(() => tryFetch(n - 1));
+      console.error('openProjectDetail 실패:', id, e);
+      el.innerHTML = `<div class="section"><div class="proj-detail-back" onclick="closeProjectDetail()">← 사업현황 목록으로</div>`
+        + `<p style="color:var(--red)">상세 데이터를 불러오지 못했습니다 (${id}). <button onclick="openProjectDetail('${id}'${taskIdx!=null?','+taskIdx:''})" style="margin-left:8px;cursor:pointer;">다시 시도</button></p>`
+        + `<p style="color:var(--muted);font-size:12px;">${(e && e.message) || ''} — 지속되면 새로고침(⌘/Ctrl+Shift+R)으로 캐시를 비워 주세요.</p></div>`;
+      el.style.display = 'block'; document.getElementById('projects-overview').style.display = 'none';
+    });
+  tryFetch(1);
 }
 function closeProjectDetail(){
   document.getElementById('projects-detail').style.display = 'none';
