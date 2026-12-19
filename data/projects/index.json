@@ -229,9 +229,10 @@
                     "b26": 5250,
                     "b27": 5250,
                     "light": "pending",
-                    "detail": false,
+                    "detail": true,
                     "drive_folder_id": "15ixFk5aHfMqWlJm2Wb7dnR-Cwg-Uk2pb",
-                    "category": "협력사업현황"
+                    "category": "협력사업현황",
+                    "last_synced": "2026-12-20"
                 },
                 {
                     "id": "p-rna-rm-screening",
