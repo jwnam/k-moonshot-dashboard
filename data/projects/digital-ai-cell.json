@@ -489,12 +489,19 @@
       "milestone": "1-2-1",
       "result": "MIHA, LX-2, HK-2: dCas9 transgenic line 구축 중 / CD4 T, CD8 T: 자원자 유래 세포 배양 및 transgene transfection 세팅 중 / Macrophage: dCas9-iPSC 분화 모델 세팅 중.",
       "type": "현황"
+    },
+    {
+      "date": "2026.11.27",
+      "author": "표준희",
+      "milestone": "1-4-2",
+      "result": "디지털 세포 모델의 예측 성능 및 생물학적 반응 정합성에 대한 독립적 검증 체계 구축을 위해, 협회 회원사 네트워크를 기반으로 국내 주요 제약사 6개사의 검증 협의체 참여 확약을 확보함. 협의체는 검증 지표 수립 단계의 산업계 자문을 수행하며, 참여기업 중 데이터 제공이 가능한 기업을 검증 참여사로 선정하여 세포 튜링 테스트 및 예측 정확도 검증을 추진할 예정.",
+      "type": "결과"
     }
   ],
   "needs": {
-    "difficulties": "테스트 4.1",
-    "resources": "테스트 4.2",
-    "issues": "테스트 4.4"
+    "difficulties": "",
+    "resources": "",
+    "issues": ""
   },
   "status": {
     "light": "yellow",
@@ -511,9 +518,9 @@
     "drive_id": "1eouUjdczu4Z-ikIoif54sb-LSjhd7h-t",
     "url": "https://drive.google.com/file/d/1eouUjdczu4Z-ikIoif54sb-LSjhd7h-t/view",
     "folder_url": "https://drive.google.com/drive/folders/1Ifh2rmtQ8Bl6F9-BEEznB9knZ2w2UKKt",
-    "last_synced": "2026-10-10",
-    "modified": "2026-10-10T15:32:02+09:00",
-    "source_note": "Google Drive API 토큰 만료로 로컬 동기화본(Drive for Desktop) docx에서 파싱; modified는 로컬 파일 수정시각"
+    "last_synced": "2026-12-19",
+    "modified": "2026-12-19T01:23:31+09:00",
+    "source_note": "Google Drive MCP(read_file_content)로 재동기화 — 2026.11.27 진행현황(산업계 검증 협의체) 추가"
   },
   "rfp_url": "https://drive.google.com/drive/folders/1Ifh2rmtQ8Bl6F9-BEEznB9knZ2w2UKKt",
   "rfp": {

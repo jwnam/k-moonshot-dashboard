@@ -1,0 +1,187 @@
+{
+  "id": "p-synergy-bio-platform",
+  "name": "바이오 데이터 통합 시너지 플랫폼 사업",
+  "category": "협력사업현황",
+  "folder_mark": null,
+  "status": {
+    "light": "미정",
+    "auto": true,
+    "override": null,
+    "reasons": [
+      "마일스톤 일정(분기말) 정보 미입력 — 판정 보류"
+    ],
+    "delay_quarters": 0,
+    "delay_verdicts": 0
+  },
+  "check_history": [],
+  "source_doc": {
+    "last_synced": "2026-12-13"
+  },
+  "rfp_url": null,
+  "tasks": [
+    {
+      "task_name": "KAIST 그린",
+      "overview": {
+        "lead_org": null,
+        "pi": null,
+        "co_pi": null,
+        "period_raw": null,
+        "period_start": null,
+        "period_end": null,
+        "budget_total_mw": null,
+        "budget_26_mw": null,
+        "budget_27_mw": null,
+        "objective": null,
+        "research_content": null,
+        "mission_relevance": null,
+        "emails": []
+      },
+      "milestones": [],
+      "outcomes": {
+        "data": [],
+        "ai_model": [],
+        "drug": []
+      },
+      "progress_log": [],
+      "needs": {
+        "difficulties": "",
+        "data_needs": "",
+        "collab_needs": ""
+      },
+      "rfp": null,
+      "status": {
+        "light": "pending",
+        "auto": true,
+        "override": null
+      },
+      "check_history": [],
+      "source_doc": {
+        "last_synced": "2026-12-13",
+        "source_note": "(성과관리 양식 미작성 — 폴더 구조 기반 과제 틀)"
+      }
+    },
+    {
+      "task_name": "가천대 정밀의료",
+      "overview": {
+        "lead_org": null,
+        "pi": null,
+        "co_pi": null,
+        "period_raw": null,
+        "period_start": null,
+        "period_end": null,
+        "budget_total_mw": null,
+        "budget_26_mw": null,
+        "budget_27_mw": null,
+        "objective": null,
+        "research_content": null,
+        "mission_relevance": null,
+        "emails": []
+      },
+      "milestones": [],
+      "outcomes": {
+        "data": [],
+        "ai_model": [],
+        "drug": []
+      },
+      "progress_log": [],
+      "needs": {
+        "difficulties": "",
+        "data_needs": "",
+        "collab_needs": ""
+      },
+      "rfp": null,
+      "status": {
+        "light": "pending",
+        "auto": true,
+        "override": null
+      },
+      "check_history": [],
+      "source_doc": {
+        "last_synced": "2026-12-13",
+        "source_note": "(성과관리 양식 미작성 — 폴더 구조 기반 과제 틀)"
+      }
+    },
+    {
+      "task_name": "동국대 신약개발",
+      "overview": {
+        "lead_org": null,
+        "pi": null,
+        "co_pi": null,
+        "period_raw": null,
+        "period_start": null,
+        "period_end": null,
+        "budget_total_mw": null,
+        "budget_26_mw": null,
+        "budget_27_mw": null,
+        "objective": null,
+        "research_content": null,
+        "mission_relevance": null,
+        "emails": []
+      },
+      "milestones": [],
+      "outcomes": {
+        "data": [],
+        "ai_model": [],
+        "drug": []
+      },
+      "progress_log": [],
+      "needs": {
+        "difficulties": "",
+        "data_needs": "",
+        "collab_needs": ""
+      },
+      "rfp": null,
+      "status": {
+        "light": "pending",
+        "auto": true,
+        "override": null
+      },
+      "check_history": [],
+      "source_doc": {
+        "last_synced": "2026-12-13",
+        "source_note": "(성과관리 양식 미작성 — 폴더 구조 기반 과제 틀)"
+      }
+    },
+    {
+      "task_name": "총괄 KISTI",
+      "overview": {
+        "lead_org": null,
+        "pi": null,
+        "co_pi": null,
+        "period_raw": null,
+        "period_start": null,
+        "period_end": null,
+        "budget_total_mw": null,
+        "budget_26_mw": null,
+        "budget_27_mw": null,
+        "objective": null,
+        "research_content": null,
+        "mission_relevance": null,
+        "emails": []
+      },
+      "milestones": [],
+      "outcomes": {
+        "data": [],
+        "ai_model": [],
+        "drug": []
+      },
+      "progress_log": [],
+      "needs": {
+        "difficulties": "",
+        "data_needs": "",
+        "collab_needs": ""
+      },
+      "rfp": null,
+      "status": {
+        "light": "pending",
+        "auto": true,
+        "override": null
+      },
+      "check_history": [],
+      "source_doc": {
+        "last_synced": "2026-12-13",
+        "source_note": "(성과관리 양식 미작성 — 폴더 구조 기반 과제 틀)"
+      }
+    }
+  ]
+}

@@ -25,7 +25,11 @@
   @media (max-width: 700px) { .grid-2, .grid-3, .grid-6 { grid-template-columns: 1fr; } }
 
   /* Header */
-  header { background: linear-gradient(135deg, #1a1d2e 0%, #252840 100%); border-bottom: 1px solid var(--border); padding: 20px 0; }
+  header { position: relative; background: linear-gradient(135deg, rgba(20,22,36,.86) 0%, rgba(37,40,64,.70) 55%, rgba(26,29,46,.80) 100%), url('images/consilium/hero-bg.jpg'); background-size: cover; background-position: center 62%; border-bottom: 1px solid var(--border); padding: 34px 0 30px; cursor: pointer; overflow: hidden; transition: background-position .4s ease; }
+  header::after { content: '📷 협의회 출범식 · 클릭하여 갤러리'; position: absolute; right: 16px; bottom: 10px; font-size: 11px; color: rgba(226,232,240,.75); background: rgba(10,12,20,.45); padding: 3px 10px; border-radius: 20px; backdrop-filter: blur(4px); pointer-events: none; }
+  header:hover { background-position: center 68%; }
+  header:hover::after { color: #fff; background: rgba(34,211,238,.35); }
+  .header-title h1, .header-title p { text-shadow: 0 2px 10px rgba(0,0,0,.55); }
   .header-inner { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 12px; }
   .header-title h1 { font-size: 22px; font-weight: 700; }
   .header-title h1 span { color: var(--accent); }
@@ -413,7 +417,7 @@ async function submitGate(ev){
 }
 </script>
 
-<header>
+<header onclick="openLaunchGallery(0)" title="협의회 출범식 사진 갤러리 열기">
   <div class="container header-inner">
     <div class="header-title">
       <h1>🧬 K-Moonshot AI신약 미션 <span>대시보드</span></h1>
@@ -444,7 +448,7 @@ async function submitGate(ev){
       <a href="#" onclick="showTab('projects-status',this)">📋 사업현황 ▾</a>
       <ul class="submenu">
         <li><a href="#" onclick="showTab('projects-status',this)">🚦 사업별 수행현황</a></li>
-        <li><a href="#" onclick="showTab('projects',this)">📊 K-문샷 주요 사업현황</a></li>
+        <li><a href="#" onclick="showTab('projects',this)">📊 K-문샷 사업현황</a></li>
       </ul>
     </li>
     <li><a href="#" onclick="showTab('biodata',this)">🔬 데이터셋</a></li>
@@ -714,7 +718,7 @@ async function submitGate(ev){
 <!-- ══ TAB: K-문샷 주요 사업현황 (예산) ══════════════════════════════ -->
 <div id="tab-projects" class="tab-panel">
   <div class="section">
-    <div class="section-title">K-문샷 주요 사업 현황 <span style="font-size:11px;color:var(--muted);font-weight:400;">· 안건2 붙임3(2026-09-29 제1회 운영위) 기준</span></div>
+    <div class="section-title">K-문샷 사업현황 <span style="font-size:11px;color:var(--muted);font-weight:400;">· 2026-12-11 제2회 AI신약 미션 운영위원회(안건3) 기준 · 핵심 6 · 관련 21 · 전략 3 = 30개</span></div>
     <p style="font-size:11px;color:var(--muted);margin-bottom:14px;" id="proj-source"></p>
     <div class="proj-kpi-grid" id="proj-kpi"></div>
   </div>
@@ -1184,18 +1188,27 @@ function renderResources(){
     const src=(it.sources||[]).map(s=> s.url
       ? `<a href="${R_ESC(s.url)}" target="_blank" style="color:var(--accent2)">${R_ESC(s.label)}</a>`
       : `<span style="color:var(--muted)">${R_ESC(s.label)}</span>`).join(' · ');
+    // 사진 항목(행사사진 등): 다운로드 링크 대신 썸네일 그리드 → 클릭 시 헤더 갤러리로 연결
+    const photos = (it.category==='행사사진' && typeof openLaunchGallery==='function')
+      ? [it.file, ...(it.attachments||[]).map(a=>a.file)] : null;
+    const thumbs = photos ? `<div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px">`
+      + photos.map((src,gi)=>`<img src="${R_ESC(src)}" onclick="openLaunchGallery(${gi})" title="갤러리로 보기" style="width:88px;height:58px;object-fit:cover;border-radius:5px;cursor:pointer;border:1px solid var(--border);transition:transform .15s,border-color .15s" onmouseover="this.style.transform='scale(1.06)';this.style.borderColor='var(--accent2)'" onmouseout="this.style.transform='';this.style.borderColor='var(--border)'">`).join('')
+      + `</div>` : '';
     return `<tr>
       <td style="color:var(--muted)">${items.length-i}</td>
       <td>
-        <div style="font-weight:600;margin-bottom:3px">📄 ${R_ESC(it.title)}</div>
+        <div style="font-weight:600;margin-bottom:3px">${photos?'🖼':'📄'} ${R_ESC(it.title)}</div>
         <div style="font-size:12px;color:var(--muted);line-height:1.5">${R_ESC(it.desc)}</div>
         ${src?`<div style="font-size:11px;margin-top:4px">🔗 ${src}</div>`:''}
+        ${thumbs}
       </td>
       <td><span style="background:rgba(34,211,238,.15);color:var(--accent2);padding:2px 8px;border-radius:10px;font-size:11px">${R_ESC(it.category)}</span></td>
       <td style="font-size:12px;color:var(--muted)">${R_ESC(it.date)}</td>
       <td>
-        <a href="${R_ESC(it.file)}" download style="color:var(--accent2);font-weight:600;font-size:12px">⬇ 요약 ${R_ESC(it.filetype||'파일')}</a>
-        ${(it.attachments||[]).map(a=>`<div style="margin-top:4px"><a href="${R_ESC(a.file)}" download style="color:var(--muted);font-size:11px">⬇ ${R_ESC(a.label||a.filetype||'원본')}</a></div>`).join('')}
+        ${photos
+          ? `<button onclick="openLaunchGallery(0)" style="background:rgba(34,211,238,.15);color:var(--accent2);border:1px solid rgba(34,211,238,.3);border-radius:8px;padding:5px 11px;font-size:12px;font-weight:600;cursor:pointer;white-space:nowrap">🖼 갤러리 열기 (${photos.length})</button>`
+          : `<a href="${R_ESC(it.file)}" download style="color:var(--accent2);font-weight:600;font-size:12px">⬇ 요약 ${R_ESC(it.filetype||'파일')}</a>
+             ${(it.attachments||[]).map(a=>`<div style="margin-top:4px"><a href="${R_ESC(a.file)}" download style="color:var(--muted);font-size:11px">⬇ ${R_ESC(a.label||a.filetype||'원본')}</a></div>`).join('')}`}
       </td>
     </tr>`;
   }).join('');
@@ -2271,16 +2284,32 @@ function openProjectDetail(id, taskIdx){
   const want = '#project/' + id + (taskIdx != null ? '/' + taskIdx : '');
   if (location.hash !== want) location.hash = want.slice(1);
   const el = document.getElementById('projects-detail');
-  fetch('data/projects/' + id + '.json?t=' + Date.now(), {cache:'no-store'})
-    .then(r => r.json())
-    .then(p => {
-      renderProjectDetail(p, el);
-      if (taskIdx != null && p.tasks && p.tasks[taskIdx]) showProjectTask(taskIdx);
-      document.getElementById('projects-overview').style.display = 'none';
-      el.style.display = 'block';
-      window.scrollTo(0, 0);
-    })
-    .catch(e => { el.innerHTML = `<div class="section"><p style="color:var(--red)">상세 데이터를 불러오지 못했습니다 (${id}).</p></div>`; el.style.display='block'; document.getElementById('projects-overview').style.display='none'; });
+  const show = (p) => {
+    renderProjectDetail(p, el);
+    if (taskIdx != null && p.tasks && p.tasks[taskIdx]) showProjectTask(taskIdx);
+    document.getElementById('projects-overview').style.display = 'none';
+    el.style.display = 'block';
+    window.scrollTo(0, 0);
+  };
+  // 1) loadProjects()가 이미 받아둔 상세 데이터 재사용 → 클릭 시 재fetch 실패 경로 제거
+  let cached = null;
+  if (typeof _projIndex !== 'undefined' && _projIndex) {
+    for (const c of _projIndex.categories) for (const pr of c.projects) if (pr.id === id && pr._detail) cached = pr._detail;
+  }
+  if (cached) { try { show(cached); return; } catch(e) { console.error('render(cached) 실패:', id, e); } }
+  // 2) 캐시가 없을 때만 fetch (재시도 1회 포함)
+  const tryFetch = (n) => fetch('data/projects/' + id + '.json?t=' + Date.now(), {cache:'no-store'})
+    .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(show)
+    .catch(e => {
+      if (n > 0) return new Promise(res => setTimeout(res, 400)).then(() => tryFetch(n - 1));
+      console.error('openProjectDetail 실패:', id, e);
+      el.innerHTML = `<div class="section"><div class="proj-detail-back" onclick="closeProjectDetail()">← 사업현황 목록으로</div>`
+        + `<p style="color:var(--red)">상세 데이터를 불러오지 못했습니다 (${id}). <button onclick="openProjectDetail('${id}'${taskIdx!=null?','+taskIdx:''})" style="margin-left:8px;cursor:pointer;">다시 시도</button></p>`
+        + `<p style="color:var(--muted);font-size:12px;">${(e && e.message) || ''} — 지속되면 새로고침(⌘/Ctrl+Shift+R)으로 캐시를 비워 주세요.</p></div>`;
+      el.style.display = 'block'; document.getElementById('projects-overview').style.display = 'none';
+    });
+  tryFetch(1);
 }
 function closeProjectDetail(){
   document.getElementById('projects-detail').style.display = 'none';
@@ -2505,6 +2534,74 @@ function routeFromHash(){
 }
 window.addEventListener('hashchange', routeFromHash);
 loadProjects();
+</script>
+
+<!-- ══ 협의회 출범식 사진 갤러리 ══════════════════════════════ -->
+<style>
+  #launch-gallery { position: fixed; inset: 0; z-index: 2000; display: none; background: rgba(6,8,15,.94); backdrop-filter: blur(6px); flex-direction: column; }
+  #launch-gallery.open { display: flex; }
+  .lg-top { display: flex; align-items: center; justify-content: space-between; padding: 16px 22px; color: #e2e8f0; }
+  .lg-top .lg-title { font-size: 15px; font-weight: 700; }
+  .lg-top .lg-title small { color: #94a3b8; font-weight: 400; margin-left: 8px; }
+  .lg-close { width: 40px; height: 40px; border: none; border-radius: 50%; background: rgba(255,255,255,.1); color: #fff; font-size: 24px; cursor: pointer; transition: background .2s, transform .2s; }
+  .lg-close:hover { background: rgba(255,255,255,.22); transform: rotate(90deg); }
+  .lg-stage { flex: 1; display: flex; align-items: center; justify-content: center; position: relative; padding: 0 16px; min-height: 0; }
+  .lg-stage img { max-width: min(1100px, 92vw); max-height: 76vh; border-radius: 10px; box-shadow: 0 20px 60px rgba(0,0,0,.6); object-fit: contain; }
+  .lg-nav { position: absolute; top: 50%; transform: translateY(-50%); width: 52px; height: 52px; border: none; border-radius: 50%; background: rgba(255,255,255,.12); color: #fff; font-size: 26px; cursor: pointer; transition: background .2s; }
+  .lg-nav:hover { background: rgba(34,211,238,.4); }
+  .lg-prev { left: 20px; } .lg-next { right: 20px; }
+  .lg-count { text-align: center; color: #94a3b8; font-size: 12px; margin: 10px 0 6px; }
+  .lg-thumbs { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; padding: 6px 16px 20px; overflow-x: auto; }
+  .lg-thumbs img { width: 92px; height: 60px; object-fit: cover; border-radius: 6px; cursor: pointer; opacity: .45; border: 2px solid transparent; transition: opacity .2s, border-color .2s; }
+  .lg-thumbs img:hover { opacity: .8; }
+  .lg-thumbs img.active { opacity: 1; border-color: var(--accent2); }
+  @media (max-width: 640px){ .lg-stage img{ max-height: 60vh; } .lg-nav{ width:42px;height:42px;font-size:20px; } }
+</style>
+<div id="launch-gallery" onclick="if(event.target===this)closeLaunchGallery()">
+  <div class="lg-top">
+    <div class="lg-title">📷 K-문샷 AI신약 미션 사업협의회 출범식 <small>2026-12-08 · JW중외제약 과천 본사</small></div>
+    <button class="lg-close" onclick="closeLaunchGallery()" aria-label="닫기">&times;</button>
+  </div>
+  <div class="lg-stage">
+    <button class="lg-nav lg-prev" onclick="launchGalleryStep(-1)" aria-label="이전">‹</button>
+    <img id="lg-main" src="" alt="협의회 출범식">
+    <button class="lg-nav lg-next" onclick="launchGalleryStep(1)" aria-label="다음">›</button>
+  </div>
+  <div class="lg-count"><span id="lg-idx">1</span> / 6</div>
+  <div class="lg-thumbs" id="lg-thumbs"></div>
+</div>
+<script>
+(function(){
+  const IMGS = ['launch-01.jpg','launch-02.jpg','launch-03.jpg','launch-04.jpg','launch-05.jpg','launch-06.jpg']
+    .map(f => 'images/consilium/' + f);
+  let cur = 0;
+  const main = () => document.getElementById('lg-main');
+  function paint(){
+    main().src = IMGS[cur];
+    document.getElementById('lg-idx').textContent = cur + 1;
+    document.querySelectorAll('#lg-thumbs img').forEach((t,i)=>t.classList.toggle('active', i===cur));
+  }
+  window.openLaunchGallery = function(i){
+    cur = i || 0;
+    const tw = document.getElementById('lg-thumbs');
+    if (!tw.children.length) tw.innerHTML = IMGS.map((s,i)=>`<img src="${s}" onclick="launchGalleryGo(${i})" alt="썸네일 ${i+1}">`).join('');
+    paint();
+    document.getElementById('launch-gallery').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  };
+  window.closeLaunchGallery = function(){
+    document.getElementById('launch-gallery').classList.remove('open');
+    document.body.style.overflow = '';
+  };
+  window.launchGalleryStep = function(d){ cur = (cur + d + IMGS.length) % IMGS.length; paint(); };
+  window.launchGalleryGo = function(i){ cur = i; paint(); };
+  document.addEventListener('keydown', e=>{
+    if (!document.getElementById('launch-gallery').classList.contains('open')) return;
+    if (e.key === 'Escape') closeLaunchGallery();
+    else if (e.key === 'ArrowLeft') launchGalleryStep(-1);
+    else if (e.key === 'ArrowRight') launchGalleryStep(1);
+  });
+})();
 </script>
 </body>
 </html>

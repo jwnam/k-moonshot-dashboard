@@ -1,0 +1,50 @@
+{
+  "id": "p-epigenome-editing",
+  "name": "차세대 후성유전체 편집 원천기술개발사업",
+  "category": "협력사업현황",
+  "folder_mark": null,
+  "overview": {
+    "lead_org": null,
+    "pi": null,
+    "co_pi": null,
+    "period_raw": null,
+    "period_start": null,
+    "period_end": null,
+    "budget_total_mw": null,
+    "budget_26_mw": null,
+    "budget_27_mw": null,
+    "objective": null,
+    "research_content": null,
+    "mission_relevance": "K-문샷 AI신약 미션 전략로드맵 ❶-2 AI신약 모달리티별 설계 가속화 관련 사업 — 대규모 후성유전체 조절 데이터 축적과 에피 에디터 확보, 이를 이용한 다중 후성유전 조절 치료제 기술 확보",
+    "emails": []
+  },
+  "milestones": [],
+  "outcomes": {
+    "data": [],
+    "ai_model": [],
+    "drug": []
+  },
+  "progress_log": [],
+  "needs": {
+    "difficulties": "",
+    "data_needs": "",
+    "collab_needs": ""
+  },
+  "status": {
+    "light": "미정",
+    "auto": true,
+    "override": null,
+    "reasons": [
+      "마일스톤 일정(분기말) 정보 미입력 — 판정 보류"
+    ],
+    "delay_quarters": 0,
+    "delay_verdicts": 0
+  },
+  "check_history": [],
+  "source_doc": {
+    "last_synced": "2026-12-19",
+    "source_note": "미션 관련성 반영 (개요·마일스톤 작성 전)"
+  },
+  "rfp_url": null,
+  "rfp": null
+}

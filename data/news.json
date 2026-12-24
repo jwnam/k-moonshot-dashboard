@@ -1,7 +1,940 @@
 {
-  "updated_at": "2026-12-20 21:25",
+  "updated_at": "2026-12-20 09:00",
   "news": {
-    "domestic": [],
-    "international": []
+    "domestic": [
+      {
+        "title": "인세리브로, 퀀티뉴엄과 신약 분야 응용 연구 MOU - 지디넷코리아",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nMHFPOTF0YWV6OU5XcEhyWXoxcG9NSGl4MlVsYk4yd2J6UjA5VTBXQlYtcjhCQ2xpTGV3Nnc4N1VSNmRKaDVwT3ZZNTBwelN4blN1ZGdn?oc=5",
+        "pub_date": "2026-12-19 17:23",
+        "source": "지디넷코리아",
+        "summary": "인세리브로, 퀀티뉴엄과 신약 분야 응용 연구 MOU&nbsp;&nbsp;지디넷코리아",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "보령 이어 JW중외·동아ST도 우주로…신약개발 새 무대 열다 - 데일리팜",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtc1JzQjllSXpEVkZId0hiVmRBSGI3eXExNUdQcXB5TmFPRExoS3ViUlhyWFVaR2gwZUZvYWpueHJ6akhIU3lqbXZCVV8zTFhOX3EwX0ln?oc=5",
+        "pub_date": "2026-12-19 10:40",
+        "source": "데일리팜",
+        "summary": "보령 이어 JW중외·동아ST도 우주로…신약개발 새 무대 열다&nbsp;&nbsp;데일리팜",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "제약바이오협회·이화여대, AI 신약개발 인력 양성 협약 - 히트뉴스",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xd2RtU2lkZFRuNVRhdTlBd1pkNFZyNTFselpKQ3FjYzBxWGwyM0Fja2lhRjBtd2Z6MVdvdkhraWhMYzZjd1h4N3ltZ1o2SHBYc2pmYkJNRmxlT0N3TEIxS1pvamtXYUo0UGow?oc=5",
+        "pub_date": "2026-12-18 18:02",
+        "source": "히트뉴스",
+        "summary": "제약바이오협회·이화여대, AI 신약개발 인력 양성 협약&nbsp;&nbsp;히트뉴스",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 5,
+        "related": [
+          {
+            "source": "간호사신문",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBMFVQeWdNNk4tb2xxVjVDd3lwS0lsckxEaGE3MnNBU2ZLWk9fMU13TnRGNEhoQU8xZWNfLTVYM3JJTWFNSHJGNnZZSlJMMkNqa0lLYWVSbHZzZGJXRTZzT0JwLTgzXzdNQTBPOURB?oc=5",
+            "title": "제약바이오협회-이화여대, AI 신약 인재 키운다 - 간호사신문"
+          },
+          {
+            "source": "청년의사",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hdFlTQkthTTJOYkdma3hCZEdKaDE1R3dFbDFtcFI1RFlNNzhwcmExUW1NaEgzNWdZdUZaWW1JTXNjY3JGbUdLTGVnbVloNE5wS01LMFBMMXMyZUdRVzhMUjlBcElCRUJsdkpmWFA4dkjSAXRBVV95cUxPYkVwNTlaR1p0TURzVXlURkdJeFlBdVUwa05aTko3WlRsazQzRHFXeUlvNW5hbUFBT3Y2RkRRdmhSQ05JSEctWldEMGNGdXoxSXF3WTdTcHhlT25UMlUyUFQwM3FlRVNuYTNlcFZFZUJGV1FnMA?oc=5",
+            "title": "AI 신약개발 인재 함께 키운다…제약바이오협회·이화여대 협약 - 청년의사"
+          },
+          {
+            "source": "뉴스더보이스헬스케어",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wa19DTFlIemJ1LUV1TE5rLUtQUnJKVjE4U0dsMXduUDVCazlQZTNjNVdIcFI4c2pnZkZhamdYb0l3SGlLVmtOUy1TQ0ZUYUVseVNjZUhkWVVCLTRHS2oxeVhuQXg4aXRWTUdTYU1mbw?oc=5",
+            "title": "제약바이오협회-이화여대, AI 신약개발·인재 양성 맞손 - 뉴스더보이스헬스케어"
+          },
+          {
+            "source": "메디소비자뉴스",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LY2xKNF9fcWt1SXZZd0cwY1I4VnNzSDRRX1VSN3dBN1BmaUVLN1JmNTRwSlVuNks4MUktUmZ6cFZuMmsxazJXLUx3aG9aY3BYQTdJNmRBSFUwWDVjVVp6cUwtdlFseEpveE0tZkhRX3QwZ9IBdkFVX3lxTE1Vbk5ZQ0lwNHB4MGFXSDBVQ2d5MW9lV3BKcVBSTlRZT240eEJkZmlxNmZoSnBzNHRkeXkwalJxQ2Z3NG9pdHJ1cTE0Yi1ERlVMdnlNR19MM2RZbHlWUlZUWnM3cm9EN29iM0haQVowN2VQRmFieGc?oc=5",
+            "title": "제약바이오협회-이화여대, AI 신약개발·인재양성 맞손 - 메디소비자뉴스"
+          }
+        ]
+      },
+      {
+        "title": "특허절벽 골든타임인데…K-바이오 기술수출 충격의 역성장, 왜? - 머니투데이",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJNDBmdG0ycTluQ1BCQVNqanJRbXJRb2c5NGZUb2NZeFJKRjYtbU5reDZGQm9nWWl0QzZRTGlCVjNqMHBoVzNIOTVkcGtyYTd0Tm8wOC1jQWYwcks3ZzVlTkQwSlplZHdaRXfSAW9BVV95cUxQT01ic3JMWlYtU3NSbVBPUUtFY2ZwejNyaDRPWGRDQW5wWWZJUndNdllYdG9WN1dzRnZKNHJUd2RnTXJiVjhyVnVPN2JpS1g4dlRkS3FpeEd1eXBKaVZ3UGhkaVBpTFhzdXl4UnVDVWc?oc=5",
+        "pub_date": "2026-12-19 08:05",
+        "source": "머니투데이",
+        "summary": "특허절벽 골든타임인데…K-바이오 기술수출 충격의 역성장, 왜?&nbsp;&nbsp;머니투데이",
+        "categories": [
+          "기술이전"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "\"신약개발, 시간과의 싸움 끝낸다\"… 빅파마, AI로 1~2년 단축 - 히트뉴스",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyb1lnVkpMcmhTNVN3SzBneFNpSW54SlVNdW1USUpIQWM1TE4wOHNVaGFBVHdoOGpnVDE1dEFRM2NCVVJnWm1uLWtkdHo3UkhKUDNyUWpQR1o5Y3dBZkcycW5SRGp4dkZFTmlV?oc=5",
+        "pub_date": "2026-12-19 06:03",
+        "source": "히트뉴스",
+        "summary": "\"신약개발, 시간과의 싸움 끝낸다\"… 빅파마, AI로 1~2년 단축&nbsp;&nbsp;히트뉴스",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "JW중외제약, 우주 단백질 구조정보 확보···AI 신약개발 영역 넓힌다 - 폴리뉴스 Polinews",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9EVXJ4TUlBOW1DWHY1VHZIRXRjWElmM2txNTVDZEl5ZDViUXdOVjBBenN5dk1XT2RNNW9jSW9UekduTFdTbVNEOF9BaTIxenB0bmk5VnJWTW9iZ2NlNFBVaGs5WjNrSFdsMnVZelpB?oc=5",
+        "pub_date": "2026-12-18 18:00",
+        "source": "폴리뉴스 Polinews",
+        "summary": "JW중외제약, 우주 단백질 구조정보 확보···AI 신약개발 영역 넓힌다&nbsp;&nbsp;폴리뉴스 Polinews",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 4,
+        "related": [
+          {
+            "source": "이지경제",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aVHhpUW5rNl9ZTkdfU3dvOVlGN0lnck5XYjVoX1lTd29ROVBVWW9zZy1wSmhXMEYwWnItUEtldFh3T3ZPMWFrem5XME5EamdCUDhWa1VzN2JDVGprTFYtXzY0bUFsUW5ocWoxeFpn?oc=5",
+            "title": "JW중외제약, 우주 미세중력 활용해 AI 신약개발 영역 넓힌다 - 이지경제"
+          },
+          {
+            "source": "아시아경제",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LRWR0WEVaRFNsVFNVYUNaRlB4Qkt6YTEzUUpGWFlFQWtrbGMyRkNGM3ByTXpFcXR4TV9ybFpPVkc4bm9CaW5kX1F5ck5IYUdTMUVfV3gxTEZpRkZSbDJUOA?oc=5",
+            "title": "JW중외제약, 우주서 얻은 단백질 정보로 AI 신약개발 나선다 - 아시아경제"
+          },
+          {
+            "source": "서울경제",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBObHRhWW9TWVhWMjZlbnZJS0RTNVhuY1JEd2N5alRKSWVmdEJMOGtCTFZRN1pLTFFQenZ6TjVxVXRPaWJnRnVEQ0owa0xIWDNLTklB0gFTQVVfeXFMUE5sdGFZb1NZWFYyNmVudklLRFM1WG5jUkR3Y3lqVEpJZWZ0Qkw4a0JMVlE3WktMUVB6dnpONXFVdE9pYmdGdURDSjBrTEhYM0tOSUE?oc=5",
+            "title": "JW중외제약, 우주서 얻는 단백질 정보로 AI 신약개발 - 서울경제"
+          }
+        ]
+      },
+      {
+        "title": "제약바이오협회-이화여대, AI 신약개발 공동연구·전문인력 양성 협력 - 바이오타임즈",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vTW9zS1l5VWNHX0l4VUF1RU00alo5ZTBYYU9wNks2bjdobnJTak5FUjdXTjE2QXktWlpOU2ZEOGtVa2RRY2FuWGo2OHdtUENMNkFJbjRRQlJjYjdkSUcySzJjLWEtN24xdkRwLQ?oc=5",
+        "pub_date": "2026-12-18 17:10",
+        "source": "바이오타임즈",
+        "summary": "제약바이오협회-이화여대, AI 신약개발 공동연구·전문인력 양성 협력&nbsp;&nbsp;바이오타임즈",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 8,
+        "related": [
+          {
+            "source": "메드월드뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HRzEwM3dtT1MwMVJrb0N2VXFRMUVfLXFmNXcwVjczVUNvUDNRM2M3UmkwS1B5VzJOVklpT2lBaWdWMEEtWXZKRmZQbUJVY3o3V29fNFhHbjBwYmZHblVkWXlaU0M4MWs?oc=5",
+            "title": "제약바이오협회-이화여대, AI 신약개발·전문인력 양성 협력 - 메드월드뉴스"
+          },
+          {
+            "source": "메디포뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6aGVhU2lSM3pacFUzaUJ0UkRNbGl3UHdmQ2xBTWVINkVJcnRHa3I1MHMzOFE1RjZOSkdnV01xZ1Y1Wng1dk9XeURsNXgxSFFPRndEVGU2WjZWbG54UmJjb0EyZXU?oc=5",
+            "title": "제약바이오협회·이화여대, AI 신약개발 공동연구·인력 양성 협약 - 메디포뉴스"
+          },
+          {
+            "source": "라포르시안",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00eEFPZWlyNVR2bEZvaEs2bk1VUlNGQndQSWhkWWI2b3lLWXZmbEJtRlBQWDRRZ3YxT29Cck1PT3VUWjhZSVFGc0FOTERyVTJFOUJGMU93ckhGYksxOVNvOEMtY3pKR2E1OGFCc0xB?oc=5",
+            "title": "제약바이오협, 이화여대와 AI 신약개발·전문인력 양성 협력 - 라포르시안"
+          },
+          {
+            "source": "더바이오",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vSzBpVG10eFNGclBwTE9QMTRZU2lpS2pzVm1Cd0VSM1pHbkk1M3lRV3NFUmp4a0dfV3paSUpYdG54WEdGTG1IWmtxXzVjZElnc0RMUXBvSUh2UFBCdkNWbGtSLVY4T0NmakVyNNIBcEFVX3lxTE5tVlhfZ2dETUk3dmdXSnk0ZnEzNVJ1cEpKRFpCeUxhT0kybzFsczhwQkhuU24weVhpQ3pOc3NyZHV3VVhnV0ZMWUVCcEZFNTFTbjRvWGFocGNzOS1XMTdBOEFrZ0c3V0Vib2swM2lXNzc?oc=5",
+            "title": "한국제약바이오협회-이화여대, AI 신약 개발·전문 인력 양성 협력 강화 - 더바이오"
+          },
+          {
+            "source": "팜뉴스",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UeFBxdGluZXBMZm9GekhpTG8ybzEycFU3bFBweGhtVDlTNDRJRlZqd3RFODdaMTByRWdIX3hueFhxM2FGV29JVUJZQ3FUQXBtQmNXdUJaVDM2cjFGRzJmakxZZzhLcDlrZnBsWQ?oc=5",
+            "title": "제약바이오협회·이화여대, AI 신약 개발·전문 인력 양성 업무 협약 - 팜뉴스"
+          },
+          {
+            "source": "팍스메디컬뉴스",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ocDJLdWg4aDB0N1JFZTdPUmxnaXhETVJ3dlVJTlFYX1oxeWhJb0J4Zmt6bWt2Q1lISVkya0hJaEstZkctTE9ZTnprajg5QkRhS3BFNkVjYzFFWXVWdzE0ZlpFZjloSl8yZkdid1RWNWY?oc=5",
+            "title": "제약바이오협회-이화여대, AI 신약개발·전문인력 양성 협력 - 팍스메디컬뉴스"
+          },
+          {
+            "source": "베리타스알파",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Dc19jUWI0X3IwN3hvbF9ab0NXR0F3cGtTZVlTeGtxYlNRV1dsMWMtcFdCMmlYbF9vUFlNeHlQVENJU3NQSGVVLUlkdVF0RXdwRm9sN0o5eFVGX20xRXFQUlQ4SGh0YlJkVzgzdg?oc=5",
+            "title": "이화여대 한국제약바이오협회와 AI 신약개발 협력 나선다.. '공동연구/전문인력 양성 추진' - 베리타스알파"
+          }
+        ]
+      },
+      {
+        "title": "이화여대·한국제약바이오협회, AI 신약개발 공동연구 및 인재 양성 위해 ‘맞손’ - 팝콘뉴스",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EVGo4VVNSQ1lyUmlydjh3VE5lSE42YnhyY1poay1sQUF3Vlp4TnhVUGZBQ1p4aUZTZ2I1QnBHeXZabDUtQTNlMG9JeDlNQ2ViZDUxODVacF8tMWNQRTJxeFM1dU5tOTVObzYzYndB0gFyQVVfeXFMTXJpQ3hfcHFqOGwwVjVDXzdfSXlodzAzYnhxLUNvNWtWbC13Q0l2X3EybWo1ZmVmb3RSQWxXMUQ4SGtuNTJoOTg0a1QtNjIwQzZsdm9QbXpFTTdVNWY5WG8ycG90TzQ1RWJJN3B0T2ZLTE5B?oc=5",
+        "pub_date": "2026-12-18 16:31",
+        "source": "팝콘뉴스",
+        "summary": "이화여대·한국제약바이오협회, AI 신약개발 공동연구 및 인재 양성 위해 ‘맞손’&nbsp;&nbsp;팝콘뉴스",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "이화여대·제약협회 'AI 신약개발' 손잡았다… 연구실 기술, 제약사 현장으로 - 파이낸셜뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBycWlKTnV0WHJSeVZURFZZNl8yZGFwMjFSZ0ZmMl9mLUc5QXhOSkNyRHI2a1BQNjN1RGZ5Mm5NZUQtUlFnaEoyd3dnQ3dXeHFmM0xfRGw2ZkFCQQ?oc=5",
+        "pub_date": "2026-12-18 15:32",
+        "source": "파이낸셜뉴스",
+        "summary": "이화여대·제약협회 'AI 신약개발' 손잡았다… 연구실 기술, 제약사 현장으로&nbsp;&nbsp;파이낸셜뉴스",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "바이오 기술이전 기대감 커졌다…알테오젠·에이비엘바이오 '덩실덩실' - 핀포인트뉴스",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyOFhDSzBUUVptUjMzQ3ZfTXRHTEFJQ0p6WHZIZGg3V2ZyMkpQcWtjZFNHZThxWlhWZTZyYnBBXzdNVXVmbUloVnF2bmUwWlF1UURUTjFWQS1IVTlDOU5KVTA0ZlIxWl9UX3cxVnlJbmpIQlXSAXdBVV95cUxOTl9SbTdUYUdKMThnSW9Vd3hwQ1R2VGhBcVY1TzlCT1VHZndubDdKRkRSQmYxczExRzB4U2lrSWZyeXZsM2JvTXJGYzhPdUcwb0UwbTk0REZGMjVMSjlXcEpSQm9TZWExU0VqYzZZYWRmZmFKZmVxOA?oc=5",
+        "pub_date": "2026-12-18 15:22",
+        "source": "핀포인트뉴스",
+        "summary": "바이오 기술이전 기대감 커졌다…알테오젠·에이비엘바이오 '덩실덩실'&nbsp;&nbsp;핀포인트뉴스",
+        "categories": [
+          "기술이전"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "이화여대, 한국제약바이오협회와 업무협약, AI 신약개발 협력 강화 - 이뉴스투데이",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RUlNhZndZclROd0RTY2M1ZE91SXl6aDl6dWUwdWpjNm9ZcmhRUUJoQklhWlhIXzUwWnhFWjFtVDRrQUdmLWpvNHBoazFlY1JlTXlNLVNxeEk3ajlHajdGWGlDcUEwQnR4RnZaMHp6NnTSAXRBVV95cUxNbk1oZV9MakVaSGx6anUwYjlyaDh4blNSa3czMFRUdTJJeUlaSVhLYVpPMUQ4UTZjNXM2dDBnOEVHZDFEZ0tiVU93RmpYYkZEV3NWMllSTVdGM0dBYWxWT29EMnlKaU8tX3EzZ1FVVEJ1MndOUA?oc=5",
+        "pub_date": "2026-12-18 14:55",
+        "source": "이뉴스투데이",
+        "summary": "이화여대, 한국제약바이오협회와 업무협약, AI 신약개발 협력 강화&nbsp;&nbsp;이뉴스투데이",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "바스젠바이오, 美 JCP그룹과 AI 임상시험 예측 플랫폼 구독 계약 체결 - Chosunbiz",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYnRiZGtUcmNRcnJtWEhKcjltVHlhdTlNU0o3LXNtSllDUU9LcUZwaUFnejE3RE5GZk1NenphNjhNM25NbkMtQUx3WWRCcHZleWUzOW9PSnktZUp4cUNzcDByQ0FqeUd0ckxrT2k4Z0NvLXMzaXA4eU9JejdNYm5ISlpiOG9tckozU2lEcVU4VzBDbWNNNGE1OGtFcUYxTVZQ0gGgAUFVX3lxTFBidGJka1RyY1Fycm1YSEpyOW1UeWF1OU1TSjctc21KWUNRT0txRnBpQWd6MTdETkZmTU16emE2OE0zbk1uQy1BTHdZZEJwdmV5ZTM5b09KeS1lSnhxQ3NwMHJDQWp5R3RyTGtPaThnQ28tczNpcDh5T0l6N01ibkhKWmI4b21ySjNTaURxVThXMENtY000YTU4a0VxRjFNVlA?oc=5",
+        "pub_date": "2026-12-18 09:34",
+        "source": "Chosunbiz",
+        "summary": "바스젠바이오, 美 JCP그룹과 AI 임상시험 예측 플랫폼 구독 계약 체결&nbsp;&nbsp;Chosunbiz",
+        "categories": [
+          "임상",
+          "AI플랫폼"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "신약 개발에 쓰던 AI 로봇 판다···JW홀딩스, 배터리·첨단소재 시장 공략 - 뉴스웨이",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3bzJBQmxfVmdhU1hmVUFmSkU2bEJ3ZXhsWlF6eFdUaEI1OC1mSWh3dUhydmxScEFpQ1FaY2QxRkhxR0FXWGo5cFcxeUxkSUpZbDQwMi0yWHh2Z0FjcmtkX1c0WXYzOHNkWGc?oc=5",
+        "pub_date": "2026-12-18 07:03",
+        "source": "뉴스웨이",
+        "summary": "신약 개발에 쓰던 AI 로봇 판다···JW홀딩스, 배터리·첨단소재 시장 공략&nbsp;&nbsp;뉴스웨이",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "[AI, 신약개발 판 바꾼다]④“알고리즘 정교해도 실험으로 입증해야”…빅파마가 찾는 AI 파트너는? - 이데일리",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUnBwWVNTM0pMc0ZiNlFxbzFMd3BUSUllZVE4VlkyWThPVFcxYnk1VE9ib3I0QTBiMmFFZ25kOHhzaXExVi1uUjVVUFhnU0VwTmdoM2xIQkphekVBS2tMcWZ6Nms4RDVNMjNkV3pRS0E0MEsyT0JOWnlSdHExSGVxcg?oc=5",
+        "pub_date": "2026-12-18 05:01",
+        "source": "이데일리",
+        "summary": "[AI, 신약개발 판 바꾼다]④“알고리즘 정교해도 실험으로 입증해야”…빅파마가 찾는 AI 파트너는?&nbsp;&nbsp;이데일리",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "[AI, 신약개발 판 바꾼다]①‘가능성’에서 ‘성과’로…AI 최대 수혜 산업 바이오, 대격변 시작 - 이데일리",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeGo4SnU3SWxLX3k1VTNlblBpV0NPOFdLZW9PSTFOMXRpeTgwZFotU3gwdHBiLVktd0xVdWZqZ3BVd1VJaXpSS2hKZWRhX2ZiMWZmTEhFSi1vN3VoYm5ZYlhyVzlPTEI1THNHUl9FRV90eElEMXA3UGNQMXJ4OGFBVw?oc=5",
+        "pub_date": "2026-12-18 05:01",
+        "source": "이데일리",
+        "summary": "[AI, 신약개발 판 바꾼다]①‘가능성’에서 ‘성과’로…AI 최대 수혜 산업 바이오, 대격변 시작&nbsp;&nbsp;이데일리",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 2,
+        "related": [
+          {
+            "source": "팜이데일리",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rQjRQbUZmQW5YeWFHcHlKNmhrRTFxTjlmYnVXSmN2Q1RRUG1FZUVBUV9EcnA5NEhreFY1ZkJ2Q2hLOHZUR1NvTGFpNm1ZQldnV1FoOV82Y3dfMEhSaTNVRm1fSXJLMXlmZ2dGZk5R?oc=5",
+            "title": "[AI, 신약개발 판 바꾼다]①‘가능성’에서 ‘성과’로…AI 최대 수혜 산업 바이오, 대격변 시작 - 팜이데일리"
+          }
+        ]
+      },
+      {
+        "title": "[AI, 신약개발 판 바꾼다]③자본 격차 좁힐 AI…‘약으로 만드는 기술’에 기회 - 이데일리",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX2lQSEo3NGZ0cE1KcGdEaUZISVdoamJERU0xRXJxWGY5WHJKTVNRVDRlNWw5dkE1MWxZMTdnLVBKX2VWZmF5dmxmMHF5U3lsRzFnakxFWmJVaTRsTDgyZEhNel9jUUpLMXFJTng1OXRGUUVKNV9tZEFHWThvYjBCWA?oc=5",
+        "pub_date": "2026-12-18 05:01",
+        "source": "이데일리",
+        "summary": "[AI, 신약개발 판 바꾼다]③자본 격차 좁힐 AI…‘약으로 만드는 기술’에 기회&nbsp;&nbsp;이데일리",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 2,
+        "related": [
+          {
+            "source": "팜이데일리",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90bDJBMWFYWDZKb2xLMUMzOF9aTkk0bEp2aEstekR6cW5ETkNWZjlBeExHOF9nMUo0Q0p0cnA0cjdlLWVMdW0tQ1ZFS3ZiSDB1RnNKMTZZLWRvckxYZUlGWlRmTk9MazdzR0hnTkp3?oc=5",
+            "title": "[AI, 신약개발 판 바꾼다]③자본 격차 좁힐 AI…‘약으로 만드는 기술’에 기회 - 팜이데일리"
+          }
+        ]
+      },
+      {
+        "title": "[AI, 신약개발 판 바꾼다]②빅테크·빅파마 연합군 사이…K바이오, AI로 개발 문턱 낮춘다 - 이데일리",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTXFCX2NVNGxQT0dRVXZsV2dKS20tcE5rUHdySUlzczdjQld6dEpqa0FoZjI5c2hwVzAzSFE0UlNYOTZyRVktck9xOXlMLXNVNE9SWHFhajEtUmp5d0tqUVVkWjMxbVdLSmh0NWZJUno4MGROUHltRzlFdGJqT3Ixag?oc=5",
+        "pub_date": "2026-12-18 05:01",
+        "source": "이데일리",
+        "summary": "[AI, 신약개발 판 바꾼다]②빅테크·빅파마 연합군 사이…K바이오, AI로 개발 문턱 낮춘다&nbsp;&nbsp;이데일리",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 2,
+        "related": [
+          {
+            "source": "팜이데일리",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDSXZVOEZ1Mlg1cDJlWUdTZHdDdGtMSjhvZWx6UGVYa00temhLZmNJYjBXUW8xSERRdFRGbTA3NTRQOTJpRHM4a0NSWnNmQXJ1QUtqNUFRNmVlQzhMSjJKUTY2Y1JfVkpkYkJGUmt3?oc=5",
+            "title": "[AI, 신약개발 판 바꾼다]②빅테크·빅파마 연합군 사이…K바이오, AI로 개발 문턱 낮춘다 - 팜이데일리"
+          }
+        ]
+      },
+      {
+        "title": "한국보건산업진흥원, 제4회 AI 신약개발 경진대회 시상식 개최 - MEDI:GATE NEWS",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FSlhObTdNMjBCWWNsUGxWcVNNNnNZdTEyRFJsc1Q3RTJ5Yko1LUU2c0VlNmxUVVk2U3JEbnNNSFJPWUFxVGRmS2x5ZzBPbjBsSlhvMlhmdVZreEtOV1FPODVsV2dpdVhUQ1VCUzlR?oc=5",
+        "pub_date": "2026-12-18 04:50",
+        "source": "MEDI:GATE NEWS",
+        "summary": "한국보건산업진흥원, 제4회 AI 신약개발 경진대회 시상식 개최&nbsp;&nbsp;MEDI:GATE NEWS",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "JW중외제약, 우주 미세중력 환경 활용 AI 신약개발 추진 - 메디파나뉴스",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pdDhLamZoZkYzaTEtZUFoRTRtcjRYUzh4MHQxYjh3ZXBwZEJPelI3RkdiWWFnYnhJaVNUQ0xTVGtGTnMyM2tlRTVGbE9vNnl4blFnY2c4TDFSajFxZzdtLTZoaXF2N3MxVVZZ?oc=5",
+        "pub_date": "2026-12-17 11:16",
+        "source": "메디파나뉴스",
+        "summary": "JW중외제약, 우주 미세중력 환경 활용 AI 신약개발 추진&nbsp;&nbsp;메디파나뉴스",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 18,
+        "related": [
+          {
+            "source": "MEDI:GATE NEWS",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9CS2YwdTVFRmFZN3ZBS1lpRExaMUNheU5BdFdxck9TdWNQZTZ4Zk42SUJaYXhKTEdIZ3BHZk5RdG80QkhfX2Q3SHg4XzNlWUJ4Q2lJX2c1dw?oc=5",
+            "title": "JW중외제약, 우주 미세중력 환경서 확보한 단백질 구조정보로 AI 신약개발 - MEDI:GATE NEWS"
+          },
+          {
+            "source": "비즈트리뷴",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JcFBVczE4amFCTTNnS25YTzl4YnVMczFMM202WFFjeHdKd3I1VndFUWFIRmF1a3N5VDdlekFmd2VGaGFYdW10T3lrZGZzZHNvMF96a0RjdVFMcVJjTlBNZHlQRFB5d05yTzZ4RDVYdEw?oc=5",
+            "title": "JW중외제약, 우주 미세중력 환경 활용 AI 신약개발 착수 - 비즈트리뷴"
+          },
+          {
+            "source": "약사공론",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nNU15VGl4MkYzN2t5NGlab2NfMTFxdkhySXMtNW13YU9NdS1DazRsSlU0NHBQTjZZQUdWb0NscW5XdlV5YnFialJqVy1TQVYzNTd3T2hzOW0wU1NnZmo3dkhTdjhOUUplZ0pMaA?oc=5",
+            "title": "JW중외제약, 우주 미세중력 활용한 인공지능 신약개발 추진 - 약사공론"
+          },
+          {
+            "source": "오피니언뉴스",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KbnpzRDBrSVJZckV2RUUtWUotU2lTaU1KSTBPOEpvZWRfUTJyR05qQ0dmOE45aVBnQUl0SHJiVmpjc3pGVXUtTVlZc1ZRamZ2YjFSTExJVlRXa3l4N012YUFMMDVJeTdmQk95SVppcTBzdw?oc=5",
+            "title": "JW중외제약, 우주 미세중력 활용해 AI 신약 개발 추진 - 오피니언뉴스"
+          },
+          {
+            "source": "보건신문",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wZXNwV3M0QnJJNDhvMjhxMnhicG5uNTFPRnRhQms2eHVtRFlEcXlVOTdDQ2J6M0RJSlBQVmVhczduUGhUUS02bXVGbzNZYWJROUJfZEh1VEZwV3hITjE3NHVxVlg?oc=5",
+            "title": "JW중외제약, 우주 미세중력 환경 활용 AI 신약개발 본격화 - 보건신문"
+          },
+          {
+            "source": "쿠키뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxbWRsLWVvMWZyYzMwTHA2RHZPNDh4NXo0MXV4LS05VU9DMTNkZGI2OGpVSUZYLXQxXzFvS2syWU9naXF5Tk5GeHM3ZFZZblFQb0lXRE9ja0Z4Qm5SaFIwU1d2aw?oc=5",
+            "title": "JW중외제약, 우주 미세중력·AI 결합한 신약 개발 추진 - 쿠키뉴스"
+          },
+          {
+            "source": "아이뉴스24",
+            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hRkNhaTZvdXBvX18td21jLWhlemM2eVJTQllpV0Y1XzdTN1Y1ZUE4Q0tKNzN2UWxNZFlOaWF3Njd4QXdKeFkzSGNsQQ?oc=5",
+            "title": "JW중외제약, 우주 미세중력 환경 활용 AI 신약개발 나선다 - 아이뉴스24"
+          },
+          {
+            "source": "메디칼업저버",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83djFLR2QtSnlvMGUyaHFfV1cyN0E4SDhkUkVaaF9udEhzRUpHYS1BaGpaLTYwck5ELTBrZTVUbjVaWGo2UWJUU0xVSWZod3FWSHdJTDdTa0VkZWljNmk3bFlnd0NEbHJicXE0?oc=5",
+            "title": "JW중외제약, 우주 미세중력 환경 활용 AI 신약개발 추진 - 메디칼업저버"
+          },
+          {
+            "source": "메디칼타임즈",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LZFhHbXBudi1lcWVyMXVGLU14SUxoTVVfLU5mc2lJUmZxamZGMC1DOWRQX2VMOXFpYkthY3V1cGpJUVNZVnVhWl9mWWdrbEp3aTkzdlh2VEYyNWdMNVNwRHJNSERjaXVVcDQyQ2xZdUk?oc=5",
+            "title": "JW중외제약, 우주 미세중력 환경 활용 AI 신약개발 추진 - 메디칼타임즈"
+          },
+          {
+            "source": "팜이데일리",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Ual9wOGJfUHhaNDhoLTcteW9rLXdDZHBza1I2OTgxNWhSMDZlZmU2UEdNTlQzLWt4eDA0Q3lLMHhDTTRRX2lPWE9DT01PVDFYX2tvMEpLQmx4ZW1OaDYyUm4tRTN6MVpBbUt3UlJR?oc=5",
+            "title": "JW중외제약, 우주 미세중력 활용 AI 신약개발 추진…230억 국책과제 참여 - 팜이데일리"
+          },
+          {
+            "source": "더트래커",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WamJTYzZvQUxnbFVHTFBWSWZaeExyNmZOcVlSbHhsUHVNZFJ0c0thOWQ2b0p4ZV80VFlxYVQ4YTBrVzlQdFpHRHVCV29ueDloZzRhZ1FrRGo?oc=5",
+            "title": "JW중외제약, 우주 미세중력·AI 활용 신약개발 나선다 - 더트래커"
+          },
+          {
+            "source": "헬스오",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8weTl5SUlRYjNiYy1TMmd5ZGZ5dkYzRnVhampELXhoa1ZEb3VKOWtRbnNScGxWRW4wTzBIT0Jubm9yUVFmTklkSk53eWpBQTVjdEhtYnBB?oc=5",
+            "title": "JW중외제약, 우주 미세중력 환경 활용 AI 신약개발 나선다 - 헬스오"
+          },
+          {
+            "source": "뉴스1",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fRnRGYWlKNEJtekxPTWRZMmpjR2V4LUtIYTdmbmNUUzJHS0pMTk4tdjE5T25pMHI1ZXVFR20wbDZaWE5ia3JlR1J1ZmVwckx4bFdiWW11d1dFVk5Bam9UYQ?oc=5",
+            "title": "JW중외제약, 우주 미세중력 활용한 AI 신약개발 나선다 - 뉴스1"
+          },
+          {
+            "source": "FETV",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05ZXFwZU9IRTBwenh1UllHb1ZLcDlWWmp0N1pack9sbXNqWWxGRVgzTlljM0RVTXQ0ckhGLVlqanZSa0xLRnZGMTNJZTllTm5NNTc2bEtkUmV3RXd1OUVYVDlfZVhZR1NC?oc=5",
+            "title": "JW중외제약, 우주 미세중력 활용해 AI 신약개발 나선다 - FETV"
+          },
+          {
+            "source": "후생신보",
+            "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9Cd09vdnRoTVJoM3B0M1p4azR3M01yVl9DZDBEOGJyQUdpb3NDSlBndXlnc1JLMVpiQTY0ZEhveDJjOUU2?oc=5",
+            "title": "JW중외제약, 우주 미세중력 환경 활용 AI 신약 개발 착수 - 후생신보"
+          },
+          {
+            "source": "뉴스핌",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4bjh1MmN2Skk5bFI3RjdYNXV1dzdaQTN0ekhfU1ZTbHphSUlGTnQ5WTJuQXUyQWFjVU5uNjNVbHhUSGFZVGd1aTI4cmRfUGVOM3BXaHV6ZThVSWps?oc=5",
+            "title": "JW중외제약, 우주 미세중력 활용 AI 신약개발 사업 추진 - 뉴스핌"
+          },
+          {
+            "source": "PRESS9",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iVGFRX3U2YzllVWVHNUl3dWlBbS1BWEp2SDh2QkRDd2J6ckhPRXFSX093RzVxbTJUaHFBSGdhOGl0amFLckllQmE0ZW5lMTNERkNvbGx1ZHNIWGp2OXFQNmk4VzhzZw?oc=5",
+            "title": "JW중외제약, 우주 미세중력 활용 AI 신약개발 착수 - PRESS9"
+          }
+        ]
+      },
+      {
+        "title": "왕명현 “AI로 항체신약 판 바꾼다…임기 내 차세대 후보물질·기술이전 성과 반드시 창출” - 강원일보",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4eG9LSzZOdUNydFBwb0hOVHNtUEUyZVRGRkZhVlZyeDJ0RnloWk96bDFuR2l3ZnYzcDFUeUFsOHdWNEl0N0F5RGlKWEJiT2NvVEE2WGM5U3U5R2M?oc=5",
+        "pub_date": "2026-12-18 00:00",
+        "source": "강원일보",
+        "summary": "왕명현 “AI로 항체신약 판 바꾼다…임기 내 차세대 후보물질·기술이전 성과 반드시 창출”&nbsp;&nbsp;강원일보",
+        "categories": [
+          "기술이전"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "LG화학, AI 신약개발 핵심 엔진으로…성공 가능성 높여 - 메디칼타임즈",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FaHlvQ0xEdUd6TS1JN0ZuOFNvTk9tM1lqUnBBVHhXYVEyNm0xeVFMYl9iSzFxTS05NjQ3RDM0V1RqS3lia3BPMjUxWm5ZQTJERHh5LU1OSFpuMFM4YXVidzdKQnZ4MTlFeE9RLQ?oc=5",
+        "pub_date": "2026-12-17 22:43",
+        "source": "메디칼타임즈",
+        "summary": "LG화학, AI 신약개발 핵심 엔진으로…성공 가능성 높여&nbsp;&nbsp;메디칼타임즈",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "[미리보는 이데일리 신문]신약개발 ‘AI 혁명’…바이오 지각변동 - 이데일리",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUllsZVJ6a0RjRG9TMW43ajliNGcxS0lfOHVodUpEdGNJVGxraHowcFZyNGFpbmlYTkxHX3N3VjJ0Q1J3ZzkyOXVoMm95NWt5aVQ4VHctWmpNazJvSm1EREJOQUtPYTJHdWVKNll0ZU9RaWdGRHhFS1dVbXA2dnZqZg?oc=5",
+        "pub_date": "2026-12-17 21:20",
+        "source": "이데일리",
+        "summary": "[미리보는 이데일리 신문]신약개발 ‘AI 혁명’…바이오 지각변동&nbsp;&nbsp;이데일리",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "348억 AI 신약개발 사업 3년…데이터 13만건, 실효성은 - 데일리팜",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPMk05SkFpVkUwZXJ0cUpCZE5Ua0lxalZSNS1YMERlSmFZNlJTS2JPRDJIV21iNkVraHNXNXZsWFZQUnM1a3lmaFc5cF9JY20zbmF6Wml3?oc=5",
+        "pub_date": "2026-12-17 19:00",
+        "source": "데일리팜",
+        "summary": "348억 AI 신약개발 사업 3년…데이터 13만건, 실효성은&nbsp;&nbsp;데일리팜",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "[의학바이오게시판] JW중외제약, 우주의학 프로젝트 참여…AI 신약개발 추진 - DongA Science",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pdGFhSk5ScUJReFJHQnlVa0FGLW1WR2JJWXZIVDNNNTRnc0JaQlBFR3lTejA3ZzlPQXlIWHBnWHRHRzE0dklvN3VBRDd0X3lER3FOQg?oc=5",
+        "pub_date": "2026-12-17 18:34",
+        "source": "DongA Science",
+        "summary": "[의학바이오게시판] JW중외제약, 우주의학 프로젝트 참여…AI 신약개발 추진&nbsp;&nbsp;DongA Science",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "JW중외제약, 우주 미세중력·AI 결합 신약개발 추진…230억 원 국가과제 참여 - 바이오타임즈",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PWndZUndaNzFkcTNqaWU4RnBqNWcxV3g4NEdQZW5CeVA1VXptTVFkZmdyN3ljNkwxQXgzVXVNOE5rZmZsUzVlR3Y5RzlSZHcxc1Axc04wMDdDaXI4aEo1ZFl4anZ1MkYzNU1wdQ?oc=5",
+        "pub_date": "2026-12-17 18:01",
+        "source": "바이오타임즈",
+        "summary": "JW중외제약, 우주 미세중력·AI 결합 신약개발 추진…230억 원 국가과제 참여&nbsp;&nbsp;바이오타임즈",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 5,
+        "related": [
+          {
+            "source": "비즈니스포스트",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90S3RKXzJPMmlwdUlOOWJET0RsUmV6dGQ0Zm9kYmxxa0xIZ3lIcFdTMG9LaEpvUHhNREI5SlpTd1cyRWRFVnFnR2dqYTlpRmVIeHhaUzJUN29zRU5GVG9JS3U5bXd1R0FKQ0x1ckdxZ0k1R2c?oc=5",
+            "title": "JW중외제약 우주 미세중력 활용해 AI 신약 개발 나서, 230억 규모 국책사업에 뽑혀 - 비즈니스포스트"
+          },
+          {
+            "source": "머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZLVdVWDVtNmFzX1JGNXFFMlJFOEVodEIwR1hwOHRUbl9ZTU0wd3lEZUtwbTl6T2J0RzZtZ0NYeFZaSHlHMTdkdVpwV0M5czB4b2wyeFlicFpWNHJxbHA5NnNKbEh5ZUhpS3fSAW9BVV95cUxOUmNFZUpoMXE5Y2syZlpaejRkX29VOFNCTnRISUFPb1pxTmZzUzFFbFdXb1Z0UXlWamdsNjNWanZ1d2VHOTV1WlNibTJxU1NHT2M5d0J4NXMwNWJURXktdjFWc3FKZEJ0WE5JZGM5ck0?oc=5",
+            "title": "JW중외제약, 우주 미세중력 활용 AI 신약개발…230억 규모 국책과제 참여 - 머니투데이"
+          },
+          {
+            "source": "전자신문",
+            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwLUFvbE9pYXZvazhBekwzMkYxak1PckVSTENPV3ZJWVZDU19OdGNZRU41SFhSN05HRldEcE9ma0FqbERMamlVMjZZTEdodw?oc=5",
+            "title": "JW중외제약, 우주 미세중력·AI 접목 신약 개발 착수…230억원 국책과제 선정 - 전자신문"
+          },
+          {
+            "source": "뉴시스",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zeWxVT1hLOWZPLVVEdlduVUV5ZTdMUWVoMUk2T0pSZU1Sbk00bmZtRnplZDRBM1B5cEtaSGFNckR3OW9oVEtNSWF2eTd3T3ZfQWZreUFYWGZ2Z3pnWVdNNNIBeEFVX3lxTE0tSGoxbG1IMVl2SFlwQUc5WG8tb3JKdDI4OTlIWFBpc1B1WFl5aDhKRnMzT0dhRTh1UklLTmdpOUdRbV80cTlGRW54Tks0VThSRUphZDlzSkxraERUMG05aXpFYXhJVy1FSXV6XzdHSkFTUjZWaHM3Nw?oc=5",
+            "title": "JW중외, '우주 미세중력·AI 결합' 신약개발 추진 - 뉴시스"
+          }
+        ]
+      },
+      {
+        "title": "프로티나, AI 신약개발 핵심 병목 해결… 매출 창출 기회 확보 - 팜뉴스",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjU01oLUN6eEJ1T2FEWlJNY0ZtTTdxSm5XTV8taGxseWFnRm1JaTUwcWlUN3BjZ1VubjVlQWpkSFY1OVc1SU1OZnlRMkFXelJEXzlILXNMeTR5WGhiMExuZ3AtdmRMdEdUdUoxaA?oc=5",
+        "pub_date": "2026-12-17 16:35",
+        "source": "팜뉴스",
+        "summary": "프로티나, AI 신약개발 핵심 병목 해결… 매출 창출 기회 확보&nbsp;&nbsp;팜뉴스",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "JW중외제약, 230억원 규모 우주의약 AI 신약개발 참여 - Daily NTN",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42ankzc05Rb0hLNEg2SllrS2doQTVyaTJKcVM5ZEFKaDkwamozMzFibVQ1LXluUzdKZVpnOTN1XzB3VWxvd1l1cTVGbGVFVVRFdEFJSEVUcUFEN1JMUHJENzl3aktyakM1UlE?oc=5",
+        "pub_date": "2026-12-17 15:13",
+        "source": "Daily NTN",
+        "summary": "JW중외제약, 230억원 규모 우주의약 AI 신약개발 참여&nbsp;&nbsp;Daily NTN",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 3,
+        "related": [
+          {
+            "source": "서울경제TV",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kQ09UcXR5d3FCY2NBNTVQQzB6Z0piXzh4LVM2aGNOc3NDbGdOZ1ZibEx3amVaTHRXSWU1bjV4ck1sU1laTXRqUkdRY1VzMndqcHBVcS1hMDR5Q0lTZnpJQk95TWM?oc=5",
+            "title": "JW중외제약, 우주에서 AI 신약개발 도전…230억원 규모 국책사업 참여 - 서울경제TV"
+          },
+          {
+            "source": "1코노미뉴스",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pVjd2N19Sd2JrdWR6WDBHcVozTDBSRk5LMndERnBlUWZGMWRDbTR5QzB3dTlQbzQxR0FndE4xb3ZzWGlHb3JiRHlENzl6QnFJNzZUakw3QVgtQjg3azZNTUFtTHVpb2I4Q1pMT3VpMnM?oc=5",
+            "title": "JW중외제약, 230억 우주의약 R&amp;D 참여…AI 신약개발 속도 - 1코노미뉴스"
+          }
+        ]
+      },
+      {
+        "title": "우주서 단백질 결정 만들고 지구서 AI로 신약개발 … JW중외제약, 230억 국책사업 참여 - 뉴데일리 경제",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96WGRjVlZ6NUxWVThVV3kwbUxWVVN1U0Z0M0ZJSktzUjFZODd1bTg3bHJNUWNTLVM2ZlBVUE1hWmhQanlkLXMxOU1oTTNPcTNhell3emQzMTZnXzUwVGI3bTMyMjVJVUxsOFM1T1JVZld4elJydkFNUXhMY9IBgAFBVV95cUxOejF1QmZ6ajMybk96dENKRGpRTlZHa0l2MlJmQWQ1Sk9sSG5pOV95WmxnOFZOdW1vbUR5akowRVR1em1hN3pFSDZlaU9HMXpWemNNSDJia0FCTFJqWmhCZTdJVDZpdUR1emdTU1g1eklLa0ZxS2ZOX0VGRnlERHJrYQ?oc=5",
+        "pub_date": "2026-12-17 14:32",
+        "source": "뉴데일리 경제",
+        "summary": "우주서 단백질 결정 만들고 지구서 AI로 신약개발 … JW중외제약, 230억 국책사업 참여&nbsp;&nbsp;뉴데일리 경제",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "AI 신약개발 외연 넓히는 JW중외제약 \"연구 무대는 우주\" - 프라임경제",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE11bmhsQTFvbWFmZTVPMFhfVXNoYzQ4c2lqYl9OT1Y0dXZSVnp0VlFJNDFfUW9JMFN1T0NMR191anVhVllZUEZtZHFPdHdjdHZZRWJkN3BIZlN1NzlnUmhNdHhXem5qM0lHLXVvYzJqaXN4UQ?oc=5",
+        "pub_date": "2026-12-17 12:39",
+        "source": "프라임경제",
+        "summary": "AI 신약개발 외연 넓히는 JW중외제약 \"연구 무대는 우주\"&nbsp;&nbsp;프라임경제",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "JW중외제약, 우주의약 연구 참여…우주 단백질 구조 활용해 AI 신약개발 - 매일일보",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5acng0dlE1TjE4WXJGT19rN1N2TjJ4QXR2cE1faXpUZEdnNW56b2E4YVZKeDAxT2V1WDV4c2tyblphVExldzNxTHZCLXYxUUN5bU1qdHVRSjNGSmlSOUo2d2NqSDY?oc=5",
+        "pub_date": "2026-12-17 12:08",
+        "source": "매일일보",
+        "summary": "JW중외제약, 우주의약 연구 참여…우주 단백질 구조 활용해 AI 신약개발&nbsp;&nbsp;매일일보",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      }
+    ],
+    "international": [
+      {
+        "title": "UVA Scientists Develop AI Technology to Accelerate Drug Discovery - Virginia Living",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbDVmalQxbWd5ci1aOFlNVkdoTzktdVdBWGljTmJhZHNYejlFU25LUFpmM3AyOXNVQmx6UFNRRTJfNVlqb05SVlhmZmJuMjRRcUlnZXRzdWRrczM2Y2ZGbjFoNVNPeGtCb1BadV9sWl9rNWpILUZ3bDBWMGdqLXNJbUVzWTd4YnZDWW16dC16dHB2Q19VaGNiS3pPajltaDZwQUEweWJtSzZkeFBi?oc=5",
+        "pub_date": "2026-12-20 06:54",
+        "source": "Virginia Living",
+        "summary": "UVA Scientists Develop AI Technology to Accelerate Drug Discovery&nbsp;&nbsp;Virginia Living",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "AI, Drug Discovery , Precision Med , French Breakfast Startup Pitch Session - Superpower Daily",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZlR0cnAzSHV6RHJUN28xM0VLcm5YT0hSYmg5WHBXaFFSbENsdUh3aWVRYW9lcHZwd285bDFNaDBYVGNNN3cyOGV0VlVwV00tMHhsSmM4S2MxTUpnQ1JwVDB6c25CRFRVdjhESkpScmN4UTRGTXNTeHE3ZmpzMVlQcUFYakI5bGpCeFpVSWJZdkFRMWNPdXBMRXBCaWNsMFVOLVB6a19EOE1lLVBMWnlzdW54SU5ONDdjQkFBN1Z1RnZHa08xdm95elZCYm5heTZXOU1lck1ESFNudw?oc=5",
+        "pub_date": "2026-12-19 21:54",
+        "source": "Superpower Daily",
+        "summary": "AI, Drug Discovery , Precision Med , French Breakfast Startup Pitch Session&nbsp;&nbsp;Superpower Daily",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "Pharma.AI Q4 2026 Release Recap: Advancing toward pharmaceutical superintelligence through specialized models, agentic orchestration, and open longevity science - EurekAlert!",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXTVhHbG94VUFyV2d3Rl9SLUVHb3czVlBGMkJkaWtGTTN6Mlo1eE1IQWJFNTUxbmNZc19YNnoxWGxkekpqdDAweWlxM09xMzV5NFRKWUJpMGdfRXFw?oc=5",
+        "pub_date": "2026-12-19 07:42",
+        "source": "EurekAlert!",
+        "summary": "Pharma.AI Q4 2026 Release Recap: Advancing toward pharmaceutical superintelligence through specialized models, agentic orchestration, and open longevity science&nbsp;&nbsp;EurekAlert!",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "Big Pharma Is Betting on AI to Transform Drug Development - Barron's",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUTl2Mk5yQnRRUFQyRFVKVTJWcHhfUkViYjdXczdyampEakJLZTFIRFB2ZjRHTUxUQlRGWk05cnc0cWlsYTBsOEI2LWpHRTEzREw0NFBacDlXa0FOc0RhMFliUHZkWEl1NFJ1Rk45b0dLaG5sWWF4ekZXRy01LWR2OUN2UlYwazhidngtTHAwWHFhQjN2V2FFREtEaWdLZw?oc=5",
+        "pub_date": "2026-12-19 07:26",
+        "source": "Barron's",
+        "summary": "Big Pharma Is Betting on AI to Transform Drug Development&nbsp;&nbsp;Barron's",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "BenchSci Launches EMET Verification Agent for Drug Discovery - Unite.AI",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUS1CQzZEQ3ItQTN0RG5lWVJNN3Z4dng2dUx3Skh1MmVqOUw2alg3Q2Zlem1zeGNSMno3NDNMVzZxSmJ0VTM0M3FUbnZKXzZ1bm5yR0dnbEhNM25YWHA2SDhyQTVEMnQ3elQxUnBRcFJlb3dmbjQ1bFhXZzYwN3YzZjlQZ2FMQXVER1E?oc=5",
+        "pub_date": "2026-12-19 04:20",
+        "source": "Unite.AI",
+        "summary": "BenchSci Launches EMET Verification Agent for Drug Discovery&nbsp;&nbsp;Unite.AI",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "Edison Scientific, Eli Lilly partner to develop AI agents for drug discovery - MobiHealthNews",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWDk0dUFKRzF5UUVJdF96REpYSzlJRmJjNExIOWU5aGVjVGlpMVpQRWhkYVhTR1liTlBfVGxPeEs3aWxJWkFjcmdmZzRKbkQwZC00WHVCNzNQaEZNdUprbkkxTVZzWnNDSkJSRlBLS2tSNGFnUXk2eFdFQldGdVBvazBfWG9tYm82eGpyZTRRNzZBb2NGbThwYlI3QzBTXzZDamppYk9CTQ?oc=5",
+        "pub_date": "2026-12-19 02:38",
+        "source": "MobiHealthNews",
+        "summary": "Edison Scientific, Eli Lilly partner to develop AI agents for drug discovery&nbsp;&nbsp;MobiHealthNews",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 3,
+        "related": [
+          {
+            "source": "The Pharma Letter",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbzdFRGxDSXBHUGxNN09nOEpBZllaT3lEZFoxUDAzWHhDZmM3aERMWHhTc0VCdVJKbDl6UUo2WkNhU0JfWjctZFJ2MHhfQ0Y0UTlfcEdITTV1Xzk2X3JHTGt3LVozaV8yQVoyNGVEVElFMlJlSWQybVhkX2lmLTZ4Mjl1VnhyVklEMXNmSlIzSWNnaDdNSGN1TzVNS3M2UE0wSGRhVHJTOTJIZklfR0dEOW1IaHhGRHRDRzE1Vg?oc=5",
+            "title": "Edison Scientific teams with Lilly to build AI agents for molecule discovery - The Pharma Letter"
+          },
+          {
+            "source": "FirstWord Pharma",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0YTZaRnpEeVlXYzhMcHRCQ05od0U4cTVNVmg0UGJUZzF2Uk9temtXMUhYaFJyS1JlSXRrREg1N0p2M1JEb1YwUXVRbTdQVGwtcTBn?oc=5",
+            "title": "Eli Lilly to build drug discovery AI agents with Edison Scientific - FirstWord Pharma"
+          }
+        ]
+      },
+      {
+        "title": "UK Government announces £34.5m investment to accelerate AI drug discovery - https://www.facilitiesmanagement-now.com/",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPODJaemljc05JRVJZSVAyTk00UDNxNTdtY1ZMc1Y2YjdPTlRTT0ZZS0g3cHBkWC1qVV8xQkM0SzFwUi1ETEFrOW9xazRLeEpHODZFWFE1SUdxa0ZrX2t0T2luemlIbUEzLW01SXo4NHdGWGtMcXFkV2liUGRDc2FqTGlPWEpVbS1LY0dDeGhLcVRmTnR6VjJlUlhSZDNPQjU5Rl9LZ1pLUVcwdXBTbEN6VUFDbXo2R0piajh1ZllUalFFcEhWYzFz?oc=5",
+        "pub_date": "2026-12-19 01:19",
+        "source": "https://www.facilitiesmanagement-now.com/",
+        "summary": "UK Government announces £34.5m investment to accelerate AI drug discovery&nbsp;&nbsp;https://www.facilitiesmanagement-now.com/",
+        "categories": [
+          "투자"
+        ],
+        "source_count": 2,
+        "related": [
+          {
+            "source": "National Health Executive",
+            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3ZpSlVzTEw4Q05RU1FMMFZ6TE1NZjlnQVpSb2hnMmZVWDJheUdYdlk5a2FTSVgxREtVbllKd3h0RnVRVTJjMDJMWnZ3Z2NEZFNSR21VZGpOU1FXdUlIQUthMXJjV2x0c0tnYl9kMXRCUl9sb1BaZldBV1duWnR1Qm1KekF4SkYybDF0aXVob2Q2MFpWaC1STTBlVFA1dGpiazFwNGlJcmNTRHV3S0g2S0IxRl9fYUNTd29N?oc=5",
+            "title": "UK Government announces £34.5m investment to accelerate AI drug discovery - National Health Executive"
+          }
+        ]
+      },
+      {
+        "title": "Agents abound: Anthropic conjectures and Lilly partners in AI drug discovery - Fierce Biotech",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWjVyQ0NBSEcxZ1NLRno1THRZNlNFdEFLVU1WTUNPblVVYVN0d3RzeWhlVmRYX2FSUDJ5cHNwSkZfeVJwMU1IaHI3LWNGVHJQYzVjWERHN3hYVFN3VmtuNW9kUW1MS1FYVUw4WURMYnotczFsWmx0LTJ0UXQ2bmNpUHpONGlqUzhEYnVfOTdkbV9oMGdvNUgwVndKV1Nwc2pud0E?oc=5",
+        "pub_date": "2026-12-19 00:10",
+        "source": "Fierce Biotech",
+        "summary": "Agents abound: Anthropic conjectures and Lilly partners in AI drug discovery&nbsp;&nbsp;Fierce Biotech",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "UK pledges £34.5m for AI-based drug discovery push - pharmaphorum",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdkFqR2haWEtZTEFiWURCZndzTW9ZMmpYTTJxaHZUWkhqTlZYdEV0a1NUOThQWXFlUy1XNHZ6NEY3by1NdTc3TUZPdmNudkZLVUEzV3RSRjJVN2MyeHFFTWhIamJDV1c3ekZRcVBSa3hYNlJja2hfNXFLUldaVlUyRXV3?oc=5",
+        "pub_date": "2026-12-18 21:40",
+        "source": "pharmaphorum",
+        "summary": "UK pledges £34.5m for AI-based drug discovery push&nbsp;&nbsp;pharmaphorum",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "AI drug discovery mission aims to get new medicines to patients faster - Healthcare Management Magazine",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ1daNTlMUnFDMXFvU1l2ellmU2hUTEt3X3Jodm9ja2RMRDNnOGotNGV2R3hDaWxCZWNjX0QwQmI5UnByc1hHLThHMjNmamVtcE45QVBpZmlFY3BrU2ZhLUFvaE85bDZoVFFhcnVNUEdUZXRKcUlyU1ZEazA2NGxCX21PVUhlUkhfOEVRNVZLdmVuRXlveHdia0JPU1lKTlNIblhmRzlnT1R2cWdndXhZVHVn?oc=5",
+        "pub_date": "2026-12-18 20:04",
+        "source": "Healthcare Management Magazine",
+        "summary": "AI drug discovery mission aims to get new medicines to patients faster&nbsp;&nbsp;Healthcare Management Magazine",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "Nvidia-backed Terray pulls in $157M series C to fuel AI drug discovery efforts - Fierce Biotech",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNWtvSWpzSl9XUEZTU0xKSHptWEJOaUxWcU9ORFo0RE1NWndMVG9BekEwc21HN2k2bGpLWllJQmZvSHZ1enF6REhBMXRJNjZjQmlvdGN0VlNqYWJJOU1JRFpQUDFCMUhtdHQ4NFVwUjZneWM3QUZNeXh4bnVra0phSzdKVGpjZTduWHRpOEVuSEJEMW9BZ3NWOE51YmVrYldlZHc?oc=5",
+        "pub_date": "2026-12-17 00:30",
+        "source": "Fierce Biotech",
+        "summary": "Nvidia-backed Terray pulls in $157M series C to fuel AI drug discovery efforts&nbsp;&nbsp;Fierce Biotech",
+        "categories": [
+          "투자",
+          "AI플랫폼"
+        ],
+        "source_count": 7,
+        "related": [
+          {
+            "source": "Health Tech World",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQelFKVG9yd1hhb1BrSjNjdEJ4MWNsdGZraHEzdGhsdWMyeVNNcUYxa2dmV1FMQzNtN2R4SE1XQVhVS3E5ZUJUXzVHUi1DQWFRNTQyMXJsdGxNaHZQUWhKZ1BSZU5MZ0xGbDR3SDFFQ3hBbkl6ZFRBbkpTaHNLMUt3OEo2YUZXa3Y5LUlvTUFlS3hvZDlVN3hPdVFYV3FoUQ?oc=5",
+            "title": "Terray raises US$157m Series C for AI drug discovery - Health Tech World"
+          },
+          {
+            "source": "BioSpace",
+            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM0VnbTJPbjJaTnFjSGNWRk5yUFBBY2F6SDQ3N3J3VXdINWplYWlfMTdhT3lPY1U0LWVhQ29EUHV4d0pfamtLSDQ1ci1oLVdxc2pqVmVoc0xzRENYaTF4NDdIdHNBeTlLNlNKNDJqeXAzblVvanBNOG9SRXI4Mk90eXFrVDBaZXFlWlpQRlA0VVFIWlktbkRxOF9NenJXX19kWlIweG9jaEt6Yi1heHFpRmxUY2prcm1XLUE?oc=5",
+            "title": "Terray takes home $157M in NVIDIA-backed series C to boost AI drug discovery platform - BioSpace"
+          },
+          {
+            "source": "Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNnV0LUphOTE1X2tZUkZWVEJfaHRXcmR2eC1WX2Z0R3RPbV9IM2RSdmVuUklEQXMtX19EUWlDVmNFdGNZUzNEYm1Vd3lZX2h5RkRLdUZNY1lEMHNsNDNOa1lxbzVQR1M5MGlfaGNNODlXTUlrY0VlNjc4LVhBeS1DR3lZd1RGcHBPWEJIcQ?oc=5",
+            "title": "Terray Therapeutics raises $157m to expand drug discovery platform - Yahoo Finance"
+          },
+          {
+            "source": "The Pharma Letter",
+            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQjZ3QVJ3T0w1ZHc5MTgtcndhMUNkRGNVU0c0bllRWTJLaVo3OTVKXy1VV3UxbXBidHhsSEtIV1pzR0o1eGU3bkF6N3VjOEhORlhFYkRIMUlZN1FOeTQ2TEpLYXNQWDNiR3RJY3RQQW12SEhFbXNBQ3JCMmNrTHJOWXZZUGhyV3VHalhTYUNzdkV5cUdHRXB1cHV4U2k2SmZubnJvV25XQmdNUQ?oc=5",
+            "title": "Terray Thera raises $157 million for AI drug discovery platform - The Pharma Letter"
+          },
+          {
+            "source": "FirstWord Pharma",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xd3hfazMxRUxMLWNUOS03VTBrbnlGUnN3MjI1a0Y1OHhKekhOamJ0X2h4VWdCM000RnN4N2NrYTVlT3hYQTd4MHZsRWtFc3UtZVNZ?oc=5",
+            "title": "Terray raises $157M, aims for the clinic next year with its first AI-discovered asset - FirstWord Pharma"
+          },
+          {
+            "source": "Unite.AI",
+            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQWwyNmw3ek0xcXFVSFhtLUR1andpUW9ELUk2QlVEVzdkckM2ekZBWFUwMHNzQkcxTkpteVJNOHVBQTdWeDRqckNoaEItZF9WVGQ0RlVuSjRTaEdJWFVUOWszUi14TW80Ymhad090ZzAyMl95QWVkeHdEY0pUbG1CY1hfakU5RFZUVFBwZnBJSVRlOE0?oc=5",
+            "title": "Terray Therapeutics Raises $157M Series C to Scale AI Drug Discovery - Unite.AI"
+          }
+        ]
+      },
+      {
+        "title": "UK Commits £34.5M to AI Drug Discovery as Burnham Backs 100-Day Goal - AI Insider",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY0VhN3BubnBRTnFZanVNSUhYRG9DOVphUGhwU0VFTnNNNFdxQmdPTXlkSXJXU3ZXcnRrU1pTajItWFQwNmJhMm5RU1NiTlViWF96Q3BpakVjUFVJRURBR0xpaGJ6V0doY0FRWlhUQ19ld1E0RlRwOFV3UkZHQy1KMHREdDZCOHNBUjlFMEpZQ1BoVXktY1VKelkwazFIN09jZnlDdWtpZVY?oc=5",
+        "pub_date": "2026-12-18 17:14",
+        "source": "AI Insider",
+        "summary": "UK Commits £34.5M to AI Drug Discovery as Burnham Backs 100-Day Goal&nbsp;&nbsp;AI Insider",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "Outlook 2027: On the next phase of AI adoption in pharma - Express Pharma",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTmJmRlA0Q0Y0UkJBZVdGdmtrQkVEdTd3X1VzQ2VMVUY3UndWZVBSbERFYzN5Q1Q2bzM5d3lHcmVOMnhuaHVkYl9BaUN6M0dqX2JIa3dKMGpCWXZOcE1wVnJfVEJzT1VhQmJHWmpyRUpEWFJhOUNPWUR1M2tXVFFMSFBKZUxOS0dNbzJLV1hn?oc=5",
+        "pub_date": "2026-12-18 13:30",
+        "source": "Express Pharma",
+        "summary": "Outlook 2027: On the next phase of AI adoption in pharma&nbsp;&nbsp;Express Pharma",
+        "categories": [
+          "임상"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "What Could Eli Lilly (LLY) Gain From Its New AI Drug Discovery Deal? - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNzJ6cDZZamV5WFZ0dmh1bzlWZC1VWTl3eDlkdGF4RHR2Q2hKcWVHTkkzNUc2bWFCbWxpODRVWVZ4eF9RQ04xbnU1blRpUmtZUTBsLS16X1A3UF84RGVJZXhJRkNrQ05SbG5aQmlkYTJRYUF4WV9SampOX2F3UURlZWk4NkdQcEhfNGlmLWhB?oc=5",
+        "pub_date": "2026-12-18 13:21",
+        "source": "Yahoo Finance",
+        "summary": "What Could Eli Lilly (LLY) Gain From Its New AI Drug Discovery Deal?&nbsp;&nbsp;Yahoo Finance",
+        "categories": [
+          "기술이전"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "Isomorphic Labs has $5 billion to prove AI can discover better drugs - Drug Discovery News",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUjVCQlV3ZTlPeGVNVkVBN3dvM0RURVVtcjJsLWdxcklNTzRXdk1ubk1QdmRTNUY4Zm9GOWJ1NERiMDZWLUM1TVZXNDI2c3U1STlSWHdaaTg2bjltRnctVTQ1MDhLTHJmME02dkgteWJPU0NGdnNRcmtzVzRCMDJMOGM2LW5waEozR0NaUXpCRjUtUVE2OXUydVNMYUk5d0RvQzVtSUxZS0lXNXM?oc=5",
+        "pub_date": "2026-12-18 03:14",
+        "source": "Drug Discovery News",
+        "summary": "Isomorphic Labs has $5 billion to prove AI can discover better drugs&nbsp;&nbsp;Drug Discovery News",
+        "categories": [
+          "기술이전"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "Immunai and Crohn’s &amp; Colitis Foundation plan single-cell map of IBD drug response - Drug Discovery &amp; Development",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQalNBVExIbG52MGp5WE1XUmFWb0k5cm9FSjZvU2U1bkFtaEczYlBBTkF2N0lOTEt2X2pVUFhjZW1LRFlWbmY4NXBPc093ZGZtSF9OcFVuRHA2V196VTkxTkQ0aUhVX241akgxU2Y0NzlUU0hrOFhDT3dKSk9rbTlFSjlsWVhaZzBtNFNNSGZqM1IxV25MZ2lRdFY1b1FUREhYUHc?oc=5",
+        "pub_date": "2026-12-18 02:12",
+        "source": "Drug Discovery &amp; Development",
+        "summary": "Immunai and Crohn’s & Colitis Foundation plan single-cell map of IBD drug response&nbsp;&nbsp;Drug Discovery & Development",
+        "categories": [
+          "임상"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "Shares plunge after Vancouver biotech company releases clinical trial data for AI-designed hair loss drug - OregonLive.com",
+        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZUE0X0UyZks1bG5oVHROSGxtbzdMWGdFZHl6enFNRi1lTVlJNmw2dUdYejQ3Y2lEU3FtbXRENVJEdUJFeXZLbXhWZk9RVUhpdWFXR0V6cmozMUxGN0Z3emVrd0szWDVJeGNWMFA0Ujh4eWRJRlZ6cXd2QXRWTERyM3hQa0Q2dDY2bU5lOGZrZ2FqSlhQcVhkT0RYMmVaQmlZMjFwM2tNMEhFLWVGT013eFhTcTdYd3JSUTctRjl0cU5CY2p1UFB2WW13V19yazh1UFhUdDE2c1dhREZ3Vk1PNTNRVVVOajVMbXfSAf4BQVVfeXFMTXo3YlIxSDh0Zm1fTkRVTXRzUWtGXzNhMjlXdk9ncDZnb2huTXFpOXZLenpXS2pneWNXSGNuYkZ3a0lVTFZ4YTdJZFc0NzRWeE4zMExvakdGOUxiWE1JWGVtTVdJaWJDZXZoRGNrNkZ6VFlXZ1BabDQ5T2JUWjFDWk9xOExGMGpRbGtPZmRBVkgzQS05T0xJbmE0NG1udG5QRDFyaUZVVHF1NTN0Wm5YanlwZS02VXlac29rWGhNc1plQ2hVS3h2RkhDM2Fhd2tqOG9ETHA1MlV4b25VaVVQQ2swQ1hWVmU3RGZUNnVmZjBwbVFNakhQU1g1bHNucUE?oc=5",
+        "pub_date": "2026-12-18 01:02",
+        "source": "OregonLive.com",
+        "summary": "Shares plunge after Vancouver biotech company releases clinical trial data for AI-designed hair loss drug&nbsp;&nbsp;OregonLive.com",
+        "categories": [
+          "임상"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "AI drug discovery puts premium on proprietary data (XLV) - Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ2JUNjhTdFNNWDdrazBOWTlWSXpFQ1AyVlRDLVE0SXZXZVAtUDktZjVSWFVnbG5nQXFWRHl2Q1ZwZkI4R1c4aHRpMl9VUTNTbDZRaUtoVk10dWdrTjVySldZS3c0NUxKcFNIMVdoTzlrTHhHQU8xbDFBU3kwVUctcmtUVXhrSURCemFfeGY5YmFQQQ?oc=5",
+        "pub_date": "2026-12-17 23:29",
+        "source": "Seeking Alpha",
+        "summary": "AI drug discovery puts premium on proprietary data (XLV)&nbsp;&nbsp;Seeking Alpha",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "UK Unveils AI Drug-Discovery Award and Council for 100-Day Goal - Unite.AI",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSHRoWGpaV2JqSTZzLXI0bmtuTUROSHRudUZLQl94X3QzVklOS2lNUjh2NjIzdmNNT0VuZHZLMHVyOGZPU3U0bjZQNWNLM3k2ekVYREh5bmlnb2dqMWx4aG9uVHZPQnMwSUQzZGdpbUpEN3Z1X0RwYmpfejBlUkZCSm9zM2RFREJlTnFuLWhB?oc=5",
+        "pub_date": "2026-12-17 23:29",
+        "source": "Unite.AI",
+        "summary": "UK Unveils AI Drug-Discovery Award and Council for 100-Day Goal&nbsp;&nbsp;Unite.AI",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "New medicines could reach patients faster as Prime Minister puts AI to work on drug discovery - GOV.UK",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSkFVNGxfeWNIUmpId3FqOVJPMGhBaEhwNFl3LWZQTHBZdWh4aFVnMXk1WEJpMWV5ellpMGRFa0FweXR4T0pDOHMtLUptRUhMTGNEajdQRm9fR29EZmhodHlLZEhUM3cyWGFEQ3lEUGM4b2diRThqOHpURTZ1SF96QVVaY08zZTh4OGNoZDVjM1Q0TGxEN2YtajdNQTViTXB1ejBhYVVSQkhjVVNmelNCX2dPeU9VZ3p3Z2NaekE1S1V3TV80dkpn?oc=5",
+        "pub_date": "2026-12-17 23:08",
+        "source": "GOV.UK",
+        "summary": "New medicines could reach patients faster as Prime Minister puts AI to work on drug discovery&nbsp;&nbsp;GOV.UK",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "The Compounding Effect: How AI Is Changing the Pace of Discovery - Pfizer",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMEpYa3NUTU5RLVdrWUpHTlRfYlNaSlJSdDVTM25fSnJqV0V2NGhYSWx3c09mVUdpZTZjcXNQdVpQZmlkU1RsNG5Jb1V1Z3U0M2dvY2pOWm5YWmxBVThNalhhV0N0NTVLNXhyT1k0UnVDdnYyUF9sazJMVmZ3QkhXZ2ZFeGZCZnhKbDREOGdKX2RQckFYUTdSNTlBYWNHTmZmbVE?oc=5",
+        "pub_date": "2026-12-17 22:27",
+        "source": "Pfizer",
+        "summary": "The Compounding Effect: How AI Is Changing the Pace of Discovery&nbsp;&nbsp;Pfizer",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "Iambic Achieves Second Preclinical Milestone in AI-driven Collaboration with Takeda, Triggering $4 Million Payment - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRHJiNFdWeng5T2NWUXUydE1TTVZmMHB6R2ZQRWluQ1djOG9uSXc4VzF0Tkw3ZGpmRTBMdE93YTc5YjFaX3RtWEtTZ1Z5ejRSZEFFRUxzSFY4ZXYzQURlaHQtUGpmNk56NnVYNjJycUdNRVhxaFBGMlFuTHZpeFN4X01ESmlyM3lWWmVwbGtXZm9mcUJvNWdqcWtPSUdTcHVVYzBxR0dQNnM?oc=5",
+        "pub_date": "2026-12-17 22:00",
+        "source": "Yahoo Finance",
+        "summary": "Iambic Achieves Second Preclinical Milestone in AI-driven Collaboration with Takeda, Triggering $4 Million Payment&nbsp;&nbsp;Yahoo Finance",
+        "categories": [
+          "임상"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "AI Drug Discovery Startup Valkai Reaches $1.5B Valuation With Backing From Sequoia, Index and a16z - AI Insider",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNa0hHcnBTcGswc1BZYWhUNjFoVkg3bGhiakgycG9neUhxZDFtRkJpVDNVQWk0TUxBS0s2cTZVZlZldUYyUmhLejE5Wjlna1M3Nlo2dVBjYlBhazQ5QXVCM0hrV1pPVVlFRHFNS0IwZ1I4MVlacm1zOTJtdEJUb0hsREJqMFNDN3FSLTFtQjVtOUlNV1dtTDJZd1RRUFlxMnh6cDhleFNpa1dFcUZnNzcyU3BzVHBUSzU3RGpFVTEzc1FpaFFFVUdQVVl0dnRxVGs?oc=5",
+        "pub_date": "2026-12-17 19:05",
+        "source": "AI Insider",
+        "summary": "AI Drug Discovery Startup Valkai Reaches $1.5B Valuation With Backing From Sequoia, Index and a16z&nbsp;&nbsp;AI Insider",
+        "categories": [
+          "임상"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "From lab to laptop: Inside AstraZeneca’s AI transformation - Microsoft UK Stories",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRFF3TXBGVTRzSXRrTzRLaFZkaEVrc21Pb2xsRC15WnFFQkZKZW5XMnZYdDgxTFBtYXVqMDl6aGVZUG5BRnlqOXdMa1VhWjhVNjh2NGZiRFppNlVJRDgzakkzZ214NDZ6aUkwdEtaaFJsN2I3c3l5bDBJaUk2R01XeFdaNXVmWHVQYWlGaXFyOVFfc1VMaWZWS3Y1ZGEtQWM?oc=5",
+        "pub_date": "2026-12-17 16:43",
+        "source": "Microsoft UK Stories",
+        "summary": "From lab to laptop: Inside AstraZeneca’s AI transformation&nbsp;&nbsp;Microsoft UK Stories",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "Open Quantum Design and NYB.AI Partner to Accelerate Drug Discovery Using Canadian Quantum Technology and Singaporean AI - Business Wire",
+        "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPR2g1S3haamY0UGhwOW1lRnNpTkJ4QzVMREF4N0pjTk5ieUhpa0VOb1JvSEcwaGQxaG1JWGJuWnV3UWdzY0NSNEF6TmJvWXBmbkIyZ1BZMy1yNnFraVJLSGlvU1ZYc3NoTlgtWk5DQUcyajhmZzNfeDR3LXkwbXNmNm5NOW4wd1VnaGlZcGtybEpHcXgtNTZtaTdjeGg0UnZRQnVjdWExNUtMMjJEZDhxOWI5Z3RPWXp3UnJwSWRFdjdrbDJjT1JmVXFkT1RfN3BTeExlUTJ1X0pHRGMwekNUUkxnbW1HVVprbHA0NVc1clJjZ0dUTDRVMHNWdHZ0QkYzV2FBSndrZkQ?oc=5",
+        "pub_date": "2026-12-17 15:17",
+        "source": "Business Wire",
+        "summary": "Open Quantum Design and NYB.AI Partner to Accelerate Drug Discovery Using Canadian Quantum Technology and Singaporean AI&nbsp;&nbsp;Business Wire",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "Chinese AI drug firm XtalPi takes lab platform to S Korea - Tech in Asia",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNVkyYU5mOGplWWV5Mm90cERHc1NmR3hNdzBLY1NJSzAtMzlkYTgyVjUtSFNGMlhUNWl3ZEJZbktpRkhnUkdwM0pzM3RZQmktMVlySFJ0VDlFS0o3Q3FmUFBxOGQ2bHZWa2FybXpBR2J2UjNkUjZJeGlVUkpVX2piQWdqbXRYVGtQa3YwMA?oc=5",
+        "pub_date": "2026-12-17 09:34",
+        "source": "Tech in Asia",
+        "summary": "Chinese AI drug firm XtalPi takes lab platform to S Korea&nbsp;&nbsp;Tech in Asia",
+        "categories": [
+          "AI플랫폼"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "Terray Announces $157 Million Oversubscribed Series C Financing to Advance Agentic AI-Empowered Small Molecule Drug Discovery - BioSpace",
+        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQM3M0MlRMRUlpc1NacTR1UngzcS1qc1kzTUNHOXFQNnNocFBVcDVmSHhfTDlldFhJaFNYT1RUSFNmYWpTbUkwU2U3MGp4bGdYQlMtR1pCWHU0djRhdnZUdXlfYndDNExyb3JLbHVSd05BSHE4RWlEekJrZXROWlR1V0phanJQekpMQUdHUm02dVlxZ0tiT3RyVmdMdGY2cDhsam9Jd0tUeDRreDdkMUVsSEJzVkd0QzEtZUNWM1ZvZWlTQ1JXanpHS3JpaTd1X29uYmJNMmRMRWlhSWpyaWl0Z0RHd3FXcTNjTmZnWHM2bGg3UzNlZzNZ?oc=5",
+        "pub_date": "2026-12-17 02:08",
+        "source": "BioSpace",
+        "summary": "Terray Announces $157 Million Oversubscribed Series C Financing to Advance Agentic AI-Empowered Small Molecule Drug Discovery&nbsp;&nbsp;BioSpace",
+        "categories": [
+          "투자"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "AI system allows hospitals to share data on drug repurposing studies - Penn Medicine",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRG9LM1hRYjNSallhdHhoMjNCSmlaSDQ4QzBSSUNoa0JXeFVQblZCSktkR0Y5OGhoNkJQRUl1bkdKOGduOWVCZ3NPdFVXLTkyOUE0anNWblN3cy1lZ1FoNG51YTBhMnppOG9neWc4bWZybE5kS3ZQNUo2NVJlWXVrVXc3Z0x5b2JwYWs0?oc=5",
+        "pub_date": "2026-12-17 01:23",
+        "source": "Penn Medicine",
+        "summary": "AI system allows hospitals to share data on drug repurposing studies&nbsp;&nbsp;Penn Medicine",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "Has AI Sped Up Drug Discovery? What AlphaFold2 Changed—and What It Didn’t - UC Berkeley Haas News",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM1NFUzBEN2N5SDFhMWVUTUp4OWNZck9TU1V6Z2k2NE5ZRVJrMXVOTVZmaXJmRFFrdmFrX1A4cWdUV2VEb0Y4MGhjNFA0T0cyWGJwRm1GN1JJVU1yTkhidUUzWm5rbDlEVFZGbGpmOFp4S3FsNXN5S0R0bEJZallDcWJ5VVhJaERzakQ0U3Q2aXVadw?oc=5",
+        "pub_date": "2026-12-16 17:16",
+        "source": "UC Berkeley Haas News",
+        "summary": "Has AI Sped Up Drug Discovery? What AlphaFold2 Changed—and What It Didn’t&nbsp;&nbsp;UC Berkeley Haas News",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      },
+      {
+        "title": "Tracking Cathie Wood: A Major Absci Add for AI Drug Discovery, NVIDIA Trimmed to Rebalance AI Compute Exposure - Moomoo",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc01Dbm4xY3EzRUhXYXQ3TFdBdGFubVlVMlNaM0V0NDBCYlNFV3NDNUo0c3g1OXNUQzVXeEp6WjFVNkhramtZbllSLTFRcnc3OGlwTXhQSUMtQWdwQTJIT0Mxa0ZYbEcyOG9TMUwtelczUUhublNYUktqNnRlV3ZVN1hjRmJWWU05STUyMFZUZW42NTNhTVE1ZHh6Y05aTnRUS0twWVg5NA?oc=5",
+        "pub_date": "2026-12-16 16:17",
+        "source": "Moomoo",
+        "summary": "Tracking Cathie Wood: A Major Absci Add for AI Drug Discovery, NVIDIA Trimmed to Rebalance AI Compute Exposure&nbsp;&nbsp;Moomoo",
+        "categories": [
+          "일반"
+        ],
+        "source_count": 1
+      }
+    ]
   }
 }
