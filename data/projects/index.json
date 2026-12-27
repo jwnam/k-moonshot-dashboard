@@ -1,6 +1,6 @@
 {
     "note": "K-문샷 AI신약 미션 연계사업 현황 — 출처: Google Drive /사업관리/ 내 사업별 '마일스톤·성과관리 양식' docx. 예산·기간·사업구분은 제1회 운영위(2026-09-29) 안건2 붙임3 기준. 매월 1일 동기화.",
-    "last_synced": "2026-12-26",
+    "last_synced": "2026-12-27",
     "budget_unit": "백만원(국비)",
     "legend": {
         "green": "마일스톤 일정대로 진행",
@@ -187,8 +187,9 @@
                     "org": null,
                     "pi": null,
                     "light": "pending",
-                    "detail": false,
-                    "drive_folder_id": null
+                    "detail": true,
+                    "drive_folder_id": null,
+                    "last_synced": "2026-12-27"
                 },
                 {
                     "id": "p-rna-structure",
@@ -260,8 +261,9 @@
                     "org": null,
                     "pi": null,
                     "light": "pending",
-                    "detail": false,
-                    "drive_folder_id": null
+                    "detail": true,
+                    "drive_folder_id": null,
+                    "last_synced": "2026-12-27"
                 },
                 {
                     "id": "p-smart-preclinical",
@@ -317,9 +319,10 @@
                     "b26": null,
                     "b27": 4100,
                     "light": "pending",
-                    "detail": false,
+                    "detail": true,
                     "drive_folder_id": "17GPgUizEFTszSqvmn7BSTAoxHiFsIsFl",
-                    "category": "협력사업현황"
+                    "category": "협력사업현황",
+                    "last_synced": "2026-12-27"
                 },
                 {
                     "id": "p-del-platform",
@@ -403,8 +406,9 @@
                     "org": null,
                     "pi": null,
                     "light": "pending",
-                    "detail": false,
-                    "drive_folder_id": null
+                    "detail": true,
+                    "drive_folder_id": null,
+                    "last_synced": "2026-12-27"
                 },
                 {
                     "id": "p-nanopore-undruggable",
@@ -448,7 +452,7 @@
                     "light": "pending",
                     "detail": true,
                     "drive_folder_id": null,
-                    "last_synced": "2026-12-26"
+                    "last_synced": "2026-12-27"
                 },
                 {
                     "id": "p-microbiome",
