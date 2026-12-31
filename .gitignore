@@ -5,3 +5,5 @@
 *.swo
 *~
 .DS_Store
+.sync_spec.md
+.rfp_cache/

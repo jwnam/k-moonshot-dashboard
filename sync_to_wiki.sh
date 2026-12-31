@@ -29,13 +29,25 @@ fi
 echo "[sync] 파일 미러 완료 ($(date '+%F %T'))"
 
 # ② wiki docs 커밋·푸시 (best-effort — 실패해도 훅 중단 안 함)
+# rebase 실패 가드: 깨진 상태(detached HEAD / 진행중 rebase)면 아무것도 커밋하지 않고 중단.
+#                   pull --rebase 실패 시 rebase --abort 로 되돌리고 push 생략(수동 병합 유도).
 {
-  git -C "$WIKI" add docs/
-  if ! git -C "$WIKI" diff --cached --quiet; then
-    git -C "$WIKI" commit -q -m "sync: 대시보드 미러 (canonical→docs) $(date '+%F %T')"
-    git -C "$WIKI" pull --rebase --autostash origin main || true
-    git -C "$WIKI" push origin main && echo "[sync] wiki docs 푸시 완료"
+  if [ -d "$WIKI/.git/rebase-merge" ] || [ -d "$WIKI/.git/rebase-apply" ]; then
+    echo "[sync] ⚠️ 진행중인 rebase 감지 — 동기화 중단(수동 확인 필요)"
+  elif ! git -C "$WIKI" symbolic-ref -q HEAD >/dev/null; then
+    echo "[sync] ⚠️ detached HEAD 감지 — 동기화 중단(수동 확인 필요)"
   else
-    echo "[sync] wiki docs 변경 없음"
+    git -C "$WIKI" add docs/
+    if ! git -C "$WIKI" diff --cached --quiet; then
+      git -C "$WIKI" commit -q -m "sync: 대시보드 미러 (canonical→docs) $(date '+%F %T')"
+      if git -C "$WIKI" pull --rebase --autostash origin main; then
+        git -C "$WIKI" push origin main && echo "[sync] wiki docs 푸시 완료"
+      else
+        git -C "$WIKI" rebase --abort 2>/dev/null || true
+        echo "[sync] ⚠️ rebase 충돌 — abort 후 push 생략(수동 병합 필요)"
+      fi
+    else
+      echo "[sync] wiki docs 변경 없음"
+    fi
   fi
 } || echo "[sync] wiki 커밋/푸시 스킵(오류 무시)"
