@@ -12,6 +12,19 @@ DST="$WIKI/docs"
 
 [ -d "$DST" ] || { echo "[sync] 대상 없음: $DST"; exit 0; }
 
+# ⓪ 갱신날짜 자동 스탬프 — 대시보드 업데이트(=동기화)마다 meta.updated_at 을 오늘 날짜로 갱신
+#    (포맷 보존: updated_at 값만 교체)
+TODAY="$(date '+%Y-%m-%d')"
+/usr/bin/python3 - "$SRC/data/dashboard.json" "$TODAY" <<'PY' || true
+import re, sys
+path, today = sys.argv[1], sys.argv[2]
+s = open(path, encoding="utf-8").read()
+s2 = re.sub(r'("updated_at"\s*:\s*")[^"]*(")', r'\g<1>%s\g<2>' % today, s, count=1)
+if s2 != s:
+    open(path, "w", encoding="utf-8").write(s2)
+    print("[sync] 갱신날짜 스탬프: %s" % today)
+PY
+
 # ① 파일 미러
 cp "$SRC/index.html" "$DST/index.html"
 mkdir -p "$DST/data"
