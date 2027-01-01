@@ -214,27 +214,725 @@
     {
       "task_name": "셀룰러스페이스 KIST",
       "overview": {
-        "lead_org": null,
-        "pi": null,
+        "lead_org": "한국과학기술연구원",
+        "pi": "정철현",
         "co_pi": null,
-        "period_raw": null,
-        "period_start": null,
-        "period_end": null,
-        "budget_total_mw": null,
+        "period_raw": "2026.04.01 ~ 2030.12.31",
+        "period_start": "2026-04-01",
+        "period_end": "2030-12-31",
+        "budget_total_mw": 7600,
         "budget_26_mw": null,
         "budget_27_mw": null,
-        "objective": null,
-        "research_content": null,
+        "objective": "세포·조직 수준 생체 상호작용을 포괄하는 시공간 고해상도-다차원 멀티모달 데이터 기반 세계 최고 수준 세포/세포-세포/세포-조직 기전 탐구용 파운데이션 모델 개발 및 실증.",
+        "research_content": "뇌 조직 시공간 문맥 통합 이해 뇌 특화 CellularSpace FM \"PRISM-Brain\" 개발, 한국인 맞춤 임상 데이터로 뇌 질환 기전 규명·정밀의료 실증. (1) H&E WSI·공간전사체·공간단백질체·단일세포 전사체·EEG 포괄 뇌 특화 멀티모달 데이터레이크·고밀도 학습 데이터셋 구축, (2) Plex-Space 통합기술·PRISM-Brain 아키텍처로 H&E만으로 공간오믹스 복원 가상검사(Virtual Assay) 기반, (3) 인과추론 프레임워크 내재화로 교란 통제·설명가능 기전 모델, (4) 응용 AI·CellularSpace Orchestrator로 뇌 질환 예후 예측·정밀의료 실증.",
         "mission_relevance": "K-문샷 AI신약 미션 ❶-1 멀티모달-멀티스케일 인체수준 FM 모델 구축 관련 사업 — 공개데이터 확보와 세포-공간축 수준의 멀티모달 FM 구축·실증",
         "emails": []
       },
-      "milestones": [],
+      "milestones": [
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 2,
+          "no": "1-2-1",
+          "title": "뇌 특화 멀티모달 데이터 확보",
+          "criteria": "데이터 종류·수량·메타데이터 현황 정리",
+          "status": "●",
+          "status_text": "달성",
+          "due": "2026-06-30"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 3,
+          "no": "1-3-1",
+          "title": "병리 이미지-공간전사체 정합 및 QC",
+          "criteria": "Visium 등록 오차 ≤25μm 목표",
+          "status": "●",
+          "status_text": "달성",
+          "due": "2026-09-30"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 3,
+          "no": "1-3-2",
+          "title": "Image/Gene 인코더 설계·학습",
+          "criteria": "Linear-probe AUC·PCC·마스킹 복원 지표",
+          "status": "●",
+          "status_text": "달성",
+          "due": "2026-09-30"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 4,
+          "no": "1-4-1",
+          "title": "H&E–ST 기준 모델 재현·성능 평가",
+          "criteria": "공개 Baseline 재현; HEST-1k 뇌 HVG 100, 5-fold PCC ≥0.30",
+          "status": "●",
+          "status_text": "달성",
+          "due": "2026-12-31"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 4,
+          "no": "1-4-2",
+          "title": "환자 뇌 조직 데이터 확보",
+          "criteria": "H&E/mIF 이미지·판독문 100건 이상",
+          "status": "●",
+          "status_text": "달성",
+          "due": "2026-12-31"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 4,
+          "no": "1-4-3",
+          "title": "병리-공간오믹스 연계 기전 분석",
+          "criteria": "전사체·단백체 후보군 정의·배치효과 비교",
+          "status": "●",
+          "status_text": "달성",
+          "due": "2026-12-31"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 1,
+          "no": "2-1-1",
+          "title": "1차 Paired 실험 데이터 구축",
+          "criteria": "1차 Paired 실험 데이터 구축",
+          "status": null,
+          "status_text": "",
+          "due": "2027-03-31"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 1,
+          "no": "2-1-2",
+          "title": "공통 잠재공간 설계(d≈512)",
+          "criteria": "공통 잠재공간 설계(d≈512)",
+          "status": null,
+          "status_text": "",
+          "due": "2027-03-31"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 2,
+          "no": "2-2-1",
+          "title": "세포 상호작용 분석·가설 도출",
+          "criteria": "세포 상호작용 분석·가설 도출",
+          "status": null,
+          "status_text": "",
+          "due": "2027-06-30"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 2,
+          "no": "2-2-2",
+          "title": "멀티모달 임베딩 정렬",
+          "criteria": "멀티모달 임베딩 정렬",
+          "status": null,
+          "status_text": "",
+          "due": "2027-06-30"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 3,
+          "no": "2-3-1",
+          "title": "H&E 연속 절편 3차원 재구성",
+          "criteria": "H&E 연속 절편 3차원 재구성",
+          "status": null,
+          "status_text": "",
+          "due": "2027-09-30"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 4,
+          "no": "2-4-1",
+          "title": "PRISM-Brain Core 통합 성능평가",
+          "criteria": "PRISM-Brain Core 통합 성능평가",
+          "status": null,
+          "status_text": "",
+          "due": "2027-12-31"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 4,
+          "no": "2-4-2",
+          "title": "환자 뇌 조직·판독문 추가(누적 200건↑)",
+          "criteria": "환자 뇌 조직·판독문 추가(누적 200건↑)",
+          "status": null,
+          "status_text": "",
+          "due": "2027-12-31"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 4,
+          "no": "2-4-3",
+          "title": "EEG/SEEG 데이터 확보",
+          "criteria": "EEG/SEEG 데이터 확보",
+          "status": null,
+          "status_text": "",
+          "due": "2027-12-31"
+        },
+        {
+          "year": 3,
+          "year_label": "2028",
+          "quarter": 1,
+          "no": "3-1-1",
+          "title": "2차 고해상도 실험 데이터 생산",
+          "criteria": "2차 고해상도 실험 데이터 생산",
+          "status": null,
+          "status_text": "",
+          "due": "2028-03-31"
+        },
+        {
+          "year": 3,
+          "year_label": "2028",
+          "quarter": 1,
+          "no": "3-1-2",
+          "title": "PRISM-Brain v1.0 통합",
+          "criteria": "PRISM-Brain v1.0 통합",
+          "status": null,
+          "status_text": "",
+          "due": "2028-03-31"
+        },
+        {
+          "year": 3,
+          "year_label": "2028",
+          "quarter": 2,
+          "no": "3-2-1",
+          "title": "전향적 인체유래물 수집",
+          "criteria": "전향적 인체유래물 수집",
+          "status": null,
+          "status_text": "",
+          "due": "2028-06-30"
+        },
+        {
+          "year": 3,
+          "year_label": "2028",
+          "quarter": 3,
+          "no": "3-3-1",
+          "title": "다세포 상호작용 해석 모델",
+          "criteria": "다세포 상호작용 해석 모델",
+          "status": null,
+          "status_text": "",
+          "due": "2028-09-30"
+        },
+        {
+          "year": 3,
+          "year_label": "2028",
+          "quarter": 3,
+          "no": "3-3-2",
+          "title": "공간단백질체 예측 모델 확장",
+          "criteria": "공간단백질체 예측 모델 확장",
+          "status": null,
+          "status_text": "",
+          "due": "2028-09-30"
+        },
+        {
+          "year": 3,
+          "year_label": "2028",
+          "quarter": 4,
+          "no": "3-4-1",
+          "title": "v1.0 벤치마크·특화 튜닝",
+          "criteria": "v1.0 벤치마크·특화 튜닝",
+          "status": null,
+          "status_text": "",
+          "due": "2028-12-31"
+        },
+        {
+          "year": 3,
+          "year_label": "2028",
+          "quarter": 4,
+          "no": "3-4-2",
+          "title": "독립 환자 조직 검증·릴리즈",
+          "criteria": "독립 환자 조직 검증·릴리즈",
+          "status": null,
+          "status_text": "",
+          "due": "2028-12-31"
+        },
+        {
+          "year": 4,
+          "year_label": "2029",
+          "quarter": 1,
+          "no": "4-1-1",
+          "title": "Wet-lab 교차검증",
+          "criteria": "Wet-lab 교차검증",
+          "status": null,
+          "status_text": "",
+          "due": "2029-03-31"
+        },
+        {
+          "year": 4,
+          "year_label": "2029",
+          "quarter": 1,
+          "no": "4-1-2",
+          "title": "EEG–H&E 통합 학습",
+          "criteria": "EEG–H&E 통합 학습",
+          "status": null,
+          "status_text": "",
+          "due": "2029-03-31"
+        },
+        {
+          "year": 4,
+          "year_label": "2029",
+          "quarter": 2,
+          "no": "4-2-1",
+          "title": "배치효과·부적합성 검증",
+          "criteria": "배치효과·부적합성 검증",
+          "status": null,
+          "status_text": "",
+          "due": "2029-06-30"
+        },
+        {
+          "year": 4,
+          "year_label": "2029",
+          "quarter": 2,
+          "no": "4-2-2",
+          "title": "단백질 언어모델 연계",
+          "criteria": "단백질 언어모델 연계",
+          "status": null,
+          "status_text": "",
+          "due": "2029-06-30"
+        },
+        {
+          "year": 4,
+          "year_label": "2029",
+          "quarter": 3,
+          "no": "4-3-1",
+          "title": "핵심 기전 실험 검증",
+          "criteria": "핵심 기전 실험 검증",
+          "status": null,
+          "status_text": "",
+          "due": "2029-09-30"
+        },
+        {
+          "year": 4,
+          "year_label": "2029",
+          "quarter": 3,
+          "no": "4-3-2",
+          "title": "종간 전이학습·이식성",
+          "criteria": "종간 전이학습·이식성",
+          "status": null,
+          "status_text": "",
+          "due": "2029-09-30"
+        },
+        {
+          "year": 4,
+          "year_label": "2029",
+          "quarter": 4,
+          "no": "4-4-1",
+          "title": "Virtual Assay·임상 워크플로 검증",
+          "criteria": "Virtual Assay·임상 워크플로 검증",
+          "status": null,
+          "status_text": "",
+          "due": "2029-12-31"
+        },
+        {
+          "year": 4,
+          "year_label": "2029",
+          "quarter": 4,
+          "no": "4-4-2",
+          "title": "재발 여부·위치 분석",
+          "criteria": "재발 여부·위치 분석",
+          "status": null,
+          "status_text": "",
+          "due": "2029-12-31"
+        },
+        {
+          "year": 4,
+          "year_label": "2029",
+          "quarter": 4,
+          "no": "4-4-3",
+          "title": "실험 교차검증 기반 모델 보정",
+          "criteria": "실험 교차검증 기반 모델 보정",
+          "status": null,
+          "status_text": "",
+          "due": "2029-12-31"
+        },
+        {
+          "year": 5,
+          "year_label": "2030",
+          "quarter": 1,
+          "no": "5-1-1",
+          "title": "3D 뇌 조직·분자 지도 복원·침윤 경로",
+          "criteria": "3D 뇌 조직·분자 지도 복원·침윤 경로",
+          "status": null,
+          "status_text": "",
+          "due": "2030-03-31"
+        },
+        {
+          "year": 5,
+          "year_label": "2030",
+          "quarter": 1,
+          "no": "5-1-2",
+          "title": "통합 PoC 성능 검증",
+          "criteria": "통합 PoC 성능 검증",
+          "status": null,
+          "status_text": "",
+          "due": "2030-03-31"
+        },
+        {
+          "year": 5,
+          "year_label": "2030",
+          "quarter": 2,
+          "no": "5-2-1",
+          "title": "H&E 기반 잔여 종양·분자 아형 추론",
+          "criteria": "H&E 기반 잔여 종양·분자 아형 추론",
+          "status": null,
+          "status_text": "",
+          "due": "2030-06-30"
+        },
+        {
+          "year": 5,
+          "year_label": "2030",
+          "quarter": 2,
+          "no": "5-2-2",
+          "title": "약물 반응성·예후 예측",
+          "criteria": "약물 반응성·예후 예측",
+          "status": null,
+          "status_text": "",
+          "due": "2030-06-30"
+        },
+        {
+          "year": 5,
+          "year_label": "2030",
+          "quarter": 3,
+          "no": "5-3-1",
+          "title": "EEG 기반 가상 생검 실증",
+          "criteria": "EEG 기반 가상 생검 실증",
+          "status": null,
+          "status_text": "",
+          "due": "2030-09-30"
+        },
+        {
+          "year": 5,
+          "year_label": "2030",
+          "quarter": 3,
+          "no": "5-3-2",
+          "title": "성능하락 탐지·자동 재학습",
+          "criteria": "성능하락 탐지·자동 재학습",
+          "status": null,
+          "status_text": "",
+          "due": "2030-09-30"
+        },
+        {
+          "year": 5,
+          "year_label": "2030",
+          "quarter": 4,
+          "no": "5-4-1",
+          "title": "최종 임상 예후 독립 검증",
+          "criteria": "최종 임상 예후 독립 검증",
+          "status": null,
+          "status_text": "",
+          "due": "2030-12-31"
+        },
+        {
+          "year": 5,
+          "year_label": "2030",
+          "quarter": 4,
+          "no": "5-4-2",
+          "title": "통합 모델 최종 실증·공개(임상응용 AI 2종↑)",
+          "criteria": "통합 모델 최종 실증·공개(임상응용 AI 2종↑)",
+          "status": null,
+          "status_text": "",
+          "due": "2030-12-31"
+        }
+      ],
       "outcomes": {
-        "data": [],
-        "ai_model": [],
+        "data": [
+          {
+            "no": 1,
+            "name": "Visium",
+            "type": "공간전사체",
+            "target": "301명",
+            "expected": "2026.12",
+            "current": "134명·345절편"
+          },
+          {
+            "no": 2,
+            "name": "Stereo-seq",
+            "type": "공간전사체",
+            "target": "44명",
+            "expected": "2026.12",
+            "current": "12명·12칩 + 5명·44절편"
+          },
+          {
+            "no": 3,
+            "name": "GeoMx DSP",
+            "type": "공간전사체",
+            "target": "8명",
+            "expected": "2026.12",
+            "current": "4명·5장·252 AOI(18,677 유전자)"
+          },
+          {
+            "no": 4,
+            "name": "Xenium",
+            "type": "이미지 기반 공간전사체",
+            "target": "54명",
+            "expected": "2026.12",
+            "current": "71명 + 도너 미상 5절편 + SNU 5샘플"
+          },
+          {
+            "no": 5,
+            "name": "MERFISH",
+            "type": "이미지 기반 공간전사체",
+            "target": "21명",
+            "expected": "2026.12",
+            "current": "4명"
+          },
+          {
+            "no": 6,
+            "name": "MIBI-TOF",
+            "type": "공간단백질체",
+            "target": "677명",
+            "expected": "2026.12",
+            "current": "코어 이미지 1,531장"
+          },
+          {
+            "no": 7,
+            "name": "GBM CODEX",
+            "type": "공간단백질체",
+            "target": "12샘플·이미지 18장",
+            "expected": "2026.12",
+            "current": "CODEX 총 53샘플"
+          },
+          {
+            "no": 8,
+            "name": "Xenium + Protein",
+            "type": "멀티오믹스",
+            "target": "2명",
+            "expected": "2026.12",
+            "current": "1건"
+          },
+          {
+            "no": 9,
+            "name": "scRNA/snRNA-seq",
+            "type": "단일세포·단일핵 전사체",
+            "target": "220샘플↑·300만 세포↑",
+            "expected": "2026.12",
+            "current": "SEA-AD 84명·8,641,342핵"
+          },
+          {
+            "no": 10,
+            "name": "학습용 뇌 H&E WSI",
+            "type": "병리 영상",
+            "target": "학습 데이터 구축",
+            "expected": "2026.12",
+            "current": "정제 WSI 3,480장·타일 3,085만 개"
+          },
+          {
+            "no": 11,
+            "name": "뇌 6부위 H&E–ST 벤치마크",
+            "type": "병리영상–공간전사체 Paired",
+            "target": "평가 데이터셋 구축",
+            "expected": "2026.12",
+            "current": "6부위·163절편·448,597 spot"
+          },
+          {
+            "no": 12,
+            "name": "환자 뇌 조직 영상·판독문",
+            "type": "임상 H&E/mIF·판독문",
+            "target": "100건↑(2026); 누적 200건↑(2027)",
+            "expected": "2026.12/2027.12",
+            "current": "183례·WSI 560장 확정; IRB/DRB 진행 중"
+          },
+          {
+            "no": 13,
+            "name": "독립 검증용 환자 뇌 조직",
+            "type": "미학습 환자 조직·공간오믹스",
+            "target": "10건↑",
+            "expected": "2028.12",
+            "current": "확보 예정"
+          },
+          {
+            "no": 14,
+            "name": "환자 재발 분석 코호트",
+            "type": "임상 예후·재발 위치",
+            "target": "학습 환자 50건↑ 분석",
+            "expected": "2029.12",
+            "current": "분석 예정"
+          },
+          {
+            "no": 15,
+            "name": "최종 독립 검증용 환자 조직",
+            "type": "미학습 환자 뇌 조직·예후",
+            "target": "10건↑·예후 분석",
+            "expected": "2030.12",
+            "current": "확보·분석 예정"
+          },
+          {
+            "no": 16,
+            "name": "가상 생검 블라인드 코호트",
+            "type": "수술 전 EEG/SEEG·실측 오믹스",
+            "target": "미학습 환자 10명↑",
+            "expected": "2030.12",
+            "current": "실증 예정"
+          }
+        ],
+        "ai_model": [
+          {
+            "no": 1,
+            "name": "Image Encoder(DINO·JEPA·H-optimus-0)",
+            "function": "뇌 조직 이미지 특징 추출",
+            "target": "피질층 Linear-probe AUROC 0.8819(7종 학습·27종 입력 비교)",
+            "expected": "2026.12",
+            "status": "검증"
+          },
+          {
+            "no": 2,
+            "name": "Gene Encoder(scGPT 연계)",
+            "function": "유전자·세포 발현 표현 학습",
+            "target": "마스킹 복원 PCC 0.2772",
+            "expected": "2026.12",
+            "status": "검증"
+          },
+          {
+            "no": 3,
+            "name": "H&E–ST 정렬 모델",
+            "function": "병리 영상–공간발현 정렬·검색",
+            "target": "등록 오차 ≤25μm(94/97건 매핑), Recall@10 0.00690",
+            "expected": "2026.12",
+            "status": "검증"
+          },
+          {
+            "no": 4,
+            "name": "H&E–ST 발현 예측 모델",
+            "function": "H&E 영상 기반 유전자 발현 예측",
+            "target": "HEST-1k 뇌 공식 PCC 0.3306(목표 0.30), CP10K 0.2766",
+            "expected": "2026.12",
+            "status": "검증"
+          },
+          {
+            "no": 5,
+            "name": "PRISM-Brain Core(Plex-Space)",
+            "function": "이종 모달리티 공통 잠재공간 정렬·발현 예측",
+            "target": "d≈512; HEST-1k PCC 0.38 목표(차년)",
+            "expected": "2027.12",
+            "status": "기획"
+          },
+          {
+            "no": 6,
+            "name": "세포 상호작용 해석 모델",
+            "function": "세포 간 상호작용·조절 네트워크 분석",
+            "target": "공간 패턴·상관·기전 가설",
+            "expected": "2027.12/2028.12",
+            "status": "기획"
+          },
+          {
+            "no": 7,
+            "name": "뇌종양 분자 아형 예측 모델",
+            "function": "H&E 기반 분자 아형 분류",
+            "target": "AUROC 0.80 목표(차년)",
+            "expected": "2027.12/2030.12",
+            "status": "기획"
+          },
+          {
+            "no": 8,
+            "name": "PRISM-Brain v1.0",
+            "function": "뇌 특화 멀티모달 통합 분석",
+            "target": "BLEEP 대비 Δ≥0; 5-fold CV; 외부기관 저하율",
+            "expected": "2028.12",
+            "status": "기획"
+          },
+          {
+            "no": 9,
+            "name": "공간단백질체 예측 모델",
+            "function": "조직 이미지 기반 공간단백질 채널 복원",
+            "target": "채널별 MAE·R²",
+            "expected": "2028.12",
+            "status": "기획"
+          },
+          {
+            "no": 10,
+            "name": "Virtual Assay·기전 해석 모델",
+            "function": "가상 공간오믹스 복원·실험 검증",
+            "target": "Spearman ρ·Visual Turing Test·종간 유지율",
+            "expected": "2029.12",
+            "status": "기획"
+          },
+          {
+            "no": 11,
+            "name": "3D Virtual Molecular Map",
+            "function": "3차원 뇌 조직 발현 지도·침윤 경로 추론",
+            "target": "5,000개 유전자 3D 복셀 발현 추론",
+            "expected": "2030.12",
+            "status": "기획"
+          },
+          {
+            "no": 12,
+            "name": "EEG Virtual Biopsy",
+            "function": "EEG 기반 가상 생검·분자 지도 예측",
+            "target": "독립 환자 10명↑·PCC·실측 일치도",
+            "expected": "2030.12",
+            "status": "기획"
+          },
+          {
+            "no": 13,
+            "name": "질환별 예후·약물 반응 예측 모델",
+            "function": "임상 예후·치료 반응 예측",
+            "target": "미학습 뇌 조직 10건↑·예후 검증",
+            "expected": "2030.12",
+            "status": "기획"
+          },
+          {
+            "no": 14,
+            "name": "VLM 병리 판독 모델",
+            "function": "자동 판독 리포트 생성",
+            "target": "리포트 생성·검증",
+            "expected": "2030.12",
+            "status": "기획"
+          },
+          {
+            "no": 15,
+            "name": "PRISM-Brain 통합 모델 / CellularSpace Orchestrator",
+            "function": "통합 추론·임상응용·성능 모니터링",
+            "target": "임상응용 AI 2종↑; 성능하락 탐지 AUROC·재학습 Precision",
+            "expected": "2030.12",
+            "status": "기획"
+          }
+        ],
         "drug": []
       },
-      "progress_log": [],
+      "progress_log": [
+        {
+          "date": "2026.06.30",
+          "author": "정철현",
+          "milestone": "1-2-1",
+          "result": "Visium 345절편·Stereo-seq 12칩/44절편·GeoMx DSP 252 AOI·MIBI-TOF 1,531 코어 이미지 등 뇌 특화 멀티모달 데이터 확보 현황 정리. 학습용 뇌 병리 이미지 3,480장·약 3,085만 개 타일 구축.",
+          "type": "현황"
+        },
+        {
+          "date": "2026.09.30",
+          "author": "정무교",
+          "milestone": "1-3-1",
+          "result": "병리 영상 기준점 기반 Visium 좌표 정합 파이프라인·자동화 QC Gate·학습 입력 페어 생성기 구축. 합성 Visium 5개 조건별 20장(총 100장) 검증 결과 모든 슬라이드 스팟 95%↑가 등록 오차 25μm 이하(기준 미충족 0장).",
+          "type": "결과"
+        },
+        {
+          "date": "2026.11.04",
+          "author": "이유진",
+          "milestone": "1-4-2",
+          "result": "고려대 안암병원 뇌종양·뇌전증 환자 임상 데이터 확보 추진. 183례·H&E 병리 560장 확보 대상 선별·증례별 판독문 연계. IRB 시정승인 보완·데이터 반출 절차 추진.",
+          "type": "현황"
+        },
+        {
+          "date": "2026.11.19",
+          "author": "정철현",
+          "milestone": "1-4-3",
+          "result": "병리 이미지–공간전사체 연계 분석으로 전체 26,830개 유전자 중 PCC 0.3 초과 484개 후보군 도출. MBP(0.69)·PLP1(0.68)·SNAP25(0.63) 발현 예측 성능 확인.",
+          "type": "결과"
+        }
+      ],
       "needs": {
         "difficulties": "",
         "data_needs": "",
@@ -303,8 +1001,8 @@
       },
       "check_history": [],
       "source_doc": {
-        "last_synced": "2026-12-19",
-        "source_note": "미션 관련성 반영 (개요·마일스톤 작성 전)"
+        "last_synced": "2027-01-02",
+        "source_note": "성과관리 양식 반영(셀룰러스페이스 KIST/정철현, 2026-12-29)"
       }
     },
     {

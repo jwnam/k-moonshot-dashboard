@@ -22,27 +22,605 @@
     {
       "task_name": "데이터생산 중앙대",
       "overview": {
-        "lead_org": null,
-        "pi": null,
+        "lead_org": "중앙대학교",
+        "pi": "김학균",
         "co_pi": null,
-        "period_raw": null,
-        "period_start": null,
+        "period_raw": "2026.04 ~ 2028",
+        "period_start": "2026-04-01",
         "period_end": null,
         "budget_total_mw": null,
         "budget_26_mw": null,
         "budget_27_mw": null,
-        "objective": null,
-        "research_content": null,
+        "objective": "RNA 2차 구조 기반 차세대 RNA 치료제 개발을 위해 복합 RNA 2차 구조(Quadruplex·Triplehelix·Pseudoknot·Hammerhead 등)를 예측·설계하는 세계 최고 수준 생성형 AI 원천기술 확보, AI 학습용 고품질 RNA 2차 구조 데이터 대규모 구축, 치료용 구조 RNA 유효물질 발굴·실증.",
+        "research_content": "300nt 이하 복합구조 IRES 선별, 동일 서열 선형·원형 RNA 구조체 설계, 질환 특이적 세포주·병리적 스트레스 환경 조건 확립, mTORC1 신호 임계점 규명 및 RNA 치료제 검증용 핵심 마커 구축.",
         "mission_relevance": "K-문샷 AI신약 미션 전략로드맵 전략1-2 신약설계 가속화 기술 확보 — 뉴 모달리티별 신약 유효·선도·후보물질 설계 기술 확보 및 고도화 / 세계 최고 수준의 RNA 구조기반 치료제 설계 기술 확보",
         "emails": []
       },
-      "milestones": [],
+      "milestones": [
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 2,
+          "no": "1-2-1",
+          "title": "선형/원형 IRES 라이브러리 선별",
+          "criteria": "선형/원형 IRES 라이브러리 선별",
+          "status": null,
+          "status_text": "",
+          "due": "2026-06-30"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 2,
+          "no": "1-2-2",
+          "title": "선형/원형 IRES 카테고리화",
+          "criteria": "선형/원형 IRES 카테고리화",
+          "status": null,
+          "status_text": "",
+          "due": "2026-06-30"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 2,
+          "no": "1-2-3",
+          "title": "Binding/Functional Assay 최적화",
+          "criteria": "Binding/Functional Assay 최적화",
+          "status": null,
+          "status_text": "",
+          "due": "2026-06-30"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 2,
+          "no": "1-2-4",
+          "title": "단서열 IRES 후보 선정",
+          "criteria": "단서열 IRES 후보 선정",
+          "status": null,
+          "status_text": "",
+          "due": "2026-06-30"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 2,
+          "no": "1-2-5",
+          "title": "In vitro 구조 시퀀싱 분석 파이프라인 구축",
+          "criteria": "In vitro 구조 시퀀싱 분석 파이프라인 구축",
+          "status": null,
+          "status_text": "",
+          "due": "2026-06-30"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 3,
+          "no": "1-3-1",
+          "title": "선형/원형 IRES 라이브러리 설계",
+          "criteria": "선형/원형 IRES 라이브러리 설계",
+          "status": null,
+          "status_text": "",
+          "due": "2026-09-30"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 3,
+          "no": "1-3-2",
+          "title": "대사 스트레스 세포 모델 표준화",
+          "criteria": "대사 스트레스 세포 모델 표준화",
+          "status": null,
+          "status_text": "",
+          "due": "2026-09-30"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 3,
+          "no": "1-3-3",
+          "title": "기존 RNA 2차 구조 예측 프로그램 설치·예측 수행",
+          "criteria": "기존 RNA 2차 구조 예측 프로그램 설치·예측 수행",
+          "status": null,
+          "status_text": "",
+          "due": "2026-09-30"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 4,
+          "no": "1-4-1",
+          "title": "선형/원형 IRES 라이브러리 제작",
+          "criteria": "선형/원형 IRES 라이브러리 제작",
+          "status": null,
+          "status_text": "",
+          "due": "2026-12-31"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 4,
+          "no": "1-4-2",
+          "title": "In vitro 구조 데이터 대량 생산",
+          "criteria": "In vitro 구조 데이터 대량 생산",
+          "status": null,
+          "status_text": "",
+          "due": "2026-12-31"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 4,
+          "no": "1-4-3",
+          "title": "In cell 구조 데이터 생산 조건 확립",
+          "criteria": "In cell 구조 데이터 생산 조건 확립",
+          "status": null,
+          "status_text": "",
+          "due": "2026-12-31"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 4,
+          "no": "1-4-4",
+          "title": "IRES 번역 효율 분석 시스템 구축",
+          "criteria": "IRES 번역 효율 분석 시스템 구축",
+          "status": null,
+          "status_text": "",
+          "due": "2026-12-31"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 4,
+          "no": "1-4-5",
+          "title": "Readout 지표 선정·시료 생산 지원",
+          "criteria": "Readout 지표 선정·시료 생산 지원",
+          "status": null,
+          "status_text": "",
+          "due": "2026-12-31"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 4,
+          "no": "1-4-6",
+          "title": "기존 AI 모델 구조 예측 프로그램 설치·예측",
+          "criteria": "기존 AI 모델 구조 예측 프로그램 설치·예측",
+          "status": null,
+          "status_text": "",
+          "due": "2026-12-31"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 4,
+          "no": "1-4-7",
+          "title": "구조 시퀀싱 DB 초기 구축",
+          "criteria": "구조 시퀀싱 DB 초기 구축",
+          "status": null,
+          "status_text": "",
+          "due": "2026-12-31"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 1,
+          "no": "2-1-1",
+          "title": "In cell RNA 구조 대량 분석",
+          "criteria": "In cell RNA 구조 대량 분석",
+          "status": null,
+          "status_text": "",
+          "due": "2027-03-31"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 1,
+          "no": "2-1-2",
+          "title": "질환 모델 심화 적용·표준화",
+          "criteria": "질환 모델 심화 적용·표준화",
+          "status": null,
+          "status_text": "",
+          "due": "2027-03-31"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 1,
+          "no": "2-1-3",
+          "title": "타겟 RBP 결합 RNA 동정",
+          "criteria": "타겟 RBP 결합 RNA 동정",
+          "status": null,
+          "status_text": "",
+          "due": "2027-03-31"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 1,
+          "no": "2-1-4",
+          "title": "타겟 RBP 결합 RNA 구조 분석",
+          "criteria": "타겟 RBP 결합 RNA 구조 분석",
+          "status": null,
+          "status_text": "",
+          "due": "2027-03-31"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 1,
+          "no": "2-1-5",
+          "title": "대사 조절 조건별 구조 데이터 생산/분석",
+          "criteria": "대사 조절 조건별 구조 데이터 생산/분석",
+          "status": null,
+          "status_text": "",
+          "due": "2027-03-31"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 2,
+          "no": "2-2-1",
+          "title": "핵심 질환 조건 in-cell SHAPE-Map 데이터 대량 생산 지원",
+          "criteria": "핵심 질환 조건 in-cell SHAPE-Map 데이터 대량 생산 지원",
+          "status": null,
+          "status_text": "",
+          "due": "2027-06-30"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 2,
+          "no": "2-2-2",
+          "title": "IRES 모티프 선별",
+          "criteria": "IRES 모티프 선별",
+          "status": null,
+          "status_text": "",
+          "due": "2027-06-30"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 2,
+          "no": "2-2-3",
+          "title": "IRES 결합 RBP 동정",
+          "criteria": "IRES 결합 RBP 동정",
+          "status": null,
+          "status_text": "",
+          "due": "2027-06-30"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 2,
+          "no": "2-2-4",
+          "title": "Δ-structure 및 구조 전이 정량화 분석",
+          "criteria": "Δ-structure 및 구조 전이 정량화 분석",
+          "status": null,
+          "status_text": "",
+          "due": "2027-06-30"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 3,
+          "no": "2-3-1",
+          "title": "분석 파이프라인 고도화 지원",
+          "criteria": "분석 파이프라인 고도화 지원",
+          "status": null,
+          "status_text": "",
+          "due": "2027-09-30"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 3,
+          "no": "2-3-2",
+          "title": "IRES 모티프별 결합 RBP DB화",
+          "criteria": "IRES 모티프별 결합 RBP DB화",
+          "status": null,
+          "status_text": "",
+          "due": "2027-09-30"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 3,
+          "no": "2-3-3",
+          "title": "선형-원형 RNA 구조 특징 비교 분석",
+          "criteria": "선형-원형 RNA 구조 특징 비교 분석",
+          "status": null,
+          "status_text": "",
+          "due": "2027-09-30"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 4,
+          "no": "2-4-1",
+          "title": "Reporter Assay 기반 Hit 스크리닝",
+          "criteria": "Reporter Assay 기반 Hit 스크리닝",
+          "status": null,
+          "status_text": "",
+          "due": "2027-12-31"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 4,
+          "no": "2-4-2",
+          "title": "In cell 구조 분석 파이프라인 고도화",
+          "criteria": "In cell 구조 분석 파이프라인 고도화",
+          "status": null,
+          "status_text": "",
+          "due": "2027-12-31"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 4,
+          "no": "2-4-3",
+          "title": "기능성 구조 특징 DB 고도화",
+          "criteria": "기능성 구조 특징 DB 고도화",
+          "status": null,
+          "status_text": "",
+          "due": "2027-12-31"
+        },
+        {
+          "year": 3,
+          "year_label": "2028",
+          "quarter": 1,
+          "no": "3-1-1",
+          "title": "선형/원형 decoy 구조 RNA 도출",
+          "criteria": "선형/원형 decoy 구조 RNA 도출",
+          "status": null,
+          "status_text": "",
+          "due": "2028-03-31"
+        },
+        {
+          "year": 3,
+          "year_label": "2028",
+          "quarter": 1,
+          "no": "3-1-2",
+          "title": "In vitro MOA 심층 규명",
+          "criteria": "In vitro MOA 심층 규명",
+          "status": null,
+          "status_text": "",
+          "due": "2028-03-31"
+        },
+        {
+          "year": 3,
+          "year_label": "2028",
+          "quarter": 1,
+          "no": "3-1-3",
+          "title": "타겟 RBP 결합 RNA 구조 모티프 선별",
+          "criteria": "타겟 RBP 결합 RNA 구조 모티프 선별",
+          "status": null,
+          "status_text": "",
+          "due": "2028-03-31"
+        },
+        {
+          "year": 3,
+          "year_label": "2028",
+          "quarter": 1,
+          "no": "3-1-4",
+          "title": "타겟 RBP 결합 구조 RNA 선별",
+          "criteria": "타겟 RBP 결합 구조 RNA 선별",
+          "status": null,
+          "status_text": "",
+          "due": "2028-03-31"
+        },
+        {
+          "year": 3,
+          "year_label": "2028",
+          "quarter": 1,
+          "no": "3-1-5",
+          "title": "타겟 RBP-구조 RNA 결합 규명",
+          "criteria": "타겟 RBP-구조 RNA 결합 규명",
+          "status": null,
+          "status_text": "",
+          "due": "2028-03-31"
+        },
+        {
+          "year": 3,
+          "year_label": "2028",
+          "quarter": 1,
+          "no": "3-1-6",
+          "title": "S-B-F 통합 분석",
+          "criteria": "RNA decoy 3종↑ 발굴·MOA 확증",
+          "status": null,
+          "status_text": "",
+          "due": "2028-03-31"
+        },
+        {
+          "year": 3,
+          "year_label": "2028",
+          "quarter": 2,
+          "no": "3-2-1",
+          "title": "선형/원형 decoy 구조 RNA 결합 RBP 동정",
+          "criteria": "선형/원형 decoy 구조 RNA 결합 RBP 동정",
+          "status": null,
+          "status_text": "",
+          "due": "2028-06-30"
+        },
+        {
+          "year": 3,
+          "year_label": "2028",
+          "quarter": 2,
+          "no": "3-2-2",
+          "title": "Signaling-Translation 축 인과관계 확립",
+          "criteria": "Signaling-Translation 축 인과관계 확립",
+          "status": null,
+          "status_text": "",
+          "due": "2028-06-30"
+        },
+        {
+          "year": 3,
+          "year_label": "2028",
+          "quarter": 2,
+          "no": "3-2-3",
+          "title": "표적 RBP/ITAF 결합 모티프 발굴",
+          "criteria": "표적 RBP/ITAF 결합 모티프 발굴",
+          "status": null,
+          "status_text": "",
+          "due": "2028-06-30"
+        },
+        {
+          "year": 3,
+          "year_label": "2028",
+          "quarter": 3,
+          "no": "3-3-1",
+          "title": "IRES 선형/원형 번역 효율 확인",
+          "criteria": "IRES 선형/원형 번역 효율 확인",
+          "status": null,
+          "status_text": "",
+          "due": "2028-09-30"
+        },
+        {
+          "year": 3,
+          "year_label": "2028",
+          "quarter": 3,
+          "no": "3-3-2",
+          "title": "번역체 변화 분석",
+          "criteria": "번역체 변화 분석",
+          "status": null,
+          "status_text": "",
+          "due": "2028-09-30"
+        },
+        {
+          "year": 3,
+          "year_label": "2028",
+          "quarter": 3,
+          "no": "3-3-3",
+          "title": "Engineered IRES 설계·후보물질 선별",
+          "criteria": "Engineered IRES 설계·후보물질 선별",
+          "status": null,
+          "status_text": "",
+          "due": "2028-09-30"
+        },
+        {
+          "year": 3,
+          "year_label": "2028",
+          "quarter": 4,
+          "no": "3-4-1",
+          "title": "질환 조건 IRES 활성 분석",
+          "criteria": "질환 조건 IRES 활성 분석",
+          "status": null,
+          "status_text": "",
+          "due": "2028-12-31"
+        },
+        {
+          "year": 3,
+          "year_label": "2028",
+          "quarter": 4,
+          "no": "3-4-2",
+          "title": "RNA decoy 3종↑ 발굴",
+          "criteria": "RNA decoy 3종↑ 발굴",
+          "status": null,
+          "status_text": "",
+          "due": "2028-12-31"
+        },
+        {
+          "year": 3,
+          "year_label": "2028",
+          "quarter": 4,
+          "no": "3-4-3",
+          "title": "대사 스트레스 해소 기전 확립",
+          "criteria": "대사 스트레스 해소 기전 확립",
+          "status": null,
+          "status_text": "",
+          "due": "2028-12-31"
+        },
+        {
+          "year": 3,
+          "year_label": "2028",
+          "quarter": 4,
+          "no": "3-4-4",
+          "title": "통합 DB 확장·1단계 데이터 총괄과제 인계",
+          "criteria": "RNA decoy 3종↑ 발굴, 구조데이터 총괄 인계",
+          "status": null,
+          "status_text": "",
+          "due": "2028-12-31"
+        }
+      ],
       "outcomes": {
         "data": [],
         "ai_model": [],
         "drug": []
       },
-      "progress_log": [],
+      "progress_log": [
+        {
+          "date": "2026.12.31",
+          "author": "중앙대",
+          "milestone": "1-2-4",
+          "result": "Human·바이러스 유래 IRES 서열 대상 질환 연관성 지표(DEG 빈도)와 구조적 복잡성 지표(G-quadruplex·pseudoknot·triplex·보존 모티프)를 이원화 평가하는 랭킹 기반 후보 선별 파이프라인 구축",
+          "type": "결과"
+        },
+        {
+          "date": "2026.12.31",
+          "author": "중앙대",
+          "milestone": "1-2-4",
+          "result": "Human IRES는 GEO 공개 RNA-seq·자체 LAM 세포주·TCGA 코호트 포함 39개 비교군에서 DESeq2 차등발현 빈도 산출, 질환 연관성 순 정렬",
+          "type": "결과"
+        },
+        {
+          "date": "2026.12.31",
+          "author": "중앙대",
+          "milestone": "1-2-4",
+          "result": "바이러스 IRES 722개 서열 대상 pqsfinder·IPknot·Bioconductor triplex·Infernal+Rfam 예측으로 구조적 복잡성 정량 분석 완료",
+          "type": "결과"
+        },
+        {
+          "date": "2026.12.31",
+          "author": "중앙대",
+          "milestone": "1-2-4",
+          "result": "전체 후보군 300nt 이하/초과 구분 별도 랭킹 리스트 산출(복합구조 IRES 후보 검토·선별 기반 마련)",
+          "type": "결과"
+        },
+        {
+          "date": "2026.12.31",
+          "author": "중앙대",
+          "milestone": "1-2-4",
+          "result": "CD-HIT-EST 서열 유사도 중복 제거 기준 80% 동일성 확정",
+          "type": "결과"
+        },
+        {
+          "date": "2026.12.31",
+          "author": "중앙대",
+          "milestone": "1-2-1",
+          "result": "최종 대표서열 라이브러리 1,584건 구축, 최종 실험 후보 선정 중",
+          "type": "결과"
+        },
+        {
+          "date": "2026.12.31",
+          "author": "중앙대",
+          "milestone": "1-4-3",
+          "result": "동일 서열 선형·원형 RNA 구조체 제작 위해 5'/3' modification 확립·pooling amplification용 공통서열 적용·transfection 후 RNA stability 측정, in cell 구조 규명 조건 확립",
+          "type": "결과"
+        },
+        {
+          "date": "2026.12.31",
+          "author": "중앙대",
+          "milestone": "1-3-2",
+          "result": "질환 특이적 세포주 모델 구축: 유방암(MCF7 등)·전립선암(C4-2 등)·당뇨(C2C12) 질환 특이 세포주 선정·환경 확립",
+          "type": "결과"
+        },
+        {
+          "date": "2026.12.31",
+          "author": "중앙대",
+          "milestone": "1-3-2",
+          "result": "병리적 스트레스 유도 환경 표준화: 1% 저산소 및 영양 결핍(IGF 100nM, 전체 아미노산 고갈) 시간 최적화, 질환 모사 프로토콜 확립",
+          "type": "결과"
+        },
+        {
+          "date": "2026.12.31",
+          "author": "중앙대",
+          "milestone": "1-3-2",
+          "result": "mTORC1 신호 임계점·지표 규명: 스트레스 강도별 mTORC1-IRES 번역 전환 임계점 규명, 분자 마커(S6·4E-BP1 인산화) 마련; 치료제 효능 검증용 핵심 마커 선정·정량 평가 지표 구축",
+          "type": "결과"
+        }
+      ],
       "needs": {
         "difficulties": "",
         "data_needs": "",
@@ -110,8 +688,8 @@
       },
       "check_history": [],
       "source_doc": {
-        "last_synced": "2026-12-19",
-        "source_note": "미션 관련성 반영 (개요·마일스톤 작성 전)"
+        "last_synced": "2027-01-02",
+        "source_note": "성과관리 양식 반영(중앙대, 2026-12-31; 달성현황 미기재)"
       }
     },
     {

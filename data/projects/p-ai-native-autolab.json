@@ -421,24 +421,620 @@
         "lead_org": "포항공과대학교",
         "pi": "이정욱",
         "co_pi": null,
-        "period_raw": "2026.04.01 ~ 2026.12.31",
+        "period_raw": "2026.04.01 ~ 2028.12.31",
         "period_start": "2026-04-01",
-        "period_end": "2026-12-31",
+        "period_end": "2028-12-31",
         "budget_total_mw": 8250,
         "budget_26_mw": null,
         "budget_27_mw": null,
         "objective": "AI-네이티브 자율실험실 구축을 통한 효소 개량 설계-평가-분석 자동화 플랫폼 구축",
-        "research_content": "바이오분야 반도체라고 할 수 있는 효소의 성능을 빠르고 효과적으로 개량할 수 있는 기술은 White(바이오화학)·Red(의료)·Green(식물)·Yellow(식품) 바이오 산업 경쟁력과 직결된다. 본 과제는 효소 개량 전 과정을 재구성 무세포 시스템 기반 단백질 발현 혁신, 광학 신호기반 초병렬 활성평가 혁신, 자동화 기기 연동 AI 기반 효소개량 반복학습/자율설계 혁신으로 AI-네이티브 자율실험실 기반 효소 개량 플랫폼을 구축한다. '설계-DNA 투입-무세포 발현-효소 반응-분석-학습' 사이클을 10시간 미만 반복 주기와 수동 세포 실험 대비 100배 이상 초병렬 처리량으로 구현하고, AI agent가 변이 라이브러리 설계부터 실험 실행·결과 해석·다음 실험 설계까지 폐루프로 연결한다.",
+        "research_content": "효소 개량 전 과정을 재구성 무세포 시스템 기반 단백질 발현 혁신·광학 신호기반 초병렬 활성평가 혁신·자동화 기기 연동 AI 반복학습/자율설계 혁신으로 AI-네이티브 자율실험실 효소 개량 플랫폼 구축. '설계-DNA 투입-무세포 발현-효소 반응-분석-학습' 사이클을 10시간 미만 반복·수동 세포실험 대비 100배↑ 초병렬 처리량 구현. AI agent가 변이 라이브러리 설계~실험 실행~결과 해석~다음 실험 설계 폐루프 연결.",
         "mission_relevance": "K-문샷 AI신약 미션 전략2-1 자율실험실 원천기술 확보 – AI-네이티브 첨단바이오 분야 공통/특화분야 A2G2 자율실험실 원천기술 개발 AI가상실험실 + 자동화 장비 연결 Lab-in-the-Loop 체계 구축",
         "emails": []
       },
-      "milestones": [],
+      "milestones": [
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 2,
+          "no": "1-2-1",
+          "title": "효소 개량 연구 프로세스 세분화·정량적 평가",
+          "criteria": "공정 단위작업 분해표 1건·단계별 계측",
+          "status": "●",
+          "status_text": "달성",
+          "due": "2026-06-30"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 2,
+          "no": "1-2-2",
+          "title": "효소 개량 연구 병목 프로세스 정의",
+          "criteria": "병목 2개↑ 정의",
+          "status": "●",
+          "status_text": "달성",
+          "due": "2026-06-30"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 2,
+          "no": "1-2-3",
+          "title": "조합적 DNA 라이브러리 공급 표준 확립",
+          "criteria": "효소 변이 라이브러리 제작·공급",
+          "status": "●",
+          "status_text": "달성",
+          "due": "2026-06-30"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 2,
+          "no": "1-2-4",
+          "title": "라이브러리/실험 시퀀스 표준화·스케줄러 로봇 실행연동 요구사항 정의",
+          "criteria": "효소 개량 프로세스 표준화·필드 정의",
+          "status": "●",
+          "status_text": "달성",
+          "due": "2026-06-30"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 2,
+          "no": "1-2-5",
+          "title": "자동화 워크플로우 수립",
+          "criteria": "자동화 워크플로우 1건",
+          "status": "●",
+          "status_text": "달성",
+          "due": "2026-06-30"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 2,
+          "no": "1-2-6",
+          "title": "개량 대상 상동 효소군 초기 선별",
+          "criteria": "2개 효소군별 개량 대상 선별",
+          "status": "●",
+          "status_text": "달성",
+          "due": "2026-06-30"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 3,
+          "no": "1-3-1",
+          "title": "자동화 장비 선정·도입",
+          "criteria": "장비 사양 확정",
+          "status": "●",
+          "status_text": "달성",
+          "due": "2026-09-30"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 4,
+          "no": "1-4-1",
+          "title": "개량 대상 효소 활성 평가 혁신 기술 최적화",
+          "criteria": "2개 효소군 형광 전환 평가법 각 1건",
+          "status": "●",
+          "status_text": "달성",
+          "due": "2026-12-31"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 4,
+          "no": "1-4-2",
+          "title": "개량 대상 효소별 재구성 무세포 시스템 최적화",
+          "criteria": "무세포 발현 최적 조건 각 1건",
+          "status": "●",
+          "status_text": "달성",
+          "due": "2026-12-31"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 4,
+          "no": "1-4-3",
+          "title": "무세포 시스템 내 DNA 라이브러리 기반 효소 생산 검증",
+          "criteria": "효소 활성 관찰",
+          "status": "●",
+          "status_text": "달성",
+          "due": "2026-12-31"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 4,
+          "no": "1-4-4",
+          "title": "AI 기반 단백질 구조 예측·서열 변이 초기 효소 변이 라이브러리 설계",
+          "criteria": "구조 예측·초기 라이브러리 설계 1건",
+          "status": "◑",
+          "status_text": "수행중",
+          "due": "2026-12-31"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 4,
+          "no": "1-4-5",
+          "title": "변이 라이브러리 in silico 성능 예측·정량 평가 지표 개발",
+          "criteria": "단일 평가 metric 1건",
+          "status": "◑",
+          "status_text": "수행중",
+          "due": "2026-12-31"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 4,
+          "no": "1-4-6",
+          "title": "고성능/저성능 변이 선택·변이 라이브러리 탐색 프레임워크",
+          "criteria": "탐색 보조 AI agent 1건↑",
+          "status": "●",
+          "status_text": "달성",
+          "due": "2026-12-31"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 4,
+          "no": "1-4-7",
+          "title": "자동화 장비 선정·도입·드라이버 개발",
+          "criteria": "장비 선정·도입·드라이버",
+          "status": "◑",
+          "status_text": "수행중",
+          "due": "2026-12-31"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 4,
+          "no": "1-4-8",
+          "title": "자율실험실 설계",
+          "criteria": "자율실험실 설계 1건",
+          "status": "●",
+          "status_text": "달성",
+          "due": "2026-12-31"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 4,
+          "no": "1-4-9",
+          "title": "개량 대상 효소 미생물 발현·성능 평가 시스템 구축",
+          "criteria": "E.coli 발현-정제 SOP 1건↑·P.pastoris 조건 1건↑",
+          "status": "●",
+          "status_text": "달성",
+          "due": "2026-12-31"
+        },
+        {
+          "year": 1,
+          "year_label": "2026",
+          "quarter": 4,
+          "no": "1-4-10",
+          "title": "효소 반응 라만 분석 기반기술 구축·타당성 검증",
+          "criteria": "효소 3종↑ 실험·라만 신호 증강 10^4↑",
+          "status": "●",
+          "status_text": "달성",
+          "due": "2026-12-31"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 1,
+          "no": "2-1-1",
+          "title": "조립 성공률 정의·공정 소요시간 자동 기록",
+          "criteria": "",
+          "status": null,
+          "status_text": "",
+          "due": "2027-12-31"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 1,
+          "no": "2-2-1",
+          "title": "재구성 무세포 비천연 아미노산 삽입 기술",
+          "criteria": "",
+          "status": null,
+          "status_text": "",
+          "due": "2027-12-31"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 1,
+          "no": "2-2-2",
+          "title": "데이터 기반 반응 조건 최적화",
+          "criteria": "",
+          "status": null,
+          "status_text": "",
+          "due": "2027-12-31"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 1,
+          "no": "2-3-1",
+          "title": "표준 SOP 고정밀 라이브러리 합성·품질",
+          "criteria": "",
+          "status": null,
+          "status_text": "",
+          "due": "2027-12-31"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 1,
+          "no": "2-4-1",
+          "title": "대용량 라이브러리 제작·초고속 공급",
+          "criteria": "",
+          "status": null,
+          "status_text": "",
+          "due": "2027-12-31"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 1,
+          "no": "2-4-2",
+          "title": "테트라-시스테인 형광 정량 최적화",
+          "criteria": "",
+          "status": null,
+          "status_text": "",
+          "due": "2027-12-31"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 1,
+          "no": "2-4-3",
+          "title": "서열 평가 metric 최적화 AI",
+          "criteria": "",
+          "status": null,
+          "status_text": "",
+          "due": "2027-12-31"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 1,
+          "no": "2-4-4",
+          "title": "ncAA 고려 변이 라이브러리 설계 AI",
+          "criteria": "",
+          "status": null,
+          "status_text": "",
+          "due": "2027-12-31"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 1,
+          "no": "2-4-5",
+          "title": "스케줄링 최적화 AI agent",
+          "criteria": "",
+          "status": null,
+          "status_text": "",
+          "due": "2027-12-31"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 1,
+          "no": "2-4-6",
+          "title": "자율실험실 프로토타입 구축·피드백",
+          "criteria": "",
+          "status": null,
+          "status_text": "",
+          "due": "2027-12-31"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 1,
+          "no": "2-4-7",
+          "title": "AI-agent 자동화기기 연동 고도화",
+          "criteria": "",
+          "status": null,
+          "status_text": "",
+          "due": "2027-12-31"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 1,
+          "no": "2-4-8",
+          "title": "개량 효소 발현 검증·활성 테스트",
+          "criteria": "",
+          "status": null,
+          "status_text": "",
+          "due": "2027-12-31"
+        },
+        {
+          "year": 2,
+          "year_label": "2027",
+          "quarter": 1,
+          "no": "2-4-9",
+          "title": "라만 데이터-AI 통합·반응 자동 모니터링",
+          "criteria": "",
+          "status": null,
+          "status_text": "",
+          "due": "2027-12-31"
+        },
+        {
+          "year": 3,
+          "year_label": "2028",
+          "quarter": 1,
+          "no": "3-1-1",
+          "title": "3-1-1",
+          "criteria": "",
+          "status": null,
+          "status_text": "",
+          "due": "2028-12-31"
+        },
+        {
+          "year": 3,
+          "year_label": "2028",
+          "quarter": 1,
+          "no": "3-2-1",
+          "title": "ncAA 도입 최적화",
+          "criteria": "",
+          "status": null,
+          "status_text": "",
+          "due": "2028-12-31"
+        },
+        {
+          "year": 3,
+          "year_label": "2028",
+          "quarter": 1,
+          "no": "3-2-2",
+          "title": "운영 안정화 정책",
+          "criteria": "",
+          "status": null,
+          "status_text": "",
+          "due": "2028-12-31"
+        },
+        {
+          "year": 3,
+          "year_label": "2028",
+          "quarter": 1,
+          "no": "3-3-1",
+          "title": "변이 라이브러리 제작 워크플로 최적화",
+          "criteria": "",
+          "status": null,
+          "status_text": "",
+          "due": "2028-12-31"
+        },
+        {
+          "year": 3,
+          "year_label": "2028",
+          "quarter": 1,
+          "no": "3-4-1",
+          "title": "Fx 기반 ncAA-tRNA 아실화 최적화",
+          "criteria": "",
+          "status": null,
+          "status_text": "",
+          "due": "2028-12-31"
+        },
+        {
+          "year": 3,
+          "year_label": "2028",
+          "quarter": 1,
+          "no": "3-4-2",
+          "title": "평가 metric 기반 라이브러리 재설계·AI 최적화",
+          "criteria": "",
+          "status": null,
+          "status_text": "",
+          "due": "2028-12-31"
+        },
+        {
+          "year": 3,
+          "year_label": "2028",
+          "quarter": 1,
+          "no": "3-4-3",
+          "title": "A2G1 자율실험실 구축·AI agent 고도화",
+          "criteria": "",
+          "status": null,
+          "status_text": "",
+          "due": "2028-12-31"
+        },
+        {
+          "year": 3,
+          "year_label": "2028",
+          "quarter": 1,
+          "no": "3-4-4",
+          "title": "자율실험실 기능 고도화 연구",
+          "criteria": "",
+          "status": null,
+          "status_text": "",
+          "due": "2028-12-31"
+        },
+        {
+          "year": 3,
+          "year_label": "2028",
+          "quarter": 1,
+          "no": "3-4-5",
+          "title": "기술사업화 추진",
+          "criteria": "",
+          "status": null,
+          "status_text": "",
+          "due": "2028-12-31"
+        },
+        {
+          "year": 3,
+          "year_label": "2028",
+          "quarter": 1,
+          "no": "3-4-6",
+          "title": "자율실험실-미생물 상관관계·실효성 검증",
+          "criteria": "",
+          "status": null,
+          "status_text": "",
+          "due": "2028-12-31"
+        },
+        {
+          "year": 3,
+          "year_label": "2028",
+          "quarter": 1,
+          "no": "3-4-7",
+          "title": "라만 분석 시스템 연동",
+          "criteria": "",
+          "status": null,
+          "status_text": "",
+          "due": "2028-12-31"
+        }
+      ],
       "outcomes": {
-        "data": [],
-        "ai_model": [],
+        "data": [
+          {
+            "no": 1,
+            "name": "효소 변이체 서열–발현–활성 통합 데이터셋",
+            "type": "서열·형광 데이터",
+            "target": "효소 변이체 512건 이상",
+            "expected": "2028.12",
+            "current": "KRED 변이체 256종 라이브러리 구축 완료(2026.12.28)"
+          },
+          {
+            "no": 2,
+            "name": "라만 기반 효소 활성 평가 결과",
+            "type": "서열·분광 스펙트럼",
+            "target": "효소 변이체 256건 이상",
+            "expected": "2028.12",
+            "current": "KRED 반응물·생성물 라만 지문 확보(2026.12.28)"
+          },
+          {
+            "no": 3,
+            "name": "개량 효소 미생물 발현·활성 데이터셋",
+            "type": "발현·정제·활성측정 데이터",
+            "target": "효소 변이체 20건 이상",
+            "expected": "2028.12",
+            "current": "KRED 4종 발현·정제·활성 평가(2026.12.28)"
+          }
+        ],
+        "ai_model": [
+          {
+            "no": 1,
+            "name": "변이 라이브러리 탐색 보조 AI agent",
+            "function": "서열–성능 대체모델 학습·성능 예측·PPO 강화학습 후속 변이 후보 선택",
+            "target": "모델 1건",
+            "expected": "2027.12",
+            "status": "개발"
+          },
+          {
+            "no": 2,
+            "name": "효소 변이 서열 평가 metric·성능 예측 모델",
+            "function": "구조·에너지·앙상블 feature로 생성량·활성 예측·단일 평가 metric",
+            "target": "모델 1건",
+            "expected": "2027.12",
+            "status": "개발"
+          },
+          {
+            "no": 3,
+            "name": "비천연 아미노산 도입 효소 구조·활성 예측 AI",
+            "function": "ncAA 삽입 효소 구조·활성 예측",
+            "target": "모델 1건",
+            "expected": "2027.12",
+            "status": "기획"
+          },
+          {
+            "no": 4,
+            "name": "탐색·스케줄링 최적화 통합 AI agent",
+            "function": "변이 후보 탐색·실험 스케줄링 통합",
+            "target": "모델 1건",
+            "expected": "2027.12",
+            "status": "기획"
+          },
+          {
+            "no": 5,
+            "name": "라만 스펙트럼 정량분석 AI",
+            "function": "스펙트럼 자동 전처리·반응 전환율·농도 정량",
+            "target": "모델 1건",
+            "expected": "2027.12",
+            "status": "기획"
+          }
+        ],
         "drug": []
       },
-      "progress_log": [],
+      "progress_log": [
+        {
+          "date": "2026.06.30",
+          "author": "이정욱",
+          "milestone": "1-2-1/1-2-2",
+          "result": "효소 개량 공정 5개 상위단계·세부 단위작업 분해, 소요시간·인력의존도·작업성공률·재현성 4개 축 17종 핵심성과지표 정의. 세포 기반 수동 개량으로 계측해 병목 프로세스 3개 정의.",
+          "type": "결과"
+        },
+        {
+          "date": "2026.06.30",
+          "author": "이정욱",
+          "milestone": "1-2-3",
+          "result": "무세포 발현 카세트 설계 규격 확정, 외부 설계 라이브러리 단일 증폭 단계 호환 경로 확보. 설계 서열 생성 코드화·전수 대조, 조립 조각 수별 공정 적용 범위 확정.",
+          "type": "결과"
+        },
+        {
+          "date": "2026.06.30",
+          "author": "이정욱",
+          "milestone": "1-2-6",
+          "result": "3개 기질 대상 KRED 상동 효소 선별, T7 RNAP 초기 변이체 후보군 3종 선정.",
+          "type": "결과"
+        },
+        {
+          "date": "2026.08.20",
+          "author": "이정욱",
+          "milestone": "1-4-1/1-4-2",
+          "result": "조효소 바이오센서 기반 활성 평가 반응 조건 확정(초기 조효소 농도·무세포 산물 투입비율). 테트라시스테인 태그 발현량 측정·정규화 비활성 산출 체계 확립.",
+          "type": "결과"
+        },
+        {
+          "date": "2026.09.30",
+          "author": "이정욱",
+          "milestone": "1-3-1",
+          "result": "자동화 장비 사양 확정·선정 완료, 12종 장비 통신 프로토콜 매트릭스 작성.",
+          "type": "결과"
+        },
+        {
+          "date": "2026.11.30",
+          "author": "이정욱",
+          "milestone": "1-4-7",
+          "result": "액체핸들링 로봇·나노액체분주기·플레이트 실링기/제거기·플레이트 리더 도입. 플레이트 리더 드라이버 구현·로봇암 제어 API 확장·자체 스케줄러 백엔드 개발(단위 테스트 165건).",
+          "type": "결과"
+        },
+        {
+          "date": "2026.12.05",
+          "author": "이정욱",
+          "milestone": "1-4-3",
+          "result": "KRED 변이체 개량 4개 라운드 수행, 누적 변이체 65종 평가. 양성대조 대비 2배↑ 13종, 최고 4.33배↑.",
+          "type": "결과"
+        },
+        {
+          "date": "2026.12.05",
+          "author": "이정욱",
+          "milestone": "1-4-6",
+          "result": "서열–성능 대체모델 예측 기반 PPO 강화학습으로 후속 변이 후보 탐색 프레임워크 개발, 공개 효소 변이체 데이터 비교.",
+          "type": "결과"
+        },
+        {
+          "date": "2026.12.07",
+          "author": "이정욱",
+          "milestone": "1-4-10",
+          "result": "액상 SERS 혼합 조건에서 증강인자 최소 1.03×10^4배 달성.",
+          "type": "결과"
+        },
+        {
+          "date": "2026.12.10",
+          "author": "이정욱",
+          "milestone": "1-4-9",
+          "result": "E.coli 기반 KRED 4종 발현·정제 시스템 구축·조효소 소모 기반 활성 검증. 개량 RNAP 야생형 대비 약 10^3배 활성, 개량 효소 gRNA 발현 K.phaffii CRISPR 편집 효율 90%. K.phaffii 유전체 편집 논문 게재(JCR 상위 10% 이내).",
+          "type": "결과/논문"
+        },
+        {
+          "date": "2026.12.10",
+          "author": "이정욱",
+          "milestone": "1-4-2",
+          "result": "AI 기반 자율실험실용 무세포 시스템 기반 실험적 워크플로 제시 논문 게재(JCR 상위 5% 이내).",
+          "type": "논문"
+        }
+      ],
       "needs": {
         "difficulties": "",
         "data_needs": "",
@@ -510,8 +1106,8 @@
       },
       "check_history": [],
       "source_doc": {
-        "last_synced": "2026-12-19",
-        "source_note": "docx 개요 파싱 (마일스톤·성과 미작성)"
+        "last_synced": "2027-01-02",
+        "source_note": "성과관리 양식 반영(초병렬 효소개량/포항공대, 2026-12-29; 1차년도 대부분 달성)"
       }
     },
     {

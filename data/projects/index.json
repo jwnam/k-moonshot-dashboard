@@ -88,7 +88,8 @@
                     "light": "pending",
                     "detail": true,
                     "drive_folder_id": "1EOUDtcRkCyTHY5js3V8jA4y6mG8alCZL",
-                    "category": "핵심사업현황"
+                    "category": "핵심사업현황",
+                    "last_synced": "2027-01-02"
                 },
                 {
                     "id": "p-ai-bio-hub-pilot",
@@ -174,7 +175,7 @@
                     "detail": true,
                     "drive_folder_id": "1kkBOzrQeF3gmddjbRqbGoYJnTXtl8wvP",
                     "category": "협력사업현황",
-                    "last_synced": "2026-12-13"
+                    "last_synced": "2027-01-02"
                 },
                 {
                     "id": "p-masld-twin",
@@ -203,7 +204,8 @@
                     "light": "pending",
                     "detail": true,
                     "drive_folder_id": "1B5xUhGtUNicHIvIySE0o7FSWcHN3Jmce",
-                    "category": "협력사업현황"
+                    "category": "협력사업현황",
+                    "last_synced": "2027-01-02"
                 },
                 {
                     "id": "p-epigenome-editing",
@@ -292,7 +294,7 @@
                     "detail": true,
                     "drive_folder_id": "1j-8wr8ni_Bv-EKlCMQWyaXwzRYOW08Ji",
                     "category": "협력사업현황",
-                    "last_synced": "2026-12-13"
+                    "last_synced": "2027-01-02"
                 },
                 {
                     "id": "p-synergy-bio-platform",

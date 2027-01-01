@@ -22,27 +22,565 @@
     {
       "task_name": "KAIST 천연물",
       "overview": {
-        "lead_org": null,
-        "pi": null,
+        "lead_org": "한국과학기술원",
+        "pi": "이도헌",
         "co_pi": null,
-        "period_raw": null,
-        "period_start": null,
-        "period_end": null,
-        "budget_total_mw": null,
+        "period_raw": "2023.07.01 ~ 2027.12.31",
+        "period_start": "2023-07-01",
+        "period_end": "2027-12-31",
+        "budget_total_mw": 3694,
         "budget_26_mw": null,
         "budget_27_mw": null,
-        "objective": null,
-        "research_content": null,
-        "mission_relevance": null,
+        "objective": "고령화 건강질환 개선·치료용 천연물 신약개발 AI 모델 개발, 퇴행성 뇌질환 치료제 발굴. (1) 천연물 빅데이터 수집·AI 학습 데이터 구축·K-BDS 연동, (2) 사전학습 AI 모델·응용 AI 모델 개발, (3) 빅데이터·AI 모델 활용 퇴행성 뇌질환 천연물 소재 발굴·in vitro/in vivo 효능·안전성 검증.",
+        "research_content": "K-BDS 천연물 표준 데이터 형태 제안·비천연물 데이터 가공·KOBIC 연계; 인체 분자·세포 생리·천연물 약리 빅데이터 기반 사전학습 모델 구축; 퇴행성 뇌질환 오믹스·실험데이터 정밀조정 응용 AI 모델 개발(VNN·GNN 등 2개 이상 접근); AI 모델 K-BDS 탑재·클라우드 플랫폼 패키징; 엠테라파마 in-vivo/in-vitro 데이터 활용 후보 소재 효능·기전 검증.",
+        "mission_relevance": "천연물 DB·문헌·전통의약 지식 기반 대규모 수집·통합, LLM 정보추출·표준화·품질관리로 천연물 특화 AI-ready 데이터 확보·K-BDS 등록; 사전학습 AI 모델 구축·벤치마크; 퇴행성 뇌질환 특화 응용 AI 모델·후보 소재 발굴·실증. AI-ready 데이터→사전학습 AI→성능검증→신약 후보 발굴 전주기 연구체계 구축.",
         "emails": []
       },
-      "milestones": [],
+      "milestones": [
+        {
+          "year": 1,
+          "year_label": "2023",
+          "quarter": 4,
+          "no": "1-4-1",
+          "title": "천연물 빅데이터 수집·통합",
+          "criteria": "천연생물자원 1,000품목 이상",
+          "status": "●",
+          "status_text": "달성",
+          "due": "2023-12-31"
+        },
+        {
+          "year": 1,
+          "year_label": "2023",
+          "quarter": 4,
+          "no": "1-4-2",
+          "title": "천연물 AI 학습용 데이터 구축·표준화",
+          "criteria": "AI 학습용 통합 데이터셋 구축",
+          "status": "●",
+          "status_text": "달성",
+          "due": "2023-12-31"
+        },
+        {
+          "year": 2,
+          "year_label": "2024",
+          "quarter": 3,
+          "no": "2-3-1",
+          "title": "천연물 신약개발 사전학습 AI 모델 구축",
+          "criteria": "사전학습 AI 모델 구축",
+          "status": "●",
+          "status_text": "달성",
+          "due": "2024-09-30"
+        },
+        {
+          "year": 2,
+          "year_label": "2024",
+          "quarter": 4,
+          "no": "2-4-1",
+          "title": "퇴행성 뇌질환 환자 인체유래물 오믹스 데이터 확보",
+          "criteria": "전사체·단백질체 프로파일 4종 이상",
+          "status": "●",
+          "status_text": "달성",
+          "due": "2024-12-31"
+        },
+        {
+          "year": 3,
+          "year_label": "2025",
+          "quarter": 2,
+          "no": "3-2-1",
+          "title": "고령화 건강질환 특화 응용 AI 모델 설계",
+          "criteria": "응용 AI 모델 2건 이상",
+          "status": "●",
+          "status_text": "달성",
+          "due": "2025-06-30"
+        },
+        {
+          "year": 3,
+          "year_label": "2025",
+          "quarter": 4,
+          "no": "3-4-1",
+          "title": "AI 기반 천연물 후보 소재 도출·스크리닝",
+          "criteria": "후보 소재 30~50종 스크리닝 결과 확보",
+          "status": "●",
+          "status_text": "달성",
+          "due": "2025-12-31"
+        },
+        {
+          "year": 4,
+          "year_label": "2026",
+          "quarter": 4,
+          "no": "4-4-1",
+          "title": "천연물 효능·독성 및 분자·조합 데이터 확충",
+          "criteria": "추가 학습용 데이터 구축",
+          "status": "●",
+          "status_text": "달성",
+          "due": "2026-12-31"
+        },
+        {
+          "year": 4,
+          "year_label": "2026",
+          "quarter": 4,
+          "no": "4-4-2",
+          "title": "생물학적 지식·언어모델 기반 응용 AI 모델 고도화",
+          "criteria": "응용 AI 모델 2건 이상",
+          "status": "●",
+          "status_text": "달성",
+          "due": "2026-12-31"
+        },
+        {
+          "year": 4,
+          "year_label": "2026",
+          "quarter": 4,
+          "no": "4-4-3",
+          "title": "천연물 신약개발 AI 모델 공개·플랫폼 탑재",
+          "criteria": "AI 모델 등록·공개",
+          "status": "●",
+          "status_text": "달성",
+          "due": "2026-12-31"
+        },
+        {
+          "year": 4,
+          "year_label": "2026",
+          "quarter": 2,
+          "no": "4-2-1",
+          "title": "AI 기반 천연물 후보 소재·유효성분 실증",
+          "criteria": "후보 소재/유효성분 2종 이상 유효성 평가",
+          "status": "●",
+          "status_text": "달성",
+          "due": "2026-06-30"
+        },
+        {
+          "year": 5,
+          "year_label": "2027",
+          "quarter": 2,
+          "no": "5-2-1",
+          "title": "퇴행성 뇌질환 관련 천연물 효능·안전성 데이터 확충",
+          "criteria": "실험 기반 효능·안전성 데이터 확보",
+          "status": "○",
+          "status_text": "수행예정",
+          "due": "2027-06-30"
+        },
+        {
+          "year": 5,
+          "year_label": "2027",
+          "quarter": 2,
+          "no": "5-2-2",
+          "title": "퇴행성 뇌질환 특화 응용 AI 모델 고도화",
+          "criteria": "응용 AI 모델 고도화·검증",
+          "status": "○",
+          "status_text": "수행예정",
+          "due": "2027-06-30"
+        },
+        {
+          "year": 5,
+          "year_label": "2027",
+          "quarter": 4,
+          "no": "5-4-1",
+          "title": "최종 천연물 후보 소재·유효성분 안전성 검증",
+          "criteria": "후보 소재/유효성분 2종 이상 Non-GLP 독성연구 자료 확보",
+          "status": "○",
+          "status_text": "수행예정",
+          "due": "2027-12-31"
+        },
+        {
+          "year": 5,
+          "year_label": "2027",
+          "quarter": 4,
+          "no": "5-4-2",
+          "title": "연구성과 실용화·기술이전",
+          "criteria": "기술이전 선급금 1억 원 이상",
+          "status": "○",
+          "status_text": "수행예정",
+          "due": "2027-12-31"
+        }
+      ],
       "outcomes": {
-        "data": [],
-        "ai_model": [],
-        "drug": []
+        "data": [
+          {
+            "no": 1,
+            "name": "천연물 통합 빅데이터",
+            "type": "천연물·성분·효능 관계 데이터",
+            "target": "천연생물자원 1,000품목 이상",
+            "expected": "2023년",
+            "current": "1,083품목 K-BDS 등록 완료"
+          },
+          {
+            "no": 2,
+            "name": "사전학습 AI 모델용 관계 데이터",
+            "type": "천연물·화합물·약물 관계 데이터",
+            "target": "학습용 관계 데이터셋 구축",
+            "expected": "2024년",
+            "current": "관계 정보 490건 K-BDS 등록 완료"
+          },
+          {
+            "no": 3,
+            "name": "퇴행성 뇌질환 환자 오믹스 데이터",
+            "type": "전사체·단백질체 데이터",
+            "target": "분석 프로파일 4종 이상",
+            "expected": "2024년",
+            "current": "데이터 확보·통합 분석 수행"
+          },
+          {
+            "no": 4,
+            "name": "천연물 효능·독성 문헌 근거 데이터",
+            "type": "LLM 기반 문헌 정보추출 데이터",
+            "target": "정형화된 문헌 근거 데이터 구축",
+            "expected": "2026년",
+            "current": "BELIEVE 기반 데이터 수집 체계 구축"
+          },
+          {
+            "no": 5,
+            "name": "천연물 분자·표적 데이터",
+            "type": "천연물·성분·표적 관계 데이터",
+            "target": "기존 DB 확충",
+            "expected": "2026년",
+            "current": "천연물 7,865종·성분 60,222종·구성 관계 약 41.3만 건 확보"
+          },
+          {
+            "no": 6,
+            "name": "천연물–약물 조합 데이터",
+            "type": "병용 효능·표적 정보",
+            "target": "조합 예측용 데이터셋 구축",
+            "expected": "2026년",
+            "current": "천연물–항암제 조합 139쌍 확보"
+          },
+          {
+            "no": 7,
+            "name": "전통의약 지식 데이터",
+            "type": "약재·처방·주치병증 관계 데이터",
+            "target": "전통의약 지식 데이터셋 구축",
+            "expected": "2026년",
+            "current": "처방 20,120건·약재 5,500건 확보"
+          },
+          {
+            "no": 8,
+            "name": "퇴행성 뇌질환 천연물 효능 실험 데이터",
+            "type": "In vitro·In vivo 실험 데이터",
+            "target": "후보 소재·유효성분 효능 평가 데이터",
+            "expected": "2026년",
+            "current": "효능 평가 수행, 주관기관 원자료 연계 예정"
+          },
+          {
+            "no": 9,
+            "name": "퇴행성 뇌질환 천연물 안전성 데이터",
+            "type": "독성·안전성 실험 데이터",
+            "target": "Non-GLP 독성연구 데이터 확보",
+            "expected": "2027년",
+            "current": "확보 예정"
+          }
+        ],
+        "ai_model": [
+          {
+            "no": 1,
+            "name": "MAGNN 기반 사전학습 AI 모델",
+            "function": "다중 성분·다중 표적 효과 반영 천연물 임베딩·질환 연관성 예측",
+            "target": "사전학습 AI 모델 1건",
+            "expected": "2024년",
+            "status": "완료"
+          },
+          {
+            "no": 2,
+            "name": "MSGAT",
+            "function": "이종 생물학적 네트워크·메타경로 기반 천연물–질환 연관성 예측",
+            "target": "사전학습 AI 모델 1건",
+            "expected": "2024년",
+            "status": "완료"
+          },
+          {
+            "no": 3,
+            "name": "DTI–VNN 기반 응용 AI 모델",
+            "function": "화합물–표적 상호작용 기반 천연물 치료 효과 예측·해석",
+            "target": "응용 AI 모델 1건",
+            "expected": "2025년",
+            "status": "완료"
+          },
+          {
+            "no": 4,
+            "name": "BELIEVE",
+            "function": "LLM 기반 천연물 효능·독성 문헌 근거 추출·분류",
+            "target": "정확도 94.5%, F1 0.9445",
+            "expected": "2026년",
+            "status": "검증"
+          },
+          {
+            "no": 5,
+            "name": "HIP-VNN",
+            "function": "생물학적 계층 구조 기반 천연물 기능성 예측·작용기전 해석",
+            "target": "AUROC 0.89~0.92",
+            "expected": "2026.11",
+            "status": "완료"
+          },
+          {
+            "no": 6,
+            "name": "Text2therapy",
+            "function": "자연어 생물학적 맥락 기반 전사체 시그니처 예측·소재 효능 추론",
+            "target": "Recall@20 0.207",
+            "expected": "2026.12",
+            "status": "검증"
+          },
+          {
+            "no": 7,
+            "name": "RCCTP-NPCDR",
+            "function": "생물학적 표적 네트워크 기반 천연물–약물 조합 효과 예측",
+            "target": "조합 예측 AI 모델 1건",
+            "expected": "2026년",
+            "status": "검증"
+          },
+          {
+            "no": 8,
+            "name": "HIN2Vec 기반 작용기전 분석 모델",
+            "function": "메타경로 기반 천연물 성분–표적 유전자 연결 경로 추론",
+            "target": "작용기전 분석 방법론 1건",
+            "expected": "2026년",
+            "status": "개발"
+          },
+          {
+            "no": 9,
+            "name": "퇴행성 뇌질환 특화 응용 AI 모델",
+            "function": "천연물 후보 소재 치료 효능·잠재 안전성 예측",
+            "target": "응용 AI 모델 고도화·검증",
+            "expected": "2027년",
+            "status": "기획"
+          }
+        ],
+        "drug": [
+          {
+            "no": 1,
+            "indication": "파킨슨병",
+            "target": "Proteasome 활성화·α-synuclein 응집 억제·Nurr1 활성화",
+            "modality": "천연물 복합소재(소재 A)",
+            "ai_use": "생물학적 네트워크 기반 후보 발굴·다중표적 작용기전 분석",
+            "dev_state": "후보"
+          },
+          {
+            "no": 2,
+            "indication": "파킨슨병",
+            "target": "Proteasome·Nurr1 관련 경로",
+            "modality": "천연물 유래 저분자 유효성분(성분 a)",
+            "ai_use": "질환 특이 네트워크 근접성 분석·유효성분 우선순위 예측, Text2therapy 시그니처 연관성",
+            "dev_state": "후보"
+          },
+          {
+            "no": 3,
+            "indication": "파킨슨병",
+            "target": "α-synuclein 응집·도파민성 신경세포 손상 경로",
+            "modality": "천연물 유래 저분자 유효성분(성분 c)",
+            "ai_use": "AI 기반 유효성분·약리기전 탐색 연계",
+            "dev_state": "후보"
+          },
+          {
+            "no": 4,
+            "indication": "파킨슨병",
+            "target": "CASP1·ITSN1 관련 경로",
+            "modality": "천연물 소재",
+            "ai_use": "HIP-VNN 기반 후보 소재 발굴·작용기전 추론",
+            "dev_state": "표적(AI 예측 후보)"
+          }
+        ]
       },
-      "progress_log": [],
+      "progress_log": [
+        {
+          "date": "2023.12.13",
+          "author": "KAIST",
+          "milestone": "1-4-1/1-4-2",
+          "result": "천연물 조성·효능 통합 데이터 및 AI 학습용 데이터셋 구축, K-BDS 생명정보 성과 등록(2023.12.07; KBDSRSCH-02279058 등)",
+          "type": "데이터 등록"
+        },
+        {
+          "date": "2024.04.02",
+          "author": "KAIST",
+          "milestone": "2-3-1",
+          "result": "Community cohesion looseness in gene networks reveals individualized drug targets and resistance (Briefings in Bioinformatics) 게재",
+          "type": "논문(SCIE)"
+        },
+        {
+          "date": "2024.05.09",
+          "author": "KAIST",
+          "milestone": "2-3-1",
+          "result": "CancerGATE: Prediction of cancer-driver genes using graph attention autoencoders (Computers in Biology and Medicine) 게재",
+          "type": "논문(SCIE)"
+        },
+        {
+          "date": "2024.07",
+          "author": "KAIST",
+          "milestone": "2-3-1",
+          "result": "MAGNN 기반 천연물 사전학습 임베딩 및 MSGAT 모델 개발, 천연물–질환 연관성 예측 성능 검증",
+          "type": "AI 모델 개발"
+        },
+        {
+          "date": "2024.09.11",
+          "author": "KAIST",
+          "milestone": "3-2-1",
+          "result": "Drug repurposing for Parkinson's disease by biological pathway based edge-weighted network proximity analysis (Scientific Reports) 게재",
+          "type": "논문(SCIE)"
+        },
+        {
+          "date": "2024.10.29",
+          "author": "KAIST",
+          "milestone": "3-4-1",
+          "result": "NaCTR: Natural product-derived compound-based drug discovery pipeline ... (Computational and Structural Biotechnology Journal) 게재",
+          "type": "논문(SCIE)"
+        },
+        {
+          "date": "2024.11.27",
+          "author": "KAIST",
+          "milestone": "2-3-1",
+          "result": "천연물–성분 관계 데이터셋 K-BDS 성과 등록(BioProject KAP241021; 2024.09.11)",
+          "type": "데이터 등록"
+        },
+        {
+          "date": "2024.12",
+          "author": "엠테라파마",
+          "milestone": "2-4-1",
+          "result": "퇴행성 뇌질환 환자 전사체·단백질체 프로파일 구축, 파킨슨병·알츠하이머병 바이오마커 후보 도출",
+          "type": "데이터/연구결과"
+        },
+        {
+          "date": "2024.12",
+          "author": "KAIST",
+          "milestone": "2-3-1",
+          "result": "천연물 기능성 예측 포털 및 LLM 기반 천연물 분석 도구 NAPI 개발",
+          "type": "소프트웨어 개발"
+        },
+        {
+          "date": "2025.01.09",
+          "author": "KAIST",
+          "milestone": "3-2-1",
+          "result": "InTiCAR (Computational and Structural Biotechnology Journal) 게재",
+          "type": "논문(SCIE)"
+        },
+        {
+          "date": "2025.06",
+          "author": "KAIST",
+          "milestone": "3-2-1",
+          "result": "천연물 사전학습 임베딩 기반 VNN·DTI-VNN 개발, 퇴행성 뇌질환 치료 가능성·작용기전 예측 응용 AI 모델 구축",
+          "type": "AI 모델 개발"
+        },
+        {
+          "date": "2025.06.11",
+          "author": "KAIST",
+          "milestone": "3-2-1",
+          "result": "Unsupervised cell line embedding using pairwise drug response correlation (CSBJ) 게재",
+          "type": "논문(SCIE)"
+        },
+        {
+          "date": "2025.06.24",
+          "author": "엠테라파마",
+          "milestone": "2-4-1",
+          "result": "CHML·PGM2L1 포함 파킨슨병 진단 바이오마커 조성물 특허 출원(10-2025-0083111)",
+          "type": "특허 출원"
+        },
+        {
+          "date": "2025.09.24",
+          "author": "KAIST",
+          "milestone": "2-3-1",
+          "result": "메타경로 기반 동기화 그래프 어텐션 네트워크 특허 출원(10-2025-0138498)",
+          "type": "특허 출원"
+        },
+        {
+          "date": "2025.09.30",
+          "author": "엠테라파마",
+          "milestone": "2-4-1",
+          "result": "Multi-omics analysis of degenerative brain diseases 단백질체 데이터 K-BDS 등록(KAP241698; 비공개, 2028.05.31 공개 예정)",
+          "type": "데이터 등록"
+        },
+        {
+          "date": "2025.11",
+          "author": "엠테라파마",
+          "milestone": "3-4-1",
+          "result": "AI 기반 후보 천연물·실험 스크리닝으로 신경보호·신경염증 억제 퇴행성 뇌질환 후보 소재 선별, 최종 소재 A 선정",
+          "type": "후보 소재 발굴"
+        },
+        {
+          "date": "2025.11",
+          "author": "KAIST",
+          "milestone": "2-3-1",
+          "result": "메타경로 기반 동기화 그래프 어텐션 네트워크 기술개발 완료·기술요약정보 등록(S2025006799)",
+          "type": "기술요약정보 등록"
+        },
+        {
+          "date": "2026.03",
+          "author": "엠테라파마",
+          "milestone": "4-2-1",
+          "result": "De novo identification of potent ingredients for proteasome activation in MT101-5 ... (Biomedicine & Pharmacotherapy, 2026) 게재",
+          "type": "논문"
+        },
+        {
+          "date": "2026.06",
+          "author": "엠테라파마",
+          "milestone": "4-2-1",
+          "result": "AI 작용기전 예측·실험으로 소재 A 유효성분 a·c 확보, 프로테아좀 활성화·α-synuclein 응집 억제·Nurr1 활성화 효능 확인",
+          "type": "유효성분 발굴/실증"
+        },
+        {
+          "date": "2026.06",
+          "author": "엠테라파마",
+          "milestone": "4-2-1",
+          "result": "MPTP 모델 운동기능 개선·도파민 신경세포 보호; α-syn TG 모델 도파민 신경세포·DAT 보호·독성 α-syn 섬유·신경염증 감소 확인",
+          "type": "동물모델 실증"
+        },
+        {
+          "date": "2026.07",
+          "author": "엠테라파마",
+          "milestone": "4-2-1",
+          "result": "스코폴라민 유도 모델에서 산뽕나무 뿌리 인지기능·기억력 개선 효능 확인",
+          "type": "동물모델 실증"
+        },
+        {
+          "date": "2026.09",
+          "author": "엠테라파마",
+          "milestone": "2-4-1",
+          "result": "퇴행성 뇌질환 환자 다중오믹스 통합 분석, Braak 병기별 분자 특성·잠재 바이오마커 규명 논문 게재(Experimental Neurobiology, 2026)",
+          "type": "논문"
+        },
+        {
+          "date": "2026.11",
+          "author": "KAIST",
+          "milestone": "4-4-1",
+          "result": "천연물 효능·독성 문헌 근거 분류 AI BELIEVE 개발·BioNLI 벤치마크 검증",
+          "type": "AI 모델/벤치마크"
+        },
+        {
+          "date": "2026.11",
+          "author": "KAIST",
+          "milestone": "4-4-1",
+          "result": "CMAUP·NPCDR·KTKP 기반 천연물–성분·조합·표적·전통의약 처방 지식 데이터셋 구축·확충",
+          "type": "AI-ready 데이터 구축"
+        },
+        {
+          "date": "2026.11",
+          "author": "KAIST",
+          "milestone": "4-4-2",
+          "result": "HIP-VNN 기반 천연물 기능성 예측 모델 개발·일반화 성능 검증, 산뽕나무 후보 소재·CASP1·ITSN1 작용기전 가설 도출",
+          "type": "AI 모델/후보 소재"
+        },
+        {
+          "date": "2026.11",
+          "author": "KAIST",
+          "milestone": "4-4-2",
+          "result": "Program Velocity 기반 단일세포 전사체 동역학 분석 방법론 개발",
+          "type": "AI 방법론 개발"
+        },
+        {
+          "date": "2026.11.25",
+          "author": "KAIST",
+          "milestone": "4-4-3",
+          "result": "VNN 기반 천연물 기능성 예측 모델 KBDI 등록·공개, VNN Mechanism Studio 웹 인터페이스 구축",
+          "type": "AI 모델 공개/소프트웨어"
+        },
+        {
+          "date": "2026.12.02",
+          "author": "KAIST",
+          "milestone": "4-4-2/4-4-3",
+          "result": "Text2therapy 개발, genkwadaphnin 파킨슨병 후속 검증 후보 제시·KBDI 등록·공개",
+          "type": "AI 모델 공개/후보 성분"
+        },
+        {
+          "date": "2026.12",
+          "author": "엠테라파마",
+          "milestone": "4-2-1",
+          "result": "인체유래물·동물모델 다중오믹스 통합, 공통 병리기전·바이오마커 교차검증, 소재 A 다중표적 약리기전 가설 도출",
+          "type": "연구결과/기전 검증"
+        }
+      ],
       "needs": {
         "difficulties": "",
         "data_needs": "",
@@ -56,8 +594,8 @@
       },
       "check_history": [],
       "source_doc": {
-        "last_synced": "2026-12-13",
-        "source_note": "(성과관리 양식 미작성 — 폴더 구조 기반 과제 틀)"
+        "last_synced": "2027-01-02",
+        "source_note": "성과관리 양식 반영(KAIST 천연물, 2026-12-31)"
       }
     },
     {
