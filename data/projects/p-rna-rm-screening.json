@@ -4,46 +4,727 @@
   "category": "협력사업현황",
   "folder_mark": null,
   "overview": {
-    "lead_org": null,
-    "pi": null,
-    "co_pi": null,
-    "period_raw": null,
-    "period_start": null,
-    "period_end": null,
-    "budget_total_mw": null,
+    "lead_org": "서울대학교",
+    "pi": "백대현",
+    "period_raw": "2026.04.01 ~ 2030.12.31",
+    "period_start": "2026-04-01",
+    "period_end": "2030-12-31",
+    "budget_total_mw": 9500,
     "budget_26_mw": null,
     "budget_27_mw": null,
-    "objective": "다양한 종류의 RM 표준물질 제작에 기반하여 고정밀·초고속으로 단분자에서 스크리닝할 수 있는 플랫폼을 개발하고, 대규모 RM 데이터베이스를 구축한다.",
-    "research_content": null,
-    "mission_relevance": null,
+    "objective": "다양한 RNA 화학적 변형(RM) 표준물질 제작에 기반하여 단일 RNA 분자에서 고정밀·초고속으로 RM을 스크리닝하는 플랫폼 개발 및 대규모 RM 데이터베이스 구축.",
+    "research_content": "RM 정밀 분석 표준 시스템 구축 및 AI 모델 제작(합성 RM 표준물질 라이브러리 비시판 20종 포함, AI 학습용 고품질 데이터셋, 시퀀싱 기반 고정밀 RM 검출 AI 모델·다각 검증); AI 기반 초고속 RM 스크리닝 플랫폼 고도화 및 생명현상 규명(감염병 모델·aggresome RM 대규모 DB, 신규 생명현상 규명, RM atlas 구축).",
+    "mission_relevance": "미션 전략로드맵 ❶-2 AI신약 모달리티별 설계 가속화 — 뉴 모달리티별 신약 설계 기술 확보·고도화 / 세계 최고 수준 RNA 치료제 설계 기술 확보.",
     "emails": []
   },
-  "milestones": [],
+  "milestones": [
+    {
+      "year": 1,
+      "year_label": "2026",
+      "quarter": 2,
+      "no": "1-2-1",
+      "title": "RNA 표준물질 설계 확립",
+      "criteria": "고정 서열 길이·구성 확정",
+      "status": "●",
+      "status_text": "달성",
+      "due": "2026-06-30"
+    },
+    {
+      "year": 1,
+      "year_label": "2026",
+      "quarter": 3,
+      "no": "1-3-1",
+      "title": "데이터셋 제작과정 최적화",
+      "criteria": "ligation 효율 150% 이상 증가",
+      "status": "●",
+      "status_text": "달성",
+      "due": "2026-09-30"
+    },
+    {
+      "year": 1,
+      "year_label": "2026",
+      "quarter": 4,
+      "no": "1-4-1",
+      "title": "RNA 표준물질 라이브러리 구축 #1",
+      "criteria": "RM 5종 표준물질 제작",
+      "status": "●",
+      "status_text": "달성",
+      "due": "2026-12-31"
+    },
+    {
+      "year": 1,
+      "year_label": "2026",
+      "quarter": 4,
+      "no": "1-4-2",
+      "title": "RM 학습 데이터셋 구축 #1",
+      "criteria": "RM당 리드·추출 데이터 중앙값 4천만 개 이상",
+      "status": "●",
+      "status_text": "달성",
+      "due": "2026-12-31"
+    },
+    {
+      "year": 1,
+      "year_label": "2026",
+      "quarter": 4,
+      "no": "1-4-3",
+      "title": "RM 검출 AI 모델 개발 #1",
+      "criteria": "5종 RM 프로토타입 모델",
+      "status": "●",
+      "status_text": "달성",
+      "due": "2026-12-31"
+    },
+    {
+      "year": 1,
+      "year_label": "2026",
+      "quarter": 4,
+      "no": "1-4-4",
+      "title": "AI 모델 성능 검증 #1",
+      "criteria": "국내 최고 수준 성능 달성",
+      "status": "●",
+      "status_text": "달성",
+      "due": "2026-12-31"
+    },
+    {
+      "year": 1,
+      "year_label": "2026",
+      "quarter": 4,
+      "no": "1-4-5",
+      "title": "감염병 RM atlas 구축 #1",
+      "criteria": "DRS 프로토콜 확립, 폐 오가노이드 감염 조건 최적화",
+      "status": "●",
+      "status_text": "달성",
+      "due": "2026-12-31"
+    },
+    {
+      "year": 1,
+      "year_label": "2026",
+      "quarter": 4,
+      "no": "1-4-6",
+      "title": "Aggresome RM atlas 구축 #1",
+      "criteria": "응집체 정제법 고도화",
+      "status": "●",
+      "status_text": "달성",
+      "due": "2026-12-31"
+    },
+    {
+      "year": 1,
+      "year_label": "2026",
+      "quarter": 4,
+      "no": "1-4-7",
+      "title": "비시판 RM 단량체 합성 #1",
+      "criteria": "phosphoramidite 1종, triphosphate 1종",
+      "status": "◑",
+      "status_text": "수행중",
+      "due": "2026-12-31"
+    },
+    {
+      "year": 2,
+      "year_label": "2027",
+      "quarter": 1,
+      "no": "2-1-1",
+      "title": "RNA 표준물질 설계 확립 #2",
+      "criteria": "선정 신규 RM 5종 서열 디자인 결정",
+      "status": "◑",
+      "status_text": "수행중",
+      "due": "2027-03-31"
+    },
+    {
+      "year": 2,
+      "year_label": "2027",
+      "quarter": 2,
+      "no": "2-2-1",
+      "title": "표준물질 합성 및 시퀀싱 착수 #2",
+      "criteria": "신규 RM 표준물질 라이브러리 제작 착수",
+      "status": "◑",
+      "status_text": "수행중",
+      "due": "2027-06-30"
+    },
+    {
+      "year": 2,
+      "year_label": "2027",
+      "quarter": 3,
+      "no": "2-3-1",
+      "title": "학습 데이터 확보 및 모델 학습 착수 #2",
+      "criteria": "신규 RM 학습 데이터 확보, 통합 모델 학습 착수",
+      "status": "◑",
+      "status_text": "수행중",
+      "due": "2027-09-30"
+    },
+    {
+      "year": 2,
+      "year_label": "2027",
+      "quarter": 4,
+      "no": "2-4-1",
+      "title": "RNA 표준물질 라이브러리 구축 #2",
+      "criteria": "RM 5종 추가(누적 10종)",
+      "status": "◑",
+      "status_text": "수행중",
+      "due": "2027-12-31"
+    },
+    {
+      "year": 2,
+      "year_label": "2027",
+      "quarter": 4,
+      "no": "2-4-2",
+      "title": "복합 RM 표준물질 제작 #1",
+      "criteria": "인접 RM 조합 14개 이상",
+      "status": "◑",
+      "status_text": "수행중",
+      "due": "2027-12-31"
+    },
+    {
+      "year": 2,
+      "year_label": "2027",
+      "quarter": 4,
+      "no": "2-4-3",
+      "title": "RM 학습 데이터셋 구축 #2",
+      "criteria": "RM·조합당 중앙값 4천만 개 이상",
+      "status": "◑",
+      "status_text": "수행중",
+      "due": "2027-12-31"
+    },
+    {
+      "year": 2,
+      "year_label": "2027",
+      "quarter": 4,
+      "no": "2-4-4",
+      "title": "RM 검출 AI 모델 개발 #2",
+      "criteria": "10종 RM 동시 검출 모델",
+      "status": "◑",
+      "status_text": "수행중",
+      "due": "2027-12-31"
+    },
+    {
+      "year": 2,
+      "year_label": "2027",
+      "quarter": 4,
+      "no": "2-4-5",
+      "title": "AI 모델 성능 검증 #2",
+      "criteria": "국내 최고 수준 성능 달성",
+      "status": "◑",
+      "status_text": "수행중",
+      "due": "2027-12-31"
+    },
+    {
+      "year": 2,
+      "year_label": "2027",
+      "quarter": 4,
+      "no": "2-4-6",
+      "title": "감염병 RM atlas 구축 #2",
+      "criteria": "핵심 RM site 후보 선별",
+      "status": "○",
+      "status_text": "미달성",
+      "due": "2027-12-31"
+    },
+    {
+      "year": 2,
+      "year_label": "2027",
+      "quarter": 4,
+      "no": "2-4-7",
+      "title": "Aggresome RM atlas 구축 #2",
+      "criteria": "응집체 RNA 전사체 데이터 생산·RM 분석",
+      "status": "○",
+      "status_text": "미달성",
+      "due": "2027-12-31"
+    },
+    {
+      "year": 2,
+      "year_label": "2027",
+      "quarter": 4,
+      "no": "2-4-8",
+      "title": "비시판 RM 단량체 합성 #2",
+      "criteria": "phosphoramidite 1종, triphosphate 1종",
+      "status": "○",
+      "status_text": "미달성",
+      "due": "2027-12-31"
+    },
+    {
+      "year": 3,
+      "year_label": "2028",
+      "quarter": 1,
+      "no": "3-1-1",
+      "title": "RNA 표준물질 설계 확립 #3",
+      "criteria": "신규 RM 5종 서열 디자인 결정",
+      "status": "○",
+      "status_text": "미달성",
+      "due": "2028-03-31"
+    },
+    {
+      "year": 3,
+      "year_label": "2028",
+      "quarter": 2,
+      "no": "3-2-1",
+      "title": "표준물질 합성 및 시퀀싱 착수 #3",
+      "criteria": "신규 RM 표준물질 라이브러리 제작 착수",
+      "status": "○",
+      "status_text": "미달성",
+      "due": "2028-06-30"
+    },
+    {
+      "year": 3,
+      "year_label": "2028",
+      "quarter": 3,
+      "no": "3-3-1",
+      "title": "학습 데이터 확보 및 모델 학습 착수 #3",
+      "criteria": "15종 통합 모델 학습 착수",
+      "status": "○",
+      "status_text": "미달성",
+      "due": "2028-09-30"
+    },
+    {
+      "year": 3,
+      "year_label": "2028",
+      "quarter": 4,
+      "no": "3-4-1",
+      "title": "RNA 표준물질 라이브러리 구축 #3",
+      "criteria": "RM 5종 추가(누적 15종)",
+      "status": "○",
+      "status_text": "미달성",
+      "due": "2028-12-31"
+    },
+    {
+      "year": 3,
+      "year_label": "2028",
+      "quarter": 4,
+      "no": "3-4-2",
+      "title": "RM 학습 데이터셋 구축 #3",
+      "criteria": "RM·조합당 중앙값 4천만 개 이상",
+      "status": "○",
+      "status_text": "미달성",
+      "due": "2028-12-31"
+    },
+    {
+      "year": 3,
+      "year_label": "2028",
+      "quarter": 4,
+      "no": "3-4-3",
+      "title": "RM 검출 AI 모델 개발 #3",
+      "criteria": "15종 RM 동시 검출 모델",
+      "status": "○",
+      "status_text": "미달성",
+      "due": "2028-12-31"
+    },
+    {
+      "year": 3,
+      "year_label": "2028",
+      "quarter": 4,
+      "no": "3-4-4",
+      "title": "AI 모델 성능 검증 #3",
+      "criteria": "국내 최고 수준 성능 달성",
+      "status": "○",
+      "status_text": "미달성",
+      "due": "2028-12-31"
+    },
+    {
+      "year": 3,
+      "year_label": "2028",
+      "quarter": 4,
+      "no": "3-4-5",
+      "title": "감염병 RM atlas 구축 #3",
+      "criteria": "바이러스별 초기 atlas 제작",
+      "status": "○",
+      "status_text": "미달성",
+      "due": "2028-12-31"
+    },
+    {
+      "year": 3,
+      "year_label": "2028",
+      "quarter": 4,
+      "no": "3-4-6",
+      "title": "Aggresome RM atlas 구축 #3",
+      "criteria": "응집체 RNA 및 RM 검증",
+      "status": "○",
+      "status_text": "미달성",
+      "due": "2028-12-31"
+    },
+    {
+      "year": 3,
+      "year_label": "2028",
+      "quarter": 4,
+      "no": "3-4-7",
+      "title": "비시판 RM 단량체 합성 #3",
+      "criteria": "phosphoramidite 2종",
+      "status": "○",
+      "status_text": "미달성",
+      "due": "2028-12-31"
+    },
+    {
+      "year": 4,
+      "year_label": "2029",
+      "quarter": 1,
+      "no": "4-1-1",
+      "title": "2단계 플랫폼 고도화 설계",
+      "criteria": "처리량·속도 개선 목표·모델 경량화 전략 결정",
+      "status": "○",
+      "status_text": "미달성",
+      "due": "2029-03-31"
+    },
+    {
+      "year": 4,
+      "year_label": "2029",
+      "quarter": 2,
+      "no": "4-2-1",
+      "title": "주문제작 불가 RM 표준물질 합성 착수",
+      "criteria": "대상 RM 5종 합성·라이브러리 제작 착수",
+      "status": "○",
+      "status_text": "미달성",
+      "due": "2029-06-30"
+    },
+    {
+      "year": 4,
+      "year_label": "2029",
+      "quarter": 3,
+      "no": "4-3-1",
+      "title": "20종 통합 모델 학습 착수",
+      "criteria": "누적 20종 학습 데이터 확보·모델 학습 착수",
+      "status": "○",
+      "status_text": "미달성",
+      "due": "2029-09-30"
+    },
+    {
+      "year": 4,
+      "year_label": "2029",
+      "quarter": 4,
+      "no": "4-4-1",
+      "title": "RNA 표준물질 라이브러리 구축 #4",
+      "criteria": "주문제작 불가 RM 5종(누적 20종)",
+      "status": "○",
+      "status_text": "미달성",
+      "due": "2029-12-31"
+    },
+    {
+      "year": 4,
+      "year_label": "2029",
+      "quarter": 4,
+      "no": "4-4-2",
+      "title": "복합 RM 표준물질 제작 #2",
+      "criteria": "조합 2개 추가(누적 16개)",
+      "status": "○",
+      "status_text": "미달성",
+      "due": "2029-12-31"
+    },
+    {
+      "year": 4,
+      "year_label": "2029",
+      "quarter": 4,
+      "no": "4-4-3",
+      "title": "RM 학습 데이터셋 구축 #4",
+      "criteria": "RM·조합당 중앙값 4천만 개 이상",
+      "status": "○",
+      "status_text": "미달성",
+      "due": "2029-12-31"
+    },
+    {
+      "year": 4,
+      "year_label": "2029",
+      "quarter": 4,
+      "no": "4-4-4",
+      "title": "RM 검출 AI 모델 개발 #4",
+      "criteria": "20종 RM 동시 검출 모델",
+      "status": "○",
+      "status_text": "미달성",
+      "due": "2029-12-31"
+    },
+    {
+      "year": 4,
+      "year_label": "2029",
+      "quarter": 4,
+      "no": "4-4-5",
+      "title": "감염병 RM 정보 데이터베이스화",
+      "criteria": "AI 기반 RM 검출기술로 감염병 모델 RM 정보 생산",
+      "status": "○",
+      "status_text": "미달성",
+      "due": "2029-12-31"
+    },
+    {
+      "year": 4,
+      "year_label": "2029",
+      "quarter": 4,
+      "no": "4-4-6",
+      "title": "Aggresome 형성 조절 기전 규명 #1",
+      "criteria": "AI 기반 RM 검출로 Aggresome RM 정보 DB화",
+      "status": "○",
+      "status_text": "미달성",
+      "due": "2029-12-31"
+    },
+    {
+      "year": 4,
+      "year_label": "2029",
+      "quarter": 4,
+      "no": "4-4-7",
+      "title": "미개척 RM 합성법 개발 #1",
+      "criteria": "phosphoramidite 신규 합성법 1건·SOP",
+      "status": "○",
+      "status_text": "미달성",
+      "due": "2029-12-31"
+    },
+    {
+      "year": 5,
+      "year_label": "2030",
+      "quarter": 1,
+      "no": "5-1-1",
+      "title": "최종 검증 계획 수립 및 데이터 정비",
+      "criteria": "검증용 전사체 IVT·공개 데이터 정비",
+      "status": "○",
+      "status_text": "미달성",
+      "due": "2030-03-31"
+    },
+    {
+      "year": 5,
+      "year_label": "2030",
+      "quarter": 2,
+      "no": "5-2-1",
+      "title": "RM atlas 사용자 요구사항 정의",
+      "criteria": "인터페이스 요구사항·만족도 조사 항목 결정",
+      "status": "○",
+      "status_text": "미달성",
+      "due": "2030-06-30"
+    },
+    {
+      "year": 5,
+      "year_label": "2030",
+      "quarter": 3,
+      "no": "5-3-1",
+      "title": "데이터·모델 공개 준비",
+      "criteria": "공개 범위 결정 및 K-BDS·K-BDI 등록 준비",
+      "status": "○",
+      "status_text": "미달성",
+      "due": "2030-09-30"
+    },
+    {
+      "year": 5,
+      "year_label": "2030",
+      "quarter": 4,
+      "no": "5-4-1",
+      "title": "AI 모델 성능 검증 #5",
+      "criteria": "세계 최고 수준 성능 달성",
+      "status": "○",
+      "status_text": "미달성",
+      "due": "2030-12-31"
+    },
+    {
+      "year": 5,
+      "year_label": "2030",
+      "quarter": 4,
+      "no": "5-4-2",
+      "title": "RM atlas 인터페이스 개발",
+      "criteria": "웹서비스 개발·사용자 만족도 조사",
+      "status": "○",
+      "status_text": "미달성",
+      "due": "2030-12-31"
+    },
+    {
+      "year": 5,
+      "year_label": "2030",
+      "quarter": 4,
+      "no": "5-4-3",
+      "title": "감염병 RM atlas 완성",
+      "criteria": "바이러스별 RM site·생명현상 통합 atlas",
+      "status": "○",
+      "status_text": "미달성",
+      "due": "2030-12-31"
+    },
+    {
+      "year": 5,
+      "year_label": "2030",
+      "quarter": 4,
+      "no": "5-4-4",
+      "title": "Aggresome 형성 조절 기전 규명 #2",
+      "criteria": "응집체 형성 조절·세포생물학적 중요성 규명",
+      "status": "○",
+      "status_text": "미달성",
+      "due": "2030-12-31"
+    },
+    {
+      "year": 5,
+      "year_label": "2030",
+      "quarter": 4,
+      "no": "5-4-5",
+      "title": "미개척 RM 합성법 개발 #2",
+      "criteria": "triphosphate 신규 합성법 1건·SOP",
+      "status": "○",
+      "status_text": "미달성",
+      "due": "2030-12-31"
+    }
+  ],
   "outcomes": {
-    "data": [],
-    "ai_model": [],
+    "data": [
+      {
+        "no": 1,
+        "name": "다종 RM 합성 RNA 표준물질 라이브러리",
+        "type": "합성 RNA 표준물질·시퀀싱 라이브러리",
+        "target": "단일 RM 20종, 복합 RM 16개 조합",
+        "expected": "2030.12",
+        "current": "RM 8종 확보(2026.12)"
+      },
+      {
+        "no": 2,
+        "name": "대규모 RM 학습 데이터셋",
+        "type": "나노포어 DRS 리드·전류 신호",
+        "target": "RM(조합)당 중앙값 4천만 개 이상",
+        "expected": "2030.12",
+        "current": "RM 8종 기준 충족(2026.12)"
+      },
+      {
+        "no": 3,
+        "name": "전사체 IVT 검증 데이터셋",
+        "type": "나노포어 시퀀싱 데이터",
+        "target": "RM 20종 IVT, 공통 비변형 IVT 4종",
+        "expected": "2030.12",
+        "current": "RM 5종 완료(2026.12)"
+      },
+      {
+        "no": 4,
+        "name": "감염병 RM atlas",
+        "type": "감염 세포주·오가노이드 DRS·RM site DB",
+        "target": "SARS-CoV-2·인플루엔자·RSV atlas",
+        "expected": "2030.12",
+        "current": "감염 조건 확립·인플루엔자 DRS 분석(2026.12)"
+      },
+      {
+        "no": 5,
+        "name": "Aggresome RM atlas",
+        "type": "응집체 RNA DRS·RM DB",
+        "target": "Aggresome atlas·웹 인터페이스",
+        "expected": "2030.12",
+        "current": "m5C 선택적 축적 확인(2026.12)"
+      },
+      {
+        "no": 6,
+        "name": "비시판 RM 단량체 및 합성 SOP",
+        "type": "phosphoramidite·triphosphate·HPLC·NMR",
+        "target": "phosphoramidite 5종, triphosphate 4종",
+        "expected": "2029.12",
+        "current": "ac4C 확보, m3C 합성 중(2026.12)"
+      }
+    ],
+    "ai_model": [
+      {
+        "no": 1,
+        "name": "DeepRM v1.2(m6A 공개 모델)",
+        "function": "나노포어 신호 기반 m6A 위치 검출",
+        "target": "국내 최고 수준 성능",
+        "expected": "2026.12",
+        "status": "완료"
+      },
+      {
+        "no": 2,
+        "name": "DeepRM 다종 RM 검출 모델",
+        "function": "RM 20종 개별 위치 검출",
+        "target": "세계 최고 수준 성능",
+        "expected": "2030.12",
+        "status": "개발"
+      },
+      {
+        "no": 3,
+        "name": "고속 전처리·추론 파이프라인",
+        "function": "C++ 전처리, 다중 GPU 학습·추론",
+        "target": "검출 속도·처리량 개선",
+        "expected": "2030.12",
+        "status": "개발"
+      },
+      {
+        "no": 4,
+        "name": "재학습 기능 탑재 RM 스크리닝 플랫폼",
+        "function": "사용자 데이터 재학습·타 플랫폼 확장",
+        "target": "재학습 가능 RM 검출 플랫폼",
+        "expected": "2030.12",
+        "status": "기획"
+      }
+    ],
     "drug": []
   },
-  "progress_log": [],
+  "progress_log": [
+    {
+      "date": "2026.12.17",
+      "author": "백대현",
+      "milestone": "1-2-1",
+      "result": "시퀀싱 feature에서 RM과 비변형 염기의 차이 범위를 확인하고 표준물질 라이브러리 디자인 결정. 기준 달성.",
+      "type": "결과"
+    },
+    {
+      "date": "2026.12.17",
+      "author": "백대현",
+      "milestone": "1-3-1",
+      "result": "splint DNA ligation 효율 150% 이상 증가, RT oligo 시퀀싱 효율 50% 이상 증가. 기준 달성.",
+      "type": "결과"
+    },
+    {
+      "date": "2026.12.17",
+      "author": "백대현",
+      "milestone": "1-4-1",
+      "result": "RFP 제시 RM 5종(m6A, m5C, Ψ, I, m1Ψ) 표준물질 제작·PAGE 순도 검증. 기준 달성.",
+      "type": "결과"
+    },
+    {
+      "date": "2026.12.17",
+      "author": "백대현",
+      "milestone": "1-4-2",
+      "result": "RM당 리드 수 중앙값 및 추출 데이터 중앙값 모두 4천만 개 초과. 기준 달성.",
+      "type": "결과"
+    },
+    {
+      "date": "2026.12.17",
+      "author": "백대현",
+      "milestone": "1-4-3",
+      "result": "RM별 개별 검출 모델 8종 개발(기준 5종 초과). 기준 달성.",
+      "type": "결과"
+    },
+    {
+      "date": "2026.12.17",
+      "author": "백대현",
+      "milestone": "1-4-4",
+      "result": "전사체 IVT 5종으로 성능 검증. 국내 최고 수준 성능 달성.",
+      "type": "결과"
+    },
+    {
+      "date": "2026.12.17",
+      "author": "박만성",
+      "milestone": "1-4-5",
+      "result": "RNA 추출법·mRNA selection kit 비교로 DRS 프로토콜 확립. 세포주 3종 SARS-CoV-2 감염 조건 및 폐 오가노이드 감염 조건 최적화. 기준 달성.",
+      "type": "결과"
+    },
+    {
+      "date": "2026.12.17",
+      "author": "김윤기",
+      "milestone": "1-4-6",
+      "result": "polypeptidyl-puromycin 기반 응집체 정제법 고도화 및 m5C RNA 선택적 축적 확인. 기준 달성.",
+      "type": "결과"
+    },
+    {
+      "date": "2026.12.17",
+      "author": "김윤기",
+      "milestone": "1-4-6",
+      "result": "변형핵산 통한 원형 RNA 제거 기전 리뷰: Circular RNAs as central regulators of RNA stability, Trends in Genetics, 2026.9 (IF 12.6, JCR 상위 2.6%)",
+      "type": "논문"
+    },
+    {
+      "date": "2026.12.17",
+      "author": "김기태",
+      "milestone": "1-4-7",
+      "result": "ac4C phosphoramidite 순도 95% 이상 확보. m3C triphosphate는 합성 경로 전환 후 최적화 중, 2차년도 초 완료 예정.",
+      "type": "현황"
+    }
+  ],
   "needs": {
     "difficulties": "",
-    "data_needs": "",
-    "collab_needs": ""
+    "resources": "",
+    "issues": ""
   },
   "status": {
-    "light": "미정",
+    "light": "yellow",
     "auto": true,
     "override": null,
     "reasons": [
-      "마일스톤 일정(분기말) 정보 미입력 — 판정 보류"
+      "마일스톤 지체 1개월(2분기 이내), 지체 1건"
     ],
-    "delay_quarters": 0,
+    "delay_quarters": 0.3,
     "delay_verdicts": 0
   },
   "check_history": [],
   "source_doc": {
-    "last_synced": "2026-12-20",
-    "source_note": "RFP 핵심요약 반영 (성과관리 양식 작성 전)"
+    "last_synced": "2027-01-02",
+    "source_note": "성과관리 양식 반영 (RM 스크리닝, 2027-01-01 갱신, 1차년도 거의 전부 달성)"
   },
   "rfp_url": "https://drive.google.com/drive/folders/1p4Trzx1kLGvDK51Gb_ySO0kBx54nzwID",
   "rfp": {

@@ -4,46 +4,583 @@
   "category": "협력사업현황",
   "folder_mark": null,
   "overview": {
-    "lead_org": null,
-    "pi": null,
+    "lead_org": "서울대학교",
+    "pi": "윤태영",
     "co_pi": null,
-    "period_raw": null,
-    "period_start": null,
-    "period_end": null,
-    "budget_total_mw": null,
+    "period_raw": "2024.04.01 ~ 2026.12.31",
+    "period_start": "2024-04-01",
+    "period_end": "2026-12-31",
+    "budget_total_mw": 15000,
     "budget_26_mw": null,
     "budget_27_mw": null,
-    "objective": null,
-    "research_content": null,
+    "objective": "임의의 항원 부위(Epitope)를 표적하는 항체 설계 인공지능 개발과 플랫폼 구축, 항원-항체 결합력·물성 빅데이터(50만개 이상) 축적. 핵심은 임의의 항원 부위에 결합하는 de novo 항체 디자인 능력 확보. (1) 임의 항원부위 표적 항체 설계 AI 개발, (2) 50만개 이상 항원-항체 결합력·물성 빅데이터 DB 구축, (3) 포유류 세포 기반 대규모 항체 라이브러리 생산 기술 및 고속 항체 특성 평가 자동화 플랫폼 HT SPID(High-throughput Single-molecule Protein Interaction Detector) 개발.",
+    "research_content": "대규모 항체 라이브러리 생산 기술 및 HT SPID 플랫폼 구축 → 50만개 이상 항원-항체 결합력·물성 빅데이터 획득 → 항체 설계 AI 개발. 1차년도: 70개 목표항원·원형항체 개발, 15만개 항원-항체쌍 측정, SPID 속도향상 HW/SW 개발, AbPred·AbGPT AI 개발. 2차년도: 신규 30개 항원(누적 100종), 35만개 측정, epitope 결합 항체 설계 AI 개발. 2단계(3차년도): 신규 100개 항원에 대한 AI 항체 설계·성능/오프타겟 평가, 서비스 종합 시스템 구축.",
     "mission_relevance": "K-문샷 AI신약 미션 전략로드맵 ❶-2 AI신약 모달리티별 설계 가속화, ❶-4 레퍼런스 데이터 확보 관련 사업 — SPID 기술을 이용한 항체-리간드 대규모 데이터 확보 및 항체결합 리간드 예측 모델 개발",
     "emails": []
   },
-  "milestones": [],
+  "milestones": [
+    {
+      "year": 1,
+      "year_label": "2024",
+      "quarter": 2,
+      "no": "1-2-1",
+      "title": "대규모 데이터 생성용 목표 항원 선정 및 원형 항체 개발 착수",
+      "criteria": "1차년도 목표 항원 70종 이상 후보 선정 및 항체 발현·정제 프로토콜 구축",
+      "status": "●",
+      "status_text": "달성",
+      "due": "2024-06-30"
+    },
+    {
+      "year": 1,
+      "year_label": "2024",
+      "quarter": 2,
+      "no": "1-2-2",
+      "title": "SPID 데이터 생산 고속화 하드웨어(Pi-Chip 384) 및 소프트웨어 설계",
+      "criteria": "Pi-Chip 384·로딩 마운트 시제품 설계 및 Pi-View 2.0·Opentrons 자동화 설계",
+      "status": "●",
+      "status_text": "달성",
+      "due": "2024-06-30"
+    },
+    {
+      "year": 1,
+      "year_label": "2024",
+      "quarter": 3,
+      "no": "1-3-1",
+      "title": "SPID 고속화 HW/SW 구축 및 대량 항원-항체 데이터 측정 개시",
+      "criteria": "Pi-Chip 384 주당 50개↑ 양산공정, 주당 5,000개 라이브러리·3,000개 특성분석 역량",
+      "status": "●",
+      "status_text": "달성",
+      "due": "2024-09-30"
+    },
+    {
+      "year": 1,
+      "year_label": "2024",
+      "quarter": 3,
+      "no": "1-3-2",
+      "title": "항원-항체 결합구조 예측(AbPred) 및 서열 임베딩(AbGPT) AI 초기 모델 개발",
+      "criteria": "에피토프 기반 도킹(AbPred) 및 GPT-2 기반 서열 임베딩(AbGPT) 핵심 모델 구현",
+      "status": "●",
+      "status_text": "달성",
+      "due": "2024-09-30"
+    },
+    {
+      "year": 1,
+      "year_label": "2024",
+      "quarter": 4,
+      "no": "1-4-1",
+      "title": "70개 목표 항원·원형 항체 확보 및 15만개 항원-항체쌍 결합력·물성 측정",
+      "criteria": "목표 항원 70종 확보, 결합력·물성 데이터 15만개 구축",
+      "status": "◑",
+      "status_text": "부분달성",
+      "due": "2024-12-31"
+    },
+    {
+      "year": 1,
+      "year_label": "2024",
+      "quarter": 4,
+      "no": "1-4-2",
+      "title": "AbPred·AbGPT·OptimAb 초기 모델 성능 검증 및 소규모 물성 평가 기술 확보",
+      "criteria": "AbPred 구조예측 성공률 ≥70%, OptimAb CDR-H3 복원률 ≥50%, KD·Tm·pH·비특이성 평가 확립",
+      "status": "●",
+      "status_text": "달성",
+      "due": "2024-12-31"
+    },
+    {
+      "year": 2,
+      "year_label": "2025",
+      "quarter": 1,
+      "no": "2-1-1",
+      "title": "신규 항원 30종 선정 착수 및 에피토프 표적 항체 구조설계 AI(AbFlow/TiDE-Ab) 설계",
+      "criteria": "신규항원 30종 후보선정 착수, Flow Matching 기반 구조생성 아키텍처 설계",
+      "status": "●",
+      "status_text": "달성",
+      "due": "2025-03-31"
+    },
+    {
+      "year": 2,
+      "year_label": "2025",
+      "quarter": 1,
+      "no": "2-1-2",
+      "title": "HT SPID 자동 업로딩 시스템 및 AI 자동초점 모듈 설계·제작",
+      "criteria": "겐트리·스태커·자동마운트·오일디스펜서 HW 및 실시간 이미지 품질평가 AI 설계",
+      "status": "●",
+      "status_text": "달성",
+      "due": "2025-03-31"
+    },
+    {
+      "year": 2,
+      "year_label": "2025",
+      "quarter": 2,
+      "no": "2-2-1",
+      "title": "신규 항원 30종 원형항체 확보(누적 100종) 및 대규모 측정 가동",
+      "criteria": "누적 목표항원 100종 확보 및 2차년도 대규모 측정 가동",
+      "status": "●",
+      "status_text": "달성",
+      "due": "2025-06-30"
+    },
+    {
+      "year": 2,
+      "year_label": "2025",
+      "quarter": 2,
+      "no": "2-2-2",
+      "title": "OptimAb 3단계 전이학습 고도화 및 AbReward(물성 예측 LLM) 개발",
+      "criteria": "OptimAb HCDR3 복원률 ≥50%, 1억+ 서열 학습 기반 AbReward 구축",
+      "status": "●",
+      "status_text": "달성",
+      "due": "2025-06-30"
+    },
+    {
+      "year": 2,
+      "year_label": "2025",
+      "quarter": 3,
+      "no": "2-3-1",
+      "title": "HT SPID 자동화 시스템 통합 및 주당 6,000개 고속 분석 역량 확보",
+      "criteria": "자동 업로딩·AI 자동초점·FWHM 응집분석·DB 동기화 통합, 주당 처리량 2배↑(6,000개)",
+      "status": "●",
+      "status_text": "달성",
+      "due": "2025-09-30"
+    },
+    {
+      "year": 2,
+      "year_label": "2025",
+      "quarter": 3,
+      "no": "2-3-2",
+      "title": "AbGPT-3D 통합 파이프라인 실증 및 핵심 바이오베터·VHH 후보물질 발굴",
+      "criteria": "주요 임상항체 바이오베터 개량 실증 및 면역항암·염증 표적 VHH 유효클론 확보",
+      "status": "●",
+      "status_text": "달성",
+      "due": "2025-09-30"
+    },
+    {
+      "year": 2,
+      "year_label": "2025",
+      "quarter": 4,
+      "no": "2-4-1",
+      "title": "1단계 대규모 항원-항체 결합력·물성 데이터 구축 및 DB 정제",
+      "criteria": "1단계 목표 데이터 구축 및 정제 DB 확보",
+      "status": "●",
+      "status_text": "달성",
+      "due": "2025-12-31"
+    },
+    {
+      "year": 2,
+      "year_label": "2025",
+      "quarter": 4,
+      "no": "2-4-2",
+      "title": "특정 에피토프 표적 항체 설계 AI 완성 및 1단계 정량성과(동물효능·논문·특허) 검증",
+      "criteria": "에피토프 표적 구조생성 검증, 바이오베터 동물효능·면역원성(ADA) 회피 입증, 논문·특허 실적",
+      "status": "●",
+      "status_text": "달성",
+      "due": "2025-12-31"
+    },
+    {
+      "year": 3,
+      "year_label": "2026",
+      "quarter": 1,
+      "no": "3-1-1",
+      "title": "2단계 타깃 포트폴리오 확정 및 3대 AI 모델 고도화 착수",
+      "criteria": "타깃 포트폴리오 확정, De novo 구조·친화도 성숙(Jin-ddG)·결합예측(RF2AbAg/SteerABLE)·BindMPNN 개발 착수",
+      "status": "●",
+      "status_text": "달성",
+      "due": "2026-03-31"
+    },
+    {
+      "year": 3,
+      "year_label": "2026",
+      "quarter": 1,
+      "no": "3-1-2",
+      "title": "핵심 파이프라인(바이오베터·역학제어·이중항체) 고도화 및 GPU 인프라 확보 착수",
+      "criteria": "항체 적합도 지형·해리속도(k_off)·pH 감수성 개량 착수, 초고성능 GPU 서버 발주",
+      "status": "●",
+      "status_text": "달성",
+      "due": "2026-03-31"
+    },
+    {
+      "year": 3,
+      "year_label": "2026",
+      "quarter": 2,
+      "no": "3-2-1",
+      "title": "SPID 기반 1차 정밀 데이터 축적(27개 쌍) 및 항체 발현 복원 AI·구조 설계 AI 검증",
+      "criteria": "27개 항원-항체쌍 생산성·결합력 정밀 데이터 확보 및 AI 설계·복원 실증",
+      "status": "●",
+      "status_text": "달성",
+      "due": "2026-06-30"
+    },
+    {
+      "year": 3,
+      "year_label": "2026",
+      "quarter": 2,
+      "no": "3-2-2",
+      "title": "고기능성 항체(pH 감수성·k_off 제어) 및 난발현 막단백질(GPCR) 재설계 검증",
+      "criteria": "pH 감수성 항체 개량, k_off 최적화 및 난발현 GPCR 발현·기능 검증",
+      "status": "●",
+      "status_text": "달성",
+      "due": "2026-06-30"
+    },
+    {
+      "year": 3,
+      "year_label": "2026",
+      "quarter": 3,
+      "no": "3-3-1",
+      "title": "De Novo 항체 설계 AI(TiDE-Ab) 국제저널 게재 및 GitHub·Colab 공개 서비스 개시",
+      "criteria": "TiDE-Ab 논문 게재 및 오픈소스 코드·모델(GitHub)·실행환경(Colab) 공개 완료",
+      "status": "●",
+      "status_text": "달성",
+      "due": "2026-09-30"
+    },
+    {
+      "year": 3,
+      "year_label": "2026",
+      "quarter": 3,
+      "no": "3-3-2",
+      "title": "50만 데이터포인트(열안정성 65℃/75℃ 포함) 확장 측정 계획 수립 및 K-BDS 기탁 체계 확정",
+      "criteria": "총 507,020건(58쌍·34종 항원·55종 항체, 8개 클래스군) 측정 및 K-BDS 기탁 계획 확정",
+      "status": "●",
+      "status_text": "달성",
+      "due": "2026-09-30"
+    },
+    {
+      "year": 3,
+      "year_label": "2026",
+      "quarter": 4,
+      "no": "3-4-1",
+      "title": "총 507,020 데이터포인트(생산성·결합력·열안정성) 측정 완료 및 K-BDS 기탁",
+      "criteria": "58개 항원-항체쌍 507,020건 측정 완료(12월 중순) 및 K-BDS(GeNA) 기탁(CC BY-NC-ND, 등록 후 24개월 공개)",
+      "status": "◑",
+      "status_text": "부분달성",
+      "due": "2026-12-31"
+    },
+    {
+      "year": 3,
+      "year_label": "2026",
+      "quarter": 4,
+      "no": "3-4-2",
+      "title": "핵심 AI·실험 성과 논문 투고·출판 준비 및 추가 AI 모델 검증·공개 서비스 확대",
+      "criteria": "주요 저널 논문 투고 및 Jin-ddG(6쌍·2,112변이)·BindMPNN(5쌍·933변이) 검증실험·GitHub/Colab 공개",
+      "status": "◑",
+      "status_text": "부분달성",
+      "due": "2026-12-31"
+    }
+  ],
   "outcomes": {
-    "data": [],
-    "ai_model": [],
-    "drug": []
+    "data": [
+      {
+        "no": 1,
+        "name": "항원-항체 상호작용 및 물성 통합 빅데이터셋(K-BDS 기탁 총괄)",
+        "type": "단백체 실험 정량(항체 서열별 생산성·결합력·열안정성 65/75℃ 라벨링; DMS 단일변이·MCO/Combi 다중변이·AI 설계)",
+        "target": "총 507,020 데이터포인트(58쌍, 항원 34종·항체 55종, 8개 클래스군; K-BDS Generalist 기탁, 등록 후 24개월 공개, CC BY-NC-ND)",
+        "expected": "2026.12",
+        "current": "77,293건 확보 완료 +429,727건 측정 진행 중(2026.10.27 기준, 12월 중순 완료 예정)"
+      },
+      {
+        "no": 2,
+        "name": "항원-항체 결합력·생산성 기확보 데이터셋(1차 구축분)",
+        "type": "단백체 실험 정량(생산성·결합력; DMS·MCO·Combi·AI_design)",
+        "target": "77,293 데이터포인트(27개 쌍; 세부 비식별)",
+        "expected": "2026.10",
+        "current": "77,293건 측정·확보 완료(2026.10.27 기준)"
+      },
+      {
+        "no": 3,
+        "name": "항원-항체 다지표 물성 확장 데이터셋(공동연구기관 수행분)",
+        "type": "단백체 실험 정량(생산성·결합력·열안정성 65/75℃; DMS·MCO·Combi)",
+        "target": "231,994 데이터포인트(13개 쌍; 비식별)",
+        "expected": "2026.12",
+        "current": "2026.10 이후 측정 진행 중(231,994건, 12월 중순 완료 예정)"
+      },
+      {
+        "no": 4,
+        "name": "항원-항체 다지표 물성 확장 데이터셋(주관연구기관 수행분)",
+        "type": "단백체 실험 정량(생산성·결합력·일부 열안정성 65/75℃; DMS·Combi)",
+        "target": "197,733 데이터포인트(18개 쌍; 비식별)",
+        "expected": "2026.12",
+        "current": "2026.10 이후 측정 진행 중(197,733건, 12월 중순 완료 예정)"
+      },
+      {
+        "no": 5,
+        "name": "항체 3D 복합체 구조 증강 및 서열 사전학습 데이터셋",
+        "type": "3D 복합체 구조·인간 항체 서열 DB(SAbDab·PPI·UniRef90·OAS·서울대 레퍼토리)",
+        "target": "복합체 약 7,256건(항원-항체 5,000+PPI 2,256), 서열 3억건↑(UniRef90 2억+항체 1억)",
+        "expected": "2025.12",
+        "current": "구축 및 AI 모델 학습 적용 완료(2025.12 기준)"
+      },
+      {
+        "no": 6,
+        "name": "항체 결합 역학(k_off)·pH 감수성 및 기능성 특화 데이터셋",
+        "type": "결합 동역학(k_off/t1/2)·pH 감수성(7.4 vs 5.5)·난발현 발현/기능(CRE/FACS)·차세대 모달리티(VHH·BsAb·TCE)",
+        "target": "바이오베터 k_off 최적화·pH 감수성 항체 개량·난발현 GPCR 발현/기능 검증 데이터셋(비식별)",
+        "expected": "2026.12",
+        "current": "핵심 실험 데이터 확보 완료, 논문 투고용 정리 중(2026.10.27 기준)"
+      }
+    ],
+    "ai_model": [
+      {
+        "no": 1,
+        "name": "TiDE-Ab(구 AbFlow 고도화)",
+        "function": "Time-Dependent CFG 기반 조건부 SE(3) Flow Matching 에피토프 표적 De Novo 항체 3D 구조 설계",
+        "target": "RFantibody 대비 epitope recall 우위(0.935 vs 0.878), steric clashes 95%↑ 감소; Bioinformatics(2026.08) 게재, GitHub·Colab 공개 완료",
+        "expected": "2026.08",
+        "status": "완료"
+      },
+      {
+        "no": 2,
+        "name": "Antibody Expression Rescue AI(OptimAb 연계)",
+        "function": "실험 규명 적합도 지형·AI 융합 기반 항체 발현 저하(HALP) 복원 및 다차원 최적화",
+        "target": "ΔMPNN-발현 상관 r=0.75, HALP 클론 발현 3.4배↑(0.24→0.82)·결합력 유지/개선; GitHub·Colab 공개 완료(국제 학술지 투고 추진)",
+        "expected": "2026.10",
+        "status": "완료"
+      },
+      {
+        "no": 3,
+        "name": "Jin-ddG",
+        "function": "EGNN 기반 단일·다중 변이 항원-항체 결합 자유에너지(ΔΔG) 예측 및 In silico 친화도 성숙",
+        "target": "단일·다중변이 상위성(Epistatic) 반영 ΔΔG 정량 예측; 검증실험 진행 중(6쌍 double·triple 2,112 변이체)→2027.01 완료 후 개발완료·논문·공개 예정",
+        "expected": "2027.01",
+        "status": "검증"
+      },
+      {
+        "no": 4,
+        "name": "RF2AbAg / SteerABLE",
+        "function": "Unbound 항체·항원 기반 에피토프 예측(RF2AbAg) 및 에피토프 유도 복합체 구조 예측(SteerABLE)",
+        "target": "기존 AbPred(성공률 >85%) 고도화, 에피토프·복합체 통합 예측; 국제 학술지 투고·공개 예정",
+        "expected": "2026.12",
+        "status": "검증"
+      },
+      {
+        "no": 5,
+        "name": "BindMPNN",
+        "function": "항원-항체 결합 인터페이스 특화 항체 서열 설계(OptimAb 차세대)",
+        "target": "기존 OptimAb(CDR-H3 복원률 60%) 고도화; 검증실험 진행 중(5쌍 heavy chain 설계 933 변이체)→2027.01 완료 후 개발완료·공개 예정",
+        "expected": "2027.01",
+        "status": "검증"
+      },
+      {
+        "no": 6,
+        "name": "AbGPT / AbReward",
+        "function": "GPT-2 기반 항체 서열 임베딩(AbGPT) 및 1억+ 서열 학습 물성 예측 LLM(AbReward)",
+        "target": "AbGPT 분류정확도 97.65%(Perplexity 3.237); AbReward OASis 인간성 |r|=0.920, 속도 50배↑",
+        "expected": "2025.12",
+        "status": "완료"
+      },
+      {
+        "no": 7,
+        "name": "HT SPID 이미지 품질평가 AI(ImprovedQualityClassifier)",
+        "function": "4-class(Good/Out of focus/Artifacts/Speck) 실시간 판정·자동 재초점",
+        "target": "주당 6,000개 분석 처리량, 초점탐색 4~6초, 서브마이크론 정확도",
+        "expected": "2025.12",
+        "status": "완료"
+      },
+      {
+        "no": 8,
+        "name": "TCE CD3 Arm Tuning AI 모델",
+        "function": "SPID 친화도·PBMC 세포독성·smELISA 사이토카인 학습 TCE 효능·안전성(CRS 분리) 예측",
+        "target": "BiTE 포맷 TCE CD3 arm 친화도·세포독성·사이토카인 균형 최적화 예측(비식별)",
+        "expected": "2026.12",
+        "status": "개발"
+      }
+    ],
+    "drug": [
+      {
+        "no": 1,
+        "indication": "자가면역질환(건선 등)",
+        "target": "염증성 사이토카인 표적 A(비식별)",
+        "modality": "단일클론항체 IgG(바이오베터)",
+        "ai_use": "실험 적합도 지형·AI 융합 다차원 최적화(동물효능 개선·장기 결합·면역원성 회피)",
+        "dev_state": "후보"
+      },
+      {
+        "no": 2,
+        "indication": "면역항암(고형암)",
+        "target": "면역관문 표적 A(비식별)",
+        "modality": "단일클론항체/scFab(바이오베터)",
+        "ai_use": "OptimAb+SPID Active Learning 친화도·물성 최적화",
+        "dev_state": "선도"
+      },
+      {
+        "no": 3,
+        "indication": "비만 및 대사질환",
+        "target": "대사질환 표적 수용체(GPCR, 비식별)",
+        "modality": "단일클론항체 IgG/항체-펩타이드 접합체",
+        "ai_use": "SPID 다중 CDR 변이·종간 이중친화성 최적화·전임상 효능",
+        "dev_state": "선도"
+      },
+      {
+        "no": 4,
+        "indication": "염증성 장질환 등(자가면역)",
+        "target": "염증성 사이토카인 표적 B(비식별)",
+        "modality": "단일클론항체/scFab",
+        "ai_use": "SPID 기반 결합력·k_off 동시 최적화",
+        "dev_state": "선도"
+      },
+      {
+        "no": 5,
+        "indication": "뇌혈관장벽(BBB) 투과/표적 약물전달",
+        "target": "BBB 수송체 표적(비식별)",
+        "modality": "pH 감수성 단일클론항체",
+        "ai_use": "비전통적 정전기 상호작용 기반 pH 감수성 항체 개량",
+        "dev_state": "유효"
+      },
+      {
+        "no": 6,
+        "indication": "면역항암(고형암)",
+        "target": "면역관문 표적 B(비식별)",
+        "modality": "단일 도메인 항체(VHH-hFc)",
+        "ai_use": "알파카 VHH 파지 디스플레이 유효클론 확보·AI 최적화",
+        "dev_state": "유효"
+      },
+      {
+        "no": 7,
+        "indication": "염증질환/면역항암(병용)",
+        "target": "보체계 표적 인자(비식별)",
+        "modality": "단일 도메인 항체(VHH-hFc)",
+        "ai_use": "인간·동물 교차결합 유효클론 확보·AI 최적화",
+        "dev_state": "유효"
+      },
+      {
+        "no": 8,
+        "indication": "면역항암(고형암)",
+        "target": "종양미세환경×면역관문 이중표적(비식별)",
+        "modality": "이중항체(BsAb, IgG-scFv)",
+        "ai_use": "SPID 기반 이중항체 동시결합 평가·개량 서열 최적화",
+        "dev_state": "유효"
+      },
+      {
+        "no": 9,
+        "indication": "혈액암(다발성 골수종 등)",
+        "target": "혈액암 표면항원×T세포 이중표적(비식별)",
+        "modality": "T세포 결합 이중항체(TCE, BiTE)",
+        "ai_use": "SPID 다차원 기능평가(PBMC/smELISA)+TCE CD3 arm tuning AI",
+        "dev_state": "유효"
+      },
+      {
+        "no": 10,
+        "indication": "혈액암(다발성 골수종)",
+        "target": "신규 막단백질 표적(GPCR, 비식별)",
+        "modality": "단일 도메인 항체(VHH)",
+        "ai_use": "표적 발현 안정 세포주 확립 완료, 면역·셀 패닝·AI 최적화 추진",
+        "dev_state": "표적"
+      }
+    ]
   },
-  "progress_log": [],
+  "progress_log": [
+    {
+      "date": "2024.09.13",
+      "author": "주관/공동연구팀",
+      "milestone": "1-3-1",
+      "result": "신규 항체 국내 특허 출원(1건) 및 SPID 고속분석 체계(Pi-Chip 384 양산·Pi-View 2.0) 구축 후 대규모 데이터 생산 개시",
+      "type": "특허/결과"
+    },
+    {
+      "date": "2024.11.18",
+      "author": "공동연구기관(프로티나)",
+      "milestone": "1-3-1",
+      "result": "HT SPID 기반 국내 바이오·제약사 2개사 사업화·연구 협력 계약 체결(기관명 비식별)",
+      "type": "사업화(계약)"
+    },
+    {
+      "date": "2024.12.05",
+      "author": "공동연구기관(프로티나)",
+      "milestone": "1-3-1",
+      "result": "SPID 고속화 HW 핵심기술(형광 측정장치, 대용량 반응칩 플레이트) 국내 특허 출원 2건 완료",
+      "type": "특허"
+    },
+    {
+      "date": "2024.12.31",
+      "author": "윤태영·백민경",
+      "milestone": "1-4-1/1-4-2",
+      "result": "1차년도 실적: 목표항원 78종 선정·67쌍 완료, Pi-Chip 384 주당 50개↑ 양산·주당 3,000개 분석, AbPred 성공률 >85%(목표 70%), OptimAb 복원률 58%(목표 50%), AbGPT 97.65%",
+      "type": "결과(1차년도)"
+    },
+    {
+      "date": "2025.02.28",
+      "author": "백민경 외(서울대)",
+      "milestone": "1-4-2/2-1-1",
+      "result": "단백질 구조예측 AI 리뷰 논문 게재: Park et al., 'Advancing protein structure prediction beyond AlphaFold2', Current Opinion in Structural Biology(SCIE)",
+      "type": "논문(SCIE)"
+    },
+    {
+      "date": "2025.04.30",
+      "author": "주관/공동연구팀",
+      "milestone": "2-3-2",
+      "result": "SPID 기반 항원-항체 상호작용 지형 매핑·친화도 개량 프리프린트 공개: Chun et al., bioRxiv",
+      "type": "논문(bioRxiv)"
+    },
+    {
+      "date": "2025.05.28",
+      "author": "주관/공동연구팀",
+      "milestone": "2-3-2",
+      "result": "신규 항체 국내 특허 출원 완료 및 신규 항원 30종 확보(누적 100종) 후 2차년도 대규모 측정 본격 가동",
+      "type": "특허/결과"
+    },
+    {
+      "date": "2025.08.29",
+      "author": "공동연구팀(서울대 의대)",
+      "milestone": "2-3-2/3-2-2",
+      "result": "임상 이중항체(TCE) 항-CD3 항체 특성분석 논문(Seminars in Hematology, SCIE) 및 2025.09.16 닭 유래 VH sdAb 논문(Antibodies, SCIE) 게재",
+      "type": "논문(SCIE)"
+    },
+    {
+      "date": "2025.09.25",
+      "author": "백민경 외(서울대)",
+      "milestone": "2-1-1/2-2-2",
+      "result": "인간 프로테옴 PPI 예측 Science 게재(Zhang et al.); 1단계 누적 특허 출원 11건 달성(국내 2건·미국 가출원 2건·PCT 3건 포함)",
+      "type": "논문(SCIE)/특허"
+    },
+    {
+      "date": "2025.12.31",
+      "author": "주관/공동연구팀",
+      "milestone": "2-4-1/2-4-2",
+      "result": "1단계(1~2차년도) 완료: HT SPID 주당 6,000개 분석 달성, OptimAb(60%)·AbReward(|r|=0.920) 완성, 핵심 바이오베터 친화도·동물효능 개선·ADA 회피 검증",
+      "type": "결과(1단계 완료)"
+    },
+    {
+      "date": "2026.01.15",
+      "author": "윤태영",
+      "milestone": "3-1-1/3-1-2",
+      "result": "1단계 단계보고서 및 2단계(3차년도) 차기단계 연구개발계획서 제출 완료",
+      "type": "보고서/계획"
+    },
+    {
+      "date": "2026.08.31",
+      "author": "백민경 외(서울대)",
+      "milestone": "3-3-1",
+      "result": "에피토프 표적 De Novo 항체 설계 AI 논문 게재: Kim & Baek, 'De novo epitope-specific antibody design via time-dependent guidance'(TiDE-Ab), Bioinformatics(2026, JCR 상위 10%); TiDE-Ab·발현복원 AI GitHub·Colab 공개 완료",
+      "type": "논문(SCIE)/SW 공개"
+    },
+    {
+      "date": "2026.10.27",
+      "author": "주관/공동연구팀",
+      "milestone": "3-3-2/3-4-1/3-4-2",
+      "result": "총 507,020 데이터포인트(58쌍·34종 항원·55종 항체, 열안정성 65/75℃ 포함) 축적·K-BDS 기탁 계획 확정(77,293 + 추가 429,727); 국제 학술지 7편 투고 및 GitHub·Colab 추가 공개 추진",
+      "type": "데이터/논문계획"
+    },
+    {
+      "date": "2026.12.28",
+      "author": "백민경·윤태영 외",
+      "milestone": "3-4-2",
+      "result": "Jin-ddG(6쌍 double/triple 2,112 변이체)·BindMPNN(5쌍 heavy chain 933 변이체) 대규모 검증실험 진행 중; 2027.01 검증 완료 후 개발 완료·논문 출판 추진",
+      "type": "결과(검증 중)/논문 준비"
+    }
+  ],
   "needs": {
-    "difficulties": "",
-    "data_needs": "",
-    "collab_needs": ""
+    "difficulties": "고성능 GPU 병렬서버 수급 지연으로 클라우드 GPU 병행 활용 중이며 초고성능 GPU 인프라 안정 운영 지원 필요. 2026.10 이후 잔여 429,727 데이터포인트 집중 측정·열안정성(65/75℃) 병행 분석 완료를 위한 실험·장비 가동률 유지 필요.",
+    "resources": "초고성능 GPU 병렬서버(NVIDIA HGX H200급) 및 대규모 항체 설계·친화도 성숙(Jin-ddG·BindMPNN) 학습/추론 자원; 대용량 반응칩(Pi-Chip 384) 양산 이관·안정 공급 및 자동화 로봇 연속 가동 자원; AI 설계 항체 후보 서열 신속 실험검증·선순환 위한 DNA 합성 비용 등 검증 재원 안정 확보.",
+    "issues": "K-BDS(GeNA) 단백체 507,020건 기탁, 2026.12 말까지 50만건의 90% 우선 기탁·나머지 10% 2027.01 완료(출판·특허 전 제한으로 등록 후 24개월 공개, CC BY-NC-ND); Jin-ddG·BindMPNN 검증실험 2027.01 완료 후 개발완료·논문 출판 및 GitHub·Colab 공개 추진."
   },
   "status": {
-    "light": "미정",
+    "light": "green",
     "auto": true,
-    "override": null,
+    "override": "green",
     "reasons": [
-      "마일스톤 일정(분기말) 정보 미입력 — 판정 보류"
+      "관리자 수동 지정"
     ],
     "delay_quarters": 0,
     "delay_verdicts": 0
   },
   "check_history": [],
   "source_doc": {
-    "last_synced": "2026-12-19",
-    "source_note": "미션 관련성 반영 (개요·마일스톤 작성 전)"
+    "last_synced": "2027-01-02",
+    "source_note": "완성본 성과관리 양식 반영 (K-문샷_AI신약_마일스톤_성과관리_완성본, 2026-12-31)"
   },
   "rfp_url": null,
   "rfp": null

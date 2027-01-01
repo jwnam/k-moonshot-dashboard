@@ -39,10 +39,10 @@
       "year_label": "2026",
       "quarter": 2,
       "no": "1-2-1",
-      "title": "데이터 수집, 생성 준비 #1",
-      "criteria": "10개 세포주 배양, 유전자 삽입 여부",
-      "status": "◑",
-      "status_text": "수행중",
+      "title": "면역세포 배양 및 분석 준비",
+      "criteria": "CD4·CD8 T세포 2종의 배양·선별 조건 확보 및 대사체 분석",
+      "status": "●",
+      "status_text": "달성",
       "due": "2026-06-30"
     },
     {
@@ -50,10 +50,10 @@
       "year_label": "2026",
       "quarter": 3,
       "no": "1-3-1",
-      "title": "gRNA library 구축 #1",
-      "criteria": "4개 세포주 Genome-wide library 구축 여부",
-      "status": "◑",
-      "status_text": "수행중",
+      "title": "간 유래 세포주 2종의 gRNA 라이브러리 표적 선정 및 기본 설계",
+      "criteria": "MIHA·LX-2 각 약 1만 개 표적 선정 및 가이드 매칭 결과 정리",
+      "status": "●",
+      "status_text": "달성",
       "due": "2026-09-30"
     },
     {
@@ -61,10 +61,10 @@
       "year_label": "2026",
       "quarter": 3,
       "no": "1-3-2",
-      "title": "gRNA library 구축 #2",
-      "criteria": "6개 세포주 Focused library 구축 여부",
-      "status": "◑",
-      "status_text": "수행중",
+      "title": "T세포 집중형 gRNA 라이브러리 설계",
+      "criteria": "CD4·CD8 T세포 대상 약 2,000개 유전자 패널 및 가이드 설계",
+      "status": "●",
+      "status_text": "달성",
       "due": "2026-09-30"
     },
     {
@@ -72,10 +72,10 @@
       "year_label": "2026",
       "quarter": 3,
       "no": "1-3-3",
-      "title": "공공데이터 수집",
-      "criteria": "~9M cell data 수집",
-      "status": "◑",
-      "status_text": "수행중",
+      "title": "공개 오믹스 자료 수집·표준화",
+      "criteria": "오믹스 4종 이상 구성·처리 규칙 수립 및 학습 입력 검증",
+      "status": "●",
+      "status_text": "달성",
       "due": "2026-09-30"
     },
     {
@@ -85,8 +85,8 @@
       "no": "1-4-1",
       "title": "파운데이션모델 설계, 기준 정립",
       "criteria": "FM 설계, 기준 정립 여부",
-      "status": "◑",
-      "status_text": "수행중",
+      "status": "●",
+      "status_text": "달성",
       "due": "2026-12-31"
     },
     {
@@ -96,8 +96,8 @@
       "no": "1-4-2",
       "title": "타 기관 검증 준비",
       "criteria": "타 기관 검증 준비 여부",
-      "status": "◑",
-      "status_text": "수행중",
+      "status": "●",
+      "status_text": "달성",
       "due": "2026-12-31"
     },
     {
@@ -391,53 +391,69 @@
     "data": [
       {
         "no": 1,
-        "name": "Cell treatment data",
-        "type": "scRNA-seq, scATAC-seq, proteomics, metabolomics",
-        "target": "10세포주, 세포주 당 10개씩의 처리법 조합",
+        "name": "세포 처리 데이터",
+        "type": "전사체·후성유전체·단백체·대사체",
+        "target": "10종 × 처리 조건 각 10개",
         "expected": "2027.03",
-        "current": "세포주 준비 중"
+        "current": "핵심 6종 선정, T세포 대사체 분석"
       },
       {
         "no": 2,
-        "name": "Perturbation data",
-        "type": "scRNA-seq",
-        "target": "10세포주, 1k-3k 유전자 조합",
+        "name": "유전자 섭동 데이터",
+        "type": "단일세포 전사체",
+        "target": "10종, 표적 유전자 1천~3천 개 조합",
         "expected": "2027.09",
-        "current": "세포주 준비 중"
+        "current": "가이드 8,481개 설계"
       },
       {
         "no": 3,
-        "name": "Patient spatial transcriptomics",
-        "type": "Spatial transcriptomics",
-        "target": "환자 조직 10건 이상",
+        "name": "환자 조직 데이터",
+        "type": "공간전사체",
+        "target": "조직 10건 이상",
         "expected": "2028.09",
-        "current": "준비 중"
+        "current": "간생검 시료 현황 검토"
+      },
+      {
+        "no": 4,
+        "name": "공개 정상세포",
+        "type": "단일세포 전사체",
+        "target": "약 900만 세포",
+        "expected": "2027.12",
+        "current": "107건 약 659만 세포"
+      },
+      {
+        "no": 5,
+        "name": "검증 물질 DB",
+        "type": "질환·표적별 화합물",
+        "target": "표준물질 DB 1건",
+        "expected": "2026.12",
+        "current": "4,000종 구축"
       }
     ],
     "ai_model": [
       {
         "no": 1,
-        "name": "AI세포 - 정상상태",
-        "function": "약물반응",
-        "target": "1M",
-        "expected": "YYYY.MM",
-        "status": "기획"
+        "name": "분자 표현 모델",
+        "function": "원자·부분구조 정보를 통합해 물성 예측",
+        "target": "통합 모듈 1종",
+        "expected": "2026.12",
+        "status": "개발(물성 예측 적용)"
       },
       {
         "no": 2,
-        "name": "AI세포 - 질병상태",
-        "function": "유전자교란",
-        "target": "1M",
-        "expected": "YYYY.MM",
-        "status": "기획"
+        "name": "경로 기반 Flow Matching",
+        "function": "섭동 후 세포 상태 변화 예측",
+        "target": "상태 전이 모델 1종",
+        "expected": "2026.12",
+        "status": "개발(핵심 모듈 구현)"
       },
       {
         "no": 3,
-        "name": "AI세포 - 질병상태",
-        "function": "약물반응",
-        "target": "1M",
-        "expected": "YYYY.MM",
-        "status": "기획"
+        "name": "간세포 동역학 모델",
+        "function": "B형간염 치료 중단 후 경과 모사",
+        "target": "4개 상태, 관측 지표 3종",
+        "expected": "2026.12",
+        "status": "개발(전이 기준 도출)"
       }
     ],
     "drug": [
@@ -496,19 +512,61 @@
       "milestone": "1-4-2",
       "result": "디지털 세포 모델의 예측 성능 및 생물학적 반응 정합성에 대한 독립적 검증 체계 구축을 위해, 협회 회원사 네트워크를 기반으로 국내 주요 제약사 6개사의 검증 협의체 참여 확약을 확보함. 협의체는 검증 지표 수립 단계의 산업계 자문을 수행하며, 참여기업 중 데이터 제공이 가능한 기업을 검증 참여사로 선정하여 세포 튜링 테스트 및 예측 정확도 검증을 추진할 예정.",
       "type": "결과"
+    },
+    {
+      "date": "2026.12.31",
+      "author": "서울대",
+      "milestone": "1-2-1",
+      "result": "CD4·CD8 T세포의 분리·배양 및 선별 조건을 확보하고 배양 T세포의 대사체 측정 결과를 점검함. 간세포의 유전자 도입 최적화는 별도 진행 중임.",
+      "type": "결과"
+    },
+    {
+      "date": "2026.12.31",
+      "author": "서울대",
+      "milestone": "1-3-1",
+      "result": "MIHA 10,756개, LX-2 11,607개 표적 유전자를 선정하고 가이드 매칭 결과와 미매칭 표적의 설계 방침을 정리함.",
+      "type": "결과"
+    },
+    {
+      "date": "2026.12.31",
+      "author": "서울대",
+      "milestone": "1-3-2",
+      "result": "당초 약 2,000개 대비 2,643개 표적 유전자를 선정함. 표적 가이드 7,985개와 비표적 대조군 496개로 구성한 총 8,481개 가이드의 설계를 완료함.",
+      "type": "결과"
+    },
+    {
+      "date": "2026.12.31",
+      "author": "동국대",
+      "milestone": "1-3-3",
+      "result": "오믹스 4종의 처리 규칙을 정리하고 RNA·ATAC 자료로 검증함. 정상 조직 107건에서 약 659만 세포를 집계하고 정상·질환 혼합 자료 85건은 제외함.",
+      "type": "결과"
+    },
+    {
+      "date": "2026.12.31",
+      "author": "동국대",
+      "milestone": "1-4-1",
+      "result": "분자 표현과 세포 상태 전이 모듈을 구현하고 세포 유형 식별 및 정상 상태 회복 지표를 마련함. 정상 성인 간세포 학습 입력은 공여자 134명, 276,311개 세포로 구성함.",
+      "type": "결과"
+    },
+    {
+      "date": "2026.12.31",
+      "author": "가천대",
+      "milestone": "1-4-2",
+      "result": "산업계 수요를 반영해 6종별 검증 패널과 공통 지표 표준안을 마련함. 간 소엽 모사 오가노이드 제작 표준절차와 검증용 화합물 4,000종을 확보함.",
+      "type": "결과"
     }
   ],
   "needs": {
-    "difficulties": "",
-    "resources": "",
-    "issues": ""
+    "difficulties": "간세포주 수령이 지연되어 일부 데이터 생산과 품질 보고서 작성이 2차년도 초로 이월됨.",
+    "resources": "정상세포를 구분할 수 있는 공여자 정보와 기관 간 데이터 중복을 확인할 공통 식별자가 필요함.",
+    "issues": "정상·질환 혼합 데이터셋 85건은 정상세포 수를 구분하기 어려워 별도로 관리하고 있음."
   },
   "status": {
-    "light": "yellow",
-    "delay_quarters": 2.0,
+    "light": "green",
+    "delay_quarters": 0.0,
     "delay_verdicts": 0,
     "reasons": [
-      "마일스톤 지체 6개월(2분기 이내), 지체 4건"
+      "마일스톤 일정대로 진행"
     ],
     "auto": true,
     "override": null
@@ -518,9 +576,9 @@
     "drive_id": "1eouUjdczu4Z-ikIoif54sb-LSjhd7h-t",
     "url": "https://drive.google.com/file/d/1eouUjdczu4Z-ikIoif54sb-LSjhd7h-t/view",
     "folder_url": "https://drive.google.com/drive/folders/1Ifh2rmtQ8Bl6F9-BEEznB9knZ2w2UKKt",
-    "last_synced": "2026-12-19",
+    "last_synced": "2027-01-02",
     "modified": "2026-12-19T01:23:31+09:00",
-    "source_note": "Google Drive MCP(read_file_content)로 재동기화 — 2026.11.27 진행현황(산업계 검증 협의체) 추가"
+    "source_note": "1차년도 제출용 성과관리 양식 반영 (디지털AI세포_1차년도_제출용, 2026-12-31)"
   },
   "rfp_url": "https://drive.google.com/drive/folders/1Ifh2rmtQ8Bl6F9-BEEznB9knZ2w2UKKt",
   "rfp": {
