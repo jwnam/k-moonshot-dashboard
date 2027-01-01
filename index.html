@@ -423,7 +423,7 @@ async function submitGate(ev){
       <h1>🧬 K-Moonshot AI신약 미션 <span>대시보드</span></h1>
       <p>K-Moonshot Project · 신약 AI 미션 PD실 | 보건산업진흥원 · Citeline · 한국바이오협회 · KDDF · ClinicalTrials.gov (2025–2026)</p>
     </div>
-    <div style="text-align:right;">
+    <div style="text-align:right;" onclick="event.stopPropagation()">
       <div class="updated">갱신: <span id="updated-date">—</span></div>
     </div>
   </div>
@@ -1310,7 +1310,7 @@ function renderKddfCharts(d) {
     options:{plugins:{legend:{display:false}},scales:{y:{beginAtZero:true}}}});
 }
 
-fetch('data/dashboard.json?v=3.4')
+fetch('data/dashboard.json?v=3.5')
   .then(r => r.json())
   .then(data => {
     document.getElementById('updated-date').textContent = data.meta.updated_at;
