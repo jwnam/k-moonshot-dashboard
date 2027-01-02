@@ -235,7 +235,7 @@
       "company": "JW중외제약",
       "drug": "JW0061",
       "indication": "탈모 치료제",
-      "stage": "비임상(전임상) 완료 (임상 1상 준비)",
+      "stage": "임상 1상 진행 중",
       "ai_tech": "JWELRY + 온코크로스",
       "highlight": "적응증 확장 추진 중",
       "modality": "소분자"
@@ -301,7 +301,7 @@
       "stage": "임상 1상",
       "ai_tech": "Chemiverse",
       "modality": "소분자",
-      "highlight": "PHI-101(AML)에 이은 두 번째 AI 신약. 2026년 IND 승인·세브란스·삼성서울·칠곡경북대 3개소 진행, 2028년 11월 완료 목표"
+      "highlight": "PHI-101(AML)에 이은 두 번째 AI 신약. 2026.12.18 식약처 임상 1상 IND 변경 승인 — 약동학적 노출 데이터 반영한 후속 용량 단계 조정, 임상 종료 예정 2028.6.30 (Part1 최대 63명+Part2 최대 40명, 세브란스·삼성서울·칠곡경북대 3개소 진행)"
     },
     {
       "company": "이노보테라퓨틱스",
@@ -320,6 +320,15 @@
       "ai_tech": "DeepZema(딥제마)",
       "modality": "소분자",
       "highlight": "15-PGDH 저해 경구 소분자. 대웅제약 최대 6,625억원 기술이전('26.5, 선급금 65억). 대웅제약 임상 주도. 기존 면역억제와 차별화된 조직재생 접근"
+    },
+    {
+      "company": "이노보테라퓨틱스",
+      "drug": "INV-004",
+      "indication": "퇴행성 관절염(슬관절염)",
+      "stage": "임상 1상 IND 승인 (식약처 2026.9.11)",
+      "ai_tech": "DeepZema(딥제마)",
+      "modality": "소분자",
+      "highlight": "관절강 내 직접 투여, 인플라마좀 경로(NLRP3) 차단 기전. 무작위배정·위약대조·이중맹검 1상(40명, 12주). 기존 INV-001(흉터)·INV-008(궤양성대장염)에 이은 DeepZema 세 번째 임상 AI 신약. 글로벌 기술이전 협의 중."
     }
   ],
   "tech_transfers": [
@@ -3234,10 +3243,10 @@
       "country": "미국",
       "drug": "Intismeran autogene (mRNA-4157/V940)",
       "indication": "흑색종(개인맞춤 암백신)",
-      "stage": "임상 3상 (성공)",
+      "stage": "BLA FDA Priority Review 접수 완료 (PDUFA 2027.6.28)",
       "ai_tech": "AI 네오항원 예측·설계",
       "modality": "mRNA 백신",
-      "highlight": "INTerpath-001 Phase 3 성공('26.8) — 키트루다 병용, 완전절제 흑색종 재발·사망 42%↓(HR 0.58)·원격전이 38%↓(HR 0.62). 개인맞춤 네오항원·mRNA 암치료 최초 Phase 3 성공. BLA 제출 준비 중(연말 2026 목표 → 2027 FDA 허가 추진). Breakthrough Therapy 지정, 롤링 BLA 활용",
+      "highlight": "INTerpath-001 Phase 3 성공('26.8) — 키트루다 병용, 완전절제 흑색종 재발·사망 42%↓(HR 0.58)·원격전이 38%↓(HR 0.62). 개인맞춤 네오항원·mRNA 암치료 최초 Phase 3 성공. 2026.12.22 FDA BLA Priority Review 공식 접수 완료. PDUFA 2027년 6월 28일 (완전절제 흑색종 Stage IIB-IV 보조요법). Breakthrough Therapy 지정, 롤링 BLA 활용 완료.",
       "ai_native": false
     },
     {
@@ -3255,10 +3264,10 @@
       "country": "미국",
       "drug": "REC-4881",
       "indication": "가족성 대장 용종증(FAP)",
-      "stage": "임상 2상 (긍정 데이터)",
+      "stage": "FDA Phase 3 설계 합의, 2027H2 등록 임상 개시 예정",
       "ai_tech": "AI 표현형 스크리닝(Recursion OS) — 비공유 경구 MEK1/2 알로스테릭 저해제",
       "modality": "소분자",
-      "highlight": "TUPELO Phase 1b/2(성인 코호트): ORR 87%(13/15명), 중앙 용종 감소 47%, 치료 중단 12주 후 85% 기저치 미만 유지(2026.11.2 CGA-IGC 발표). 2027년 하반기 등록 임상 추진(FDA 협의 중). Takeda 2020년 라이선스 기반 개발."
+      "highlight": "TUPELO Phase 1b/2(성인 코호트): ORR 87%(13/15명), 중앙 용종 감소 47%, 치료 중단 12주 후 85% 기저치 미만 유지(2026.11.2 CGA-IGC 발표). 2026.11.18 FDA와 등록 Phase 3 시험 설계 합의 완료 — 약 200명 성인 FAP 환자, 복합 event-free survival 1차 endpoint. 2027년 하반기 Phase 3 개시 목표. (Takeda 2020년 라이선스 기반 개발)"
     },
     {
       "company": "Generate Biomedicines",
@@ -3270,6 +3279,17 @@
       "modality": "항-TSLP 항체 (바이오로직스)",
       "highlight": "AI 설계 항-TSLP 항체. 발굴~3상 진입 4년. SOLAIRIA-1/2(300mg SC 6개월 1회·1,600명, 첫 환자 2026.1.26). AI 설계 신약 최초 Phase 3 사례 중 하나. IPO $400M 완료('26)",
       "ai_native": true
+    },
+    {
+      "company": "Insilico Medicine / Menarini Group",
+      "country": "홍콩·미국",
+      "drug": "MEN2312 (ISM5043)",
+      "indication": "진행성 유방암(ER+/HER2−)",
+      "stage": "임상 1상 (Phase 1 데이터 발표 중)",
+      "ai_tech": "PandaOmics + Chemistry42 (생성형 AI 설계)",
+      "modality": "소분자 (경구 KAT6A/B 억제제)",
+      "ai_native": true,
+      "highlight": "Insilico AI 설계 → Menarini Group 라이선스 아웃. 세계 최초 AI 설계 KAT6A/B 억제제. SABCS 2026(2026.12.10) 첫 임상 1상 데이터: 단독요법 ORR 15%(6/40명), 중앙 PFS 6.9개월 (elacestrant·fulvestrant 병용코호트 포함 77명 발표). Insilico의 세 번째 임상 AI 신약(Rentosertib→ISM6331→MEN2312 순)."
     }
   ]
 }
