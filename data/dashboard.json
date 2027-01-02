@@ -3095,9 +3095,72 @@
         "url": "https://www.biorxiv.org/content/10.64898/2026.11.16.767105v1",
         "note": "CRISPR KO + scRNA-seq + 사이토카인 프로파일링 + 라이브 이미징을 통합한 멀티모달 Perturb-seq 플랫폼 — 미세아교세포 IL1B/IL4 경로 및 알츠하이머병 연관 유전자 표적발굴에 적용. 멀티모달 표현형 맵 기반 신경염증 표적발굴 자동화 사례. ※프리프린트.",
         "category": "대규모 Perturbation·멀티오믹스 자동화"
+      },
+      {
+        "title": "Atomic functional site scaffolding in biopolymers with RFdiffusion3",
+        "venue": "Science",
+        "year": "2026",
+        "topic": "단백질 구조 설계",
+        "url": "https://www.science.org/doi/10.1126/science.aeh2982",
+        "note": "Baker Lab이 단백질·RNA·DNA·소분자 복합체를 원자 수준에서 de novo 설계하는 RFdiffusion3 발표. 기존 단백질 한정 설계에서 핵산·약물 복합체까지 확장. 효소(독성 유기인산 가수분해·트랜스티레틴 절단) 실험 검증 완료. 10분의 1 계산 비용으로 선행 모델 대비 성능 향상. K-문샷 단백질 설계·RNA 신약 모달리티 양축 직결.",
+        "category": "단백질 구조 설계·최적화"
+      },
+      {
+        "title": "Generative design of nucleic acid structures with RFDpoly and NA-MPNN",
+        "venue": "Nature Methods",
+        "year": "2026",
+        "topic": "RNA 설계",
+        "url": "https://www.ipd.uw.edu/2026/12/researchers-leverage-ai-protein-design-to-create-novel-rna-structures/",
+        "note": "UW IPD(Baker Lab)·Stanford(Rhiju Das)가 RNA·DNA 3D 구조 de novo 생성 프레임워크(RFDpoly) 및 서열 설계 모델(NA-MPNN) 발표. 50종 중 42종 RNA 설계 실험 검증 성공. 단백질 설계 방법론을 핵산으로 확장한 첫 고프로필 사례. K-문샷 구조기반 RNA 신약개발 사업과 직결.",
+        "category": "RNA 설계·구조 최적화"
+      },
+      {
+        "title": "Method of the Year 2026: genome-scale cell perturbation",
+        "venue": "Nature Methods",
+        "year": "2026",
+        "topic": "대규모 Perturbation·멀티오믹스",
+        "url": "https://www.nature.com/articles/s41592-026-03414-1",
+        "note": "Nature Methods가 Perturb-seq 등 게놈 규모 세포 섭동(genome-scale perturbation)을 2026년 올해의 방법(Method of the Year)으로 선정. 2022년 250만 세포 규모에서 더욱 확대 중이며 AI 가상세포 훈련 데이터의 핵심 방법론으로 공식 인증. K-문샷 디지털세포AI·AI Virtual Cell 사업 전략 근거 보강.",
+        "category": "대규모 Perturbation·멀티오믹스 자동화"
+      },
+      {
+        "title": "Creating bottom-up RNA transfer vehicles from synthetic protein assemblies",
+        "venue": "Nature",
+        "year": "2026",
+        "topic": "RNA 설계 × 자율실험실",
+        "url": "https://www.nature.com/articles/s41586-026-10952-3",
+        "note": "AI 설계 단백질 집합체와 막결합·버딩·RNA 포획 모듈을 조합해 100종 이상의 합성 RNA 전달체(STV, Synthetic Transfer Vehicle) 개발. 자연 바이러스 아키텍처를 초월하는 무한한 형태·크기의 프로그래머블 RNA 전달 플랫폼. mRNA·유전자 치료제 전달 혁신, K-문샷 RNA 모달리티 기술과 직결.",
+        "category": "RNA 설계·구조 최적화"
+      },
+      {
+        "title": "Unlocking new opportunities for mRNA technology and delivery using artificial intelligence",
+        "venue": "Nature Reviews Chemistry",
+        "year": "2026",
+        "topic": "RNA 설계",
+        "url": "https://www.nature.com/articles/s41570-026-00889-6",
+        "note": "AI가 mRNA 개발 파이프라인 전주기(코딩·비코딩 서열 설계, 2차구조 최적화, LNP 설계, 제조 최적화, 임상 의사결정)에 미치는 영향을 체계적으로 조망한 종합 리뷰. 데이터 품질·모델 일반화 한계도 명시. K-문샷 RNA 모달리티 로드맵 작성에 필수 참고문헌.",
+        "category": "RNA 설계·구조 최적화"
+      },
+      {
+        "title": "The evolution of GPCR drug discovery from orthosteric screens to AI-guided designs",
+        "venue": "npj Drug Discovery",
+        "year": "2026",
+        "topic": "표적발굴·신약설계",
+        "url": "https://www.nature.com/articles/s44386-026-00101-1",
+        "note": "신약 표적의 34%를 차지하는 GPCR 신약 설계의 역사적 발전을 AI 기반 알로스테릭 설계·de novo 미니단백질·AI-guided 가상스크리닝으로의 전환 관점에서 종합 리뷰. K-문샷 AI 기반 노블 표적 발굴 전략에 직결.",
+        "category": "표적 발굴·신약설계"
+      },
+      {
+        "title": "Chemical Biology in the Age of Artificial Intelligence: From Ligand Discovery to Virtual Cells",
+        "venue": "ACS Chemical Biology",
+        "year": "2026",
+        "topic": "AI 신약개발 총론",
+        "url": "https://pubs.acs.org/acbcct/article/21/12/3175/5471032/",
+        "note": "단백질 구조예측, 리간드 발굴, 펩타이드·단백질 설계, 돌연변이 효과 예측, 인터랙토믹스, 가상세포까지 화학생물학과 AI 융합 현황을 분자→세포 레벨로 종합한 리뷰. K-문샷 AI신약 미션 전략 범위 전체를 아우르는 최신 총론.",
+        "category": "AI 신약개발 총론·산업"
       }
     ],
-    "latest_research_updated": "2026-12-01",
+    "latest_research_updated": "2027-01-02",
     "research_categories": [
       "AI Co-Scientist·자율연구 에이전트",
       "AI 자율실험실 (Self-Driving Lab)",
